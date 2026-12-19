@@ -294,6 +294,14 @@ window.addEventListener('storage', e => {
 async function init() {
   try {
     const res = await fetch('./data/banco.json');
+    if (res.status === 404) {
+      app.innerHTML = `<section class="hero"><div><p class="kicker">Medicina · 23 de enero de 2027</p>
+        <h1>Simulacro MIR 2027</h1>
+        <p class="lead">El banco de preguntas aún no está disponible. Puedes consultar el análisis de los exámenes de 2000 a 2026 y las novedades clínicas en España.</p></div></section>
+        <section class="card"><h2>Qué repasar para el MIR</h2><p>Compara especialidades por periodo y consulta los temas de los cinco últimos cuadernos oficiales.</p>
+        <div class="actions"><a href="./estudio.html">Abrir la guía de estudio →</a>${button('reload','Reintentar')}</div></section>`;
+      return;
+    }
     if (!res.ok) throw Error('HTTP '+res.status);
     const items = await res.json();
     if (!Array.isArray(items) || items.length !== 210 || !items.every((q,i) =>
