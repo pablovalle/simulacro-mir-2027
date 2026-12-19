@@ -155,6 +155,7 @@ OFFICIAL_PUBLIC_HOSPITAL_DOMAINS = frozenset(
         "hospitalinfantaleonor.es",
         "hospitalregionaldemalaga.es",
         "hospitalvirgendelrocio.es",
+        "manualclinico.hospitaluvrocio.es",
         "hospitalcruces.es",
         "hospitalcruces.eus",
         "hospitalmiguelservet.es",

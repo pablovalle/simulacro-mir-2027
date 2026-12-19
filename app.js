@@ -15,7 +15,7 @@ const isAnswer = value => Number.isInteger(value) && value >= 0 && value <= 3;
 const answered = i => isAnswer(state.answers[i]);
 const correct = i => state.answers[i] === bank[i].correcta;
 const practice = () => state.mode === 'practice';
-const reviewed = i => state.finished || state.checked[i];
+const reviewed = i => state.finished || (practice() && state.checked[i]);
 const number = n => n.toLocaleString('es-ES', { maximumFractionDigits: 2 });
 const currentTime = () => Math.max(0, Math.ceil((state.deadline - Date.now()) / 1000));
 function timeText() {
@@ -43,11 +43,11 @@ function restore() {
         [s.answers,s.checked,s.flags].every(a => Array.isArray(a) && a.length === 210) &&
         s.answers.every(a => a === null || isAnswer(a)) &&
         [...s.checked,...s.flags].every(v => typeof v === 'boolean')) return s;
-  } catch { storageOK = false; }
+  } catch (error) { storageOK = error instanceof SyntaxError; }
   return null;
 }
 function save() {
-  try { localStorage.setItem(KEY, JSON.stringify(state)); }
+  try { localStorage.setItem(KEY, JSON.stringify(state)); storageOK = true; }
   catch { storageOK = false; }
 }
 function start(mode) {
@@ -255,9 +255,9 @@ function act(action) {
       state.checked[i] = true;
       break;
     case 'finish':
-      return confirmAction('¿Entregar el simulacro?',
-        `Quedan en blanco ${score(0,200).blanks} preguntas ordinarias y ${score(200,210).blanks} de reserva. Hay ${count(state.flags)} marcadas. Una vez entregado no podrás cambiar las respuestas.`,
-        'submit','Entregar y corregir');
+      return confirmAction(practice() ? '¿Finalizar la práctica?' : '¿Entregar el simulacro?',
+        `Quedan en blanco ${score(0,200).blanks} preguntas ordinarias y ${score(200,210).blanks} de reserva. Hay ${count(state.flags)} marcadas. Al terminar ya no podrás cambiar las respuestas.`,
+        'submit',practice() ? 'Finalizar y corregir' : 'Entregar y corregir');
     case 'submit': return finish(false);
     default: return;
   }
@@ -292,8 +292,11 @@ window.addEventListener('storage', e => {
 });
 
 async function init() {
+  let received = false;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 30000);
   try {
-    const res = await fetch('./data/banco.json');
+    const res = await fetch('./data/banco.json', {signal: controller.signal});
     if (res.status === 404) {
       app.innerHTML = `<section class="hero"><div><p class="kicker">Medicina · 23 de enero de 2027</p>
         <h1>Simulacro MIR 2027</h1>
@@ -303,7 +306,9 @@ async function init() {
       return;
     }
     if (!res.ok) throw Error('HTTP '+res.status);
-    const items = await res.json();
+    const body = await res.text();
+    received = true;
+    const items = JSON.parse(body);
     if (!Array.isArray(items) || items.length !== 210 || !items.every((q,i) =>
         q.id === i+1 && Array.isArray(q.opciones) && q.opciones.length === 4 &&
         isAnswer(q.correcta) && [q.area,q.tema,q.enunciado,q.explicacion,q.fuente,q.url,...q.opciones]
@@ -315,8 +320,9 @@ async function init() {
     setInterval(tick,1000);
   } catch (error) {
     console.error(error);
+    const message = received ? 'El banco de preguntas tiene datos incompletos o incompatibles. Si el problema continúa, comunícalo en el repositorio.' : 'Comprueba la conexión e inténtalo de nuevo.';
     app.innerHTML = `<section class="card" role="alert"><h1>No se pudo abrir el simulacro</h1>
-      <p>Comprueba la conexión e inténtalo de nuevo. El progreso guardado se conserva.</p>${button('reload','Reintentar','primary')}</section>`;
-  }
+      <p>${message} El progreso guardado se conserva.</p>${button('reload','Reintentar','primary')}</section>`;
+  } finally { clearTimeout(timeout); }
 }
 init();
