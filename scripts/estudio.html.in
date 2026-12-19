@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qué repasar · Simulacro MIR 2027</title>
+<link rel="stylesheet" href="./assets/estudio.css">
+<script src="./assets/estudio.js" defer></script>
+</head>
+<body>
+<header><a href="./">← Volver al simulacro</a><b>MIR 2027</b></header>
+<main>
+<p class="eyebrow">Guía de estudio · Medicina</p>
+<h1>Qué repasar para el MIR</h1>
+<p class="lead">Cardiología, Digestivo e Infecciosas se sitúan entre las cuatro áreas más frecuentes del periodo 2024–2026 en las dos clasificaciones consultadas. En ambas, Cardiología ocupa el primer puesto y gana peso frente a 2021–2023.</p>
+<nav aria-label="Contenido"><a href="#materias">Por especialidad</a><a href="#temas">Temas históricos</a><a href="#actualidad">Novedades en España</a></nav>
+<section id="materias">
+<h2>Cómo cambia el peso de cada especialidad</h2>
+<p>Compara la proporción de preguntas en dos periodos. Cada fuente clasifica de forma distinta los casos que mezclan varias especialidades. Por ejemplo, una urgencia cardiaca puede contar como Urgencias o como Cardiología. Los recuentos se solapan y se analizan por separado.</p>
+<div class="chart">
+<div class="choices">
+<label>Clasificación<select id="source"><option>ApruebaMIR</option><option>RadarMIR</option></select></label>
+<label>Comparar con<select id="period"><option value="1">2021–2023</option><option value="0">Hasta 2020</option></select></label>
+<label>Ordenar por<select id="order"><option value="frequency">Frecuencia reciente</option><option value="rise">Mayor subida</option><option value="fall">Mayor descenso</option></select></label>
+</div>
+<p id="legend" aria-live="polite"></p>
+<div id="bars"></div>
+<button type="button" id="more" aria-expanded="false" aria-controls="bars">Ver todas las áreas</button>
+<p class="note" id="sourceNote"></p>
+</div>
+<p>Los porcentajes se calculan sobre el total clasificado por cada fuente en cada periodo. La diferencia se expresa en puntos porcentuales (pp) antes de redondear. El año corresponde al día del examen. Las categorías proceden de <a href="https://apruebamir.com/mir-en-datos">ApruebaMIR</a> y <a href="https://radarmir.com/estadisticas">RadarMIR</a>. Son clasificaciones docentes independientes del Ministerio.</p>
+<p>En el simulacro se han incluido casos de los bloques frecuentes y de áreas menos representadas. Se busca practicar también el cálculo, la toma de decisiones y la lectura de pruebas clínicas. Las frecuencias históricas no permiten predecir el reparto del próximo examen.</p>
+</section>
+<section id="temas"><h2>Qué se ha preguntado</h2><!-- historico --></section>
+<section id="actualidad"><h2>Novedades en España</h2><!-- novedades --></section>
+<footer><a href="./">Volver al simulacro →</a><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-17429">Convocatoria oficial</a></footer>
+</main></body></html>

@@ -1,0 +1,37 @@
+# Simulacro MIR 2027 · Medicina
+
+[Hacer el simulacro](https://pablovalle.github.io/simulacro-mir-2027/) · [Explorar tendencias y novedades](https://pablovalle.github.io/simulacro-mir-2027/estudio.html)
+
+Examen de práctica independiente para la convocatoria del **23 de enero de 2027**. Sigue el formato de la [Orden SND/854/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-17429). Las preguntas son originales y los casos clínicos son ficticios.
+
+## Cómo usarlo
+
+- En **examen** tienes 4 horas y 30 minutos. Puedes revisar tu selección antes de terminar. El tiempo sigue corriendo al cerrar la pestaña.
+- En **práctica** puedes consultar la respuesta, el razonamiento y la referencia de cada pregunta al corregirla.
+- Las primeras 200 preguntas dan 3 puntos por acierto, restan 1 por error y dejan los blancos a cero. Las netas equivalen a aciertos menos errores divididos entre tres. Por ejemplo, 140 aciertos, 45 errores y 15 blancos dan 375 puntos brutos y 125 netas.
+- Las 10 reservas se corrigen por separado. En la prueba oficial la comisión determina qué reservas sustituyen a las preguntas anuladas. El simulacro no estima la puntuación normalizada ni el número de orden.
+- El progreso queda en el almacenamiento local de ese navegador. Si borras los datos del sitio o cambias de dispositivo, no se transfiere el intento.
+
+## Cómo se eligieron los temas
+
+El [análisis histórico](investigacion/historico.md) estudia los temas de exámenes anteriores. El [gráfico por especialidad](https://pablovalle.github.io/simulacro-mir-2027/estudio.html#materias) compara además los recuentos de [ApruebaMIR](https://apruebamir.com/mir-en-datos) y [RadarMIR](https://radarmir.com/estadisticas) en su propia clasificación. Ambos cubren años comunes y sus totales no deben sumarse. La proporción se calcula dentro de cada periodo para tener en cuenta los cambios de longitud de la prueba.
+
+El [repaso de novedades](investigacion/novedades.md) explica por qué ciertos cambios en España merecen estudio. La distribución del simulacro es docente. Combina áreas frecuentes y menos representadas, sin atribuir probabilidades a preguntas futuras. Los hallazgos de exploraciones y pruebas de imagen se describen en texto.
+
+Material educativo elaborado con ayuda de IA. Incluye referencias para contrastar las correcciones. La revisión puede dejar errores y no equivale a una validación clínica oficial. La autorización de un medicamento para una indicación, su comercialización y su financiación pública son conceptos distintos. Para comunicar una posible errata, [abre una incidencia](https://github.com/pablovalle/simulacro-mir-2027/issues/new) indicando el comienzo del enunciado y una referencia española, sin datos personales.
+
+## Mantenimiento
+
+La web es estática y se publica desde la raíz de la rama `main` en GitHub Pages. Se debe acceder por HTTP o HTTPS, ya que el navegador carga los datos mediante `fetch`. Las claves de respuesta son públicas. No hay cuentas ni se envían respuestas a un servidor de corrección.
+
+Los diez archivos de autoría siguen el [esquema del banco](CONTRATO.md). Los identificadores internos son estables y el orden de presentación intercala especialidades. Para regenerar los datos y la página de estudio desde la raíz se utiliza Python 3 con `requests` y `Markdown`.
+
+```sh
+python3 scripts/banco.py
+python3 scripts/banco.py --check
+python3 -m unittest discover -s tests
+python3 scripts/tendencias.py
+python3 scripts/estudio.py
+```
+
+El cálculo de tendencias necesita acceso a las dos fuentes. Revisa sus periodos y categorías antes de actualizar la serie almacenada. Para modificar la página de estudio, edita los informes, la plantilla de `scripts` o sus recursos en `assets` y vuelve a generarla.

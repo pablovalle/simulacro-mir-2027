@@ -1,0 +1,349 @@
+{
+  "ApruebaMIR": {
+    "url": "https://apruebamir.com/mir-en-datos",
+    "inicio": 2015,
+    "totales": [
+      1360,
+      605,
+      630
+    ],
+    "areas": {
+      "Digestivo": [
+        117,
+        40,
+        46
+      ],
+      "Cardiología": [
+        88,
+        43,
+        47
+      ],
+      "Neurología": [
+        73,
+        50,
+        34
+      ],
+      "Infecciosas": [
+        85,
+        30,
+        37
+      ],
+      "Neumología": [
+        85,
+        30,
+        35
+      ],
+      "Pediatría": [
+        70,
+        32,
+        33
+      ],
+      "Ginecología": [
+        62,
+        34,
+        32
+      ],
+      "Estadística": [
+        81,
+        19,
+        12
+      ],
+      "Endocrinología": [
+        45,
+        36,
+        31
+      ],
+      "Traumatología": [
+        46,
+        29,
+        31
+      ],
+      "Hematología": [
+        64,
+        19,
+        21
+      ],
+      "Urgencias": [
+        58,
+        18,
+        27
+      ],
+      "Reumatología": [
+        53,
+        24,
+        22
+      ],
+      "Psiquiatría": [
+        49,
+        25,
+        22
+      ],
+      "Nefrología": [
+        51,
+        21,
+        22
+      ],
+      "Farmacología": [
+        38,
+        17,
+        12
+      ],
+      "Otorrinolaringología": [
+        29,
+        12,
+        21
+      ],
+      "Dermatología": [
+        25,
+        13,
+        20
+      ],
+      "Oncología": [
+        27,
+        9,
+        16
+      ],
+      "Geriatría": [
+        17,
+        16,
+        18
+      ],
+      "Oftalmología": [
+        23,
+        10,
+        14
+      ],
+      "Medicina legal y bioética": [
+        26,
+        11,
+        10
+      ],
+      "Inmunología": [
+        22,
+        13,
+        10
+      ],
+      "Medicina Preventiva": [
+        26,
+        6,
+        12
+      ],
+      "Complementarias": [
+        23,
+        8,
+        11
+      ],
+      "Urología": [
+        25,
+        4,
+        13
+      ],
+      "Fisiología": [
+        16,
+        12,
+        8
+      ],
+      "Genética": [
+        18,
+        7,
+        7
+      ],
+      "Anatomía patológica": [
+        13,
+        11,
+        3
+      ],
+      "Otras asignaturas": [
+        4,
+        5,
+        1
+      ],
+      "Anestesia": [
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  "RadarMIR": {
+    "url": "https://radarmir.com/estadisticas",
+    "inicio": 2013,
+    "totales": [
+      1768,
+      583,
+      611
+    ],
+    "areas": {
+      "Cardiología": [
+        152,
+        49,
+        64
+      ],
+      "Digestivo": [
+        144,
+        38,
+        37
+      ],
+      "Infecciosas": [
+        139,
+        39,
+        38
+      ],
+      "Neurología y Neurocirugía": [
+        115,
+        50,
+        41
+      ],
+      "Neumología": [
+        104,
+        30,
+        32
+      ],
+      "Estadística y Epidemiología": [
+        115,
+        22,
+        18
+      ],
+      "Hematología": [
+        96,
+        28,
+        29
+      ],
+      "Nefrología": [
+        87,
+        32,
+        27
+      ],
+      "Endocrinología y Metabolismo": [
+        79,
+        33,
+        29
+      ],
+      "Ginecología y Obstetricia": [
+        82,
+        27,
+        29
+      ],
+      "Cirugía General": [
+        65,
+        19,
+        36
+      ],
+      "Psiquiatría": [
+        58,
+        22,
+        26
+      ],
+      "Traumatología": [
+        47,
+        24,
+        28
+      ],
+      "Reumatología": [
+        61,
+        19,
+        13
+      ],
+      "Dermatología": [
+        49,
+        13,
+        26
+      ],
+      "Pediatría": [
+        50,
+        18,
+        18
+      ],
+      "Farmacología": [
+        45,
+        13,
+        8
+      ],
+      "Oncología": [
+        28,
+        13,
+        18
+      ],
+      "Urología": [
+        39,
+        6,
+        12
+      ],
+      "Oftalmología": [
+        28,
+        11,
+        15
+      ],
+      "Bioética y Medicina Legal": [
+        31,
+        10,
+        7
+      ],
+      "Geriatría": [
+        12,
+        11,
+        17
+      ],
+      "Inmunología": [
+        18,
+        8,
+        7
+      ],
+      "Anestesiología": [
+        17,
+        3,
+        10
+      ],
+      "Fisiología": [
+        14,
+        7,
+        9
+      ],
+      "Medicina Familiar y Comunitaria": [
+        16,
+        12,
+        2
+      ],
+      "Alergología": [
+        12,
+        8,
+        3
+      ],
+      "Genética": [
+        14,
+        7,
+        2
+      ],
+      "Otorrinolaringología": [
+        11,
+        2,
+        4
+      ],
+      "Anatomía": [
+        13,
+        1,
+        1
+      ],
+      "Bioquímica": [
+        6,
+        5,
+        3
+      ],
+      "Urgencias": [
+        11,
+        2,
+        1
+      ],
+      "Radiología": [
+        8,
+        1,
+        1
+      ],
+      "Anatomía Patológica": [
+        2,
+        0,
+        0
+      ]
+    }
+  }
+}
