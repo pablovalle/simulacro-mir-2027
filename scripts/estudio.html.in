@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Qué repasar · Simulacro MIR 2027</title>
+<link rel="icon" href="./assets/mir-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/fonts.css">
 <link rel="stylesheet" href="./assets/estudio.css">
 <script src="./assets/estudio.js" defer></script>
 </head>

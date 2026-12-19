@@ -46,7 +46,7 @@ if __name__ == '__main__':
     recursos = Recursos()
     for pagina in ['index.html', 'estudio.html']:
         recursos.feed(Path(pagina).read_text())
-    archivos = recursos.archivos | {'index.html','estudio.html','data/banco.json','data/tendencias.json'}
+    archivos = recursos.archivos | {str(p) for p in Path('assets/fonts').glob('*.woff2')} | {'index.html','estudio.html','data/banco.json','data/tendencias.json'}
     if '--local' in sys.argv:
         for nombre in sorted(archivos):
             if not Path(nombre).is_file():

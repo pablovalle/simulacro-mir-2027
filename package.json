@@ -1,0 +1,10 @@
+{
+  "name": "simulacro-mir-2027",
+  "private": true,
+  "scripts": {
+    "test": "node tests/app.cjs && node tests/study.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

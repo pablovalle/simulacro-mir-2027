@@ -37,3 +37,9 @@ python3 scripts/estudio.py
 El cálculo de tendencias necesita acceso a las dos fuentes. Revisa sus periodos y categorías antes de actualizar la serie almacenada. Para modificar la página de estudio, edita los informes, la plantilla de `scripts` o sus recursos en `assets` y vuelve a generarla.
 
 El [análisis léxico de 2000 a 2012](investigacion/archivo.md) se reproduce con `python3 scripts/archivo.py`. Para comprobar los archivos enlazados antes de publicar, ejecuta `python3 scripts/verificar_pages.py --local`. Después del despliegue, usa `python3 scripts/verificar_pages.py` para contrastar el contenido publicado con los archivos locales.
+
+Las pruebas de interacción en Chromium se ejecutan con Node.js, `npm ci` y `CHROMIUM=/ruta/al/ejecutable npm test`. Simulan una subruta de Pages mediante interceptación local, con el banco real. Comprueban ambos modos, el reloj, las reservas, el almacenamiento, los filtros, el ajuste a pantallas pequeñas y las 210 correcciones. Para verificar también las fuentes por HTTP se puede usar `python3 scripts/banco.py --check --urls`. Un estado HTTP correcto no demuestra por sí solo validez clínica.
+
+Con `python3 scripts/cima.py` se consultan los registros reconocibles de las fichas de CIMA citadas. El estado administrativo no sustituye la comprobación de la indicación en la sección 4.1 ni el estudio de las contraindicaciones de la sección 4.3.
+
+Las fuentes tipográficas Inter y Fraunces se sirven desde el propio repositorio con sus [licencias OFL](assets/fonts/).
