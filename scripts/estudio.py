@@ -10,6 +10,6 @@ def informe(nombre):
     return markdown.markdown(texto, extensions=['tables','sane_lists','fenced_code'])
 
 base = Path('scripts/estudio.html.in').read_text()
-for nombre in ['historico','novedades']:
+for nombre in ['historico','archivo','novedades']:
     base = base.replace('<!-- '+nombre+' -->', informe(nombre))
 Path('estudio.html').write_text(base)

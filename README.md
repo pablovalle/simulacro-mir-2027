@@ -8,7 +8,7 @@ Examen de práctica independiente para la convocatoria del **23 de enero de 2027
 
 - En **examen** tienes 4 horas y 30 minutos. Puedes revisar tu selección antes de terminar. El tiempo sigue corriendo al cerrar la pestaña.
 - En **práctica** puedes consultar la respuesta, el razonamiento y la referencia de cada pregunta al corregirla.
-- Las primeras 200 preguntas dan 3 puntos por acierto, restan 1 por error y dejan los blancos a cero. Las netas equivalen a aciertos menos errores divididos entre tres. Por ejemplo, 140 aciertos, 45 errores y 15 blancos dan 375 puntos brutos y 125 netas.
+- Las primeras 200 preguntas dan 3 puntos por acierto, restan 1 por error y dejan los blancos a cero. Las netas se calculan restando un tercio de punto por fallo al número de aciertos. Por ejemplo, 140 aciertos, 45 errores y 15 blancos dan 375 puntos brutos y 125 netas.
 - Las 10 reservas se corrigen por separado. En la prueba oficial la comisión determina qué reservas sustituyen a las preguntas anuladas. El simulacro no estima la puntuación normalizada ni el número de orden.
 - El progreso queda en el almacenamiento local de ese navegador. Si borras los datos del sitio o cambias de dispositivo, no se transfiere el intento.
 
@@ -24,7 +24,7 @@ Material educativo elaborado con ayuda de IA. Incluye referencias para contrasta
 
 La web es estática y se publica desde la raíz de la rama `main` en GitHub Pages. Se debe acceder por HTTP o HTTPS, ya que el navegador carga los datos mediante `fetch`. Las claves de respuesta son públicas. No hay cuentas ni se envían respuestas a un servidor de corrección.
 
-Los diez archivos de autoría siguen el [esquema del banco](CONTRATO.md). Los identificadores internos son estables y el orden de presentación intercala especialidades. Para regenerar los datos y la página de estudio desde la raíz se utiliza Python 3 con `requests` y `Markdown`.
+Los diez archivos de autoría siguen el [esquema del banco](CONTRATO.md). Los identificadores internos son estables y el orden de presentación intercala especialidades. Para regenerar los datos y la página de estudio desde la raíz se utiliza Python 3 con `requests`, `beautifulsoup4` y `Markdown`.
 
 ```sh
 python3 scripts/banco.py
@@ -35,3 +35,5 @@ python3 scripts/estudio.py
 ```
 
 El cálculo de tendencias necesita acceso a las dos fuentes. Revisa sus periodos y categorías antes de actualizar la serie almacenada. Para modificar la página de estudio, edita los informes, la plantilla de `scripts` o sus recursos en `assets` y vuelve a generarla.
+
+El [análisis léxico de 2000 a 2012](investigacion/archivo.md) se reproduce con `python3 scripts/archivo.py`. Para comprobar los archivos enlazados antes de publicar, ejecuta `python3 scripts/verificar_pages.py --local`. Después del despliegue, usa `python3 scripts/verificar_pages.py` para contrastar el contenido publicado con los archivos locales.
