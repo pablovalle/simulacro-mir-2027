@@ -1,0 +1,338 @@
+[
+  {
+    "id": 85,
+    "area": "Infecciosas y microbiología",
+    "tema": "Profilaxis preexposición al VIH",
+    "enunciado": "Varón de 34 años, hombre que tiene sexo con hombres, acude interesado en iniciar profilaxis preexposición al VIH. En el último año ha tenido 14 parejas sexuales, relaciones anales sin preservativo de forma habitual y una sífilis tratada hace 6 meses. Se confirma serología VIH negativa, VHB y VHC negativos, creatinina normal y filtrado glomerular de 105 ml/min/1,73 m². ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Iniciar tenofovir alafenamida/emtricitabina diario, por su menor toxicidad renal.",
+      "Prescribir tenofovir disoproxil/emtricitabina diario y controlar VIH y creatinina a las 4 semanas.",
+      "Aplicar la pauta a demanda 2-1-1, que es la única financiada en el SNS para este perfil.",
+      "Diferir la PrEP hasta comprobar la negativización serológica de la sífilis previa."
+    ],
+    "correcta": 1,
+    "explicacion": "El perfil cumple criterios de PrEP financiada en el SNS: hombre que tiene sexo con hombres con más de 10 parejas sexuales en el último año, relaciones anales sin preservativo y al menos una ITS bacteriana reciente. La pauta es tenofovir disoproxil/emtricitabina diario y el seguimiento incluye serología de VIH y control renal a las 4 semanas, además de cribado periódico de ITS. Tenofovir alafenamida/emtricitabina no está autorizado para PrEP, el manual español recomienda la pauta diaria y una ITS previa no contraindica la PrEP, sino que forma parte de los criterios de elegibilidad.",
+    "fuente": "Manual para la implementación de un programa de Profilaxis Preexposición al VIH en España (Ministerio de Sanidad, actualización diciembre 2021), apartados 3 y 4 y tabla 2",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/vihSida/PrEP/docs/Manual_PrEP_FINAL.pdf"
+  },
+  {
+    "id": 86,
+    "area": "Infecciosas y microbiología",
+    "tema": "Tratamiento antirretroviral en coinfección VIH-tuberculosis",
+    "enunciado": "Varón de 38 años con VIH-1, sin resistencia conocida ni sospechada a los inhibidores de la integrasa. Recibe dolutegravir 50 mg una vez al día junto con otros antirretrovirales. Se diagnostica tuberculosis pulmonar y se inicia una pauta que incluye rifampicina. Si se mantienen ambos medicamentos, ¿qué pauta de dolutegravir indica su ficha técnica española durante la administración conjunta?",
+    "opciones": [
+      "50 mg dos veces al día.",
+      "50 mg una vez al día, separándolo 12 horas de la rifampicina.",
+      "100 mg en una única toma al día.",
+      "25 mg dos veces al día."
+    ],
+    "correcta": 0,
+    "explicacion": "La rifampicina induce UGT1A1 y CYP3A y reduce la exposición al dolutegravir. En adultos sin resistencia a los inhibidores de la integrasa, la ficha técnica recomienda 50 mg dos veces al día durante la coadministración. Separar las tomas no evita la inducción enzimática y una toma diaria de 100 mg no es el régimen indicado.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Tivicay 50 mg, apartado 4.5, interacción con rifampicina",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/113892001/FT_113892001.html"
+  },
+  {
+    "id": 87,
+    "area": "Infecciosas y microbiología",
+    "tema": "Sífilis en la gestación",
+    "enunciado": "Mujer de 28 años, embarazada de 15 semanas, consulta por úlcera genital indolora de dos semanas y adenopatía inguinal. La serología treponémica y el RPR son positivos, con título 1:16. Alergología ha confirmado una alergia inmediata a la penicilina mediada por IgE. ¿Cuál es el tratamiento indicado?",
+    "opciones": [
+      "Doxiciclina 100 mg cada 12 horas por vía oral durante 14 días.",
+      "Ceftriaxona 500 mg intramuscular en dosis única.",
+      "Azitromicina 1 g por vía oral en dosis única.",
+      "Penicilina G benzatina 2,4 millones UI IM en dosis única, tras desensibilizar."
+    ],
+    "correcta": 3,
+    "explicacion": "La sífilis precoz se trata con penicilina G benzatina 2,4 millones de UI intramuscular en dosis única. En la gestación la penicilina es el único tratamiento de elección incluso en pacientes alérgicas, por lo que debe realizarse desensibilización previa. Doxiciclina está contraindicada en el embarazo, azitromicina no es fiable por resistencias y ceftriaxona no es la pauta de elección de la sífilis precoz ni de la gestación.",
+    "fuente": "Documento de consenso sobre diagnóstico y tratamiento de las infecciones de transmisión sexual en adultos, niños y adolescentes (SEIMC/Ministerio de Sanidad, 2026), apartados 4.6 Tratamiento y 4.7 Situaciones especiales",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/DC_manejo_ITS_20260415.pdf"
+  },
+  {
+    "id": 88,
+    "area": "Infecciosas y microbiología",
+    "tema": "Infección gonocócica y resistencias",
+    "enunciado": "Varón de 26 años y 72 kg con secreción uretral purulenta y disuria. Se confirma infección uretral no complicada por Neisseria gonorrhoeae y se descarta coinfección por Chlamydia trachomatis. No refiere alergias. Según el documento de consenso español sobre ITS de 2026, ¿qué pauta se recomienda de primera elección para este paciente?",
+    "opciones": [
+      "Ceftriaxona 1 g intramuscular en dosis única.",
+      "Cefixima 400 mg oral en dosis única.",
+      "Ceftriaxona 500 mg intramuscular en dosis única.",
+      "Azitromicina 1 g oral en dosis única."
+    ],
+    "correcta": 2,
+    "explicacion": "Para la gonococia uretral no complicada, el consenso español recomienda ceftriaxona intramuscular en una dosis de 500 mg en personas de menos de 150 kg y de 1 g a partir de 150 kg. La cefixima oral no es la primera opción y la azitromicina en monoterapia no es la pauta indicada. Se ha descartado la coinfección por clamidia.",
+    "fuente": "Ministerio de Sanidad. Documento de consenso sobre diagnóstico y tratamiento de las ITS (2026), infección por N. gonorrhoeae, regímenes terapéuticos",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/DC_manejo_ITS_20260415.pdf"
+  },
+  {
+    "id": 89,
+    "area": "Infecciosas y microbiología",
+    "tema": "Infección urogenital por Chlamydia trachomatis",
+    "enunciado": "Mujer de 22 años, asintomática, acude tras conocer que su pareja tiene uretritis. La amplificación de ácidos nucleicos en orina de primera micción resulta positiva para Chlamydia trachomatis. No está embarazada y no presenta dolor abdominal ni fiebre. ¿Cuál es la pauta de elección?",
+    "opciones": [
+      "Doxiciclina 100 mg cada 12 horas por vía oral durante 7 días.",
+      "Azitromicina 1 g por vía oral en dosis única.",
+      "Doxiciclina 100 mg cada 12 horas por vía oral durante 14 días.",
+      "Levofloxacino 500 mg al día por vía oral durante 7 días."
+    ],
+    "correcta": 0,
+    "explicacion": "La doxiciclina 100 mg cada 12 horas durante 7 días es el tratamiento de elección de la infección urogenital no complicada por C. trachomatis. Azitromicina 1 g en dosis única es una alternativa, pero se asocia a más fracasos terapéuticos en varones; la pauta de 14 días se reserva a orquiepididimitis y levofloxacino es una alternativa de segunda línea. Además deben realizarse cribado de otras ITS y estudio de contactos.",
+    "fuente": "Documento de consenso sobre diagnóstico y tratamiento de las infecciones de transmisión sexual en adultos, niños y adolescentes (SEIMC/Ministerio de Sanidad, 2026), apartado 3.1.4.4 Tratamiento y tabla 3",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/DC_manejo_ITS_20260415.pdf"
+  },
+  {
+    "id": 90,
+    "area": "Infecciosas y microbiología",
+    "tema": "Mpox",
+    "enunciado": "Varón de 37 años, hombre que tiene sexo con hombres, presenta fiebre, cefalea, mialgias y adenopatías inguinales dolorosas; dos días después aparecen lesiones vesiculopustulosas umbilicadas perianales y genitales, algunas con costra. Refiere relaciones sexuales sin preservativo en los últimos 10 días. Se confirma mpox mediante PCR. Sin criterios de gravedad, se decide manejo ambulatorio. ¿Qué medida de control es correcta?",
+    "opciones": [
+      "Aislamiento domiciliario obligatorio durante 21 días completos, aunque las lesiones ya hayan cicatrizado.",
+      "Cuarentena de 21 días para todos los contactos estrechos, con control diario de temperatura.",
+      "Evitar contacto físico y relaciones sexuales hasta la cicatrización completa, sin aislamiento si las lesiones pueden cubrirse.",
+      "Mantener relaciones sexuales solo si las lesiones permanecen cubiertas y el paciente no tiene fiebre."
+    ],
+    "correcta": 2,
+    "explicacion": "En los casos no hospitalizados con enfermedad leve no es necesario el aislamiento domiciliario, aunque deben minimizarse las interacciones y evitarse el contacto físico y las relaciones sexuales hasta que todas las lesiones hayan cicatrizado, las costras se hayan caído y se forme nueva piel; las lesiones deben permanecer cubiertas. Si son tan numerosas que no pueden cubrirse, se aconseja aislamiento domiciliario. Los contactos estrechos no realizan cuarentena, pero deben extremar precauciones durante 21 días.",
+    "fuente": "Protocolo de vigilancia de mpox. Sistema de Vigilancia de las Enfermedades Transmisibles. Red Estatal de Vigilancia en Salud Pública (2026), apartados Medidas ante un caso y Medidas ante los contactos",
+    "url": "https://cne.isciii.es/documents/d/cne/its-prot-vig-mpox"
+  },
+  {
+    "id": 91,
+    "area": "Infecciosas y microbiología",
+    "tema": "Fiebre del Nilo Occidental",
+    "enunciado": "Mujer de 68 años residente en una zona de marismas del suroeste de España acude en agosto por fiebre de 3 días, desorientación y debilidad en miembros inferiores. El líquido cefalorraquídeo muestra pleocitosis linfocitaria y proteinorraquia elevada; la PCR para virus del Nilo Occidental en LCR es negativa, pero se detectan IgM específicas en LCR. ¿Qué afirmación es correcta?",
+    "opciones": [
+      "La negatividad de la PCR en LCR descarta la infección por el virus del Nilo Occidental.",
+      "La detección de IgM específicas en LCR confirma el caso y el principal vector en España es Culex.",
+      "El reservorio principal es el ser humano y la transmisión habitual entre personas es respiratoria.",
+      "La detección aislada de IgG en suero es criterio de caso confirmado sin neutralización."
+    ],
+    "correcta": 1,
+    "explicacion": "Un caso confirmado de fiebre del Nilo Occidental puede establecerse por aislamiento viral, detección de ácido nucleico, IgM específicas en LCR o IgM e IgG específicas en suero confirmadas por neutralización. La PCR negativa en LCR no excluye la enfermedad, dada la corta y baja viremia. El reservorio principal son las aves y el vector más implicado en España es el mosquito del género Culex; la transmisión entre personas es muy rara. La IgG aislada en suero no confirma el caso.",
+    "fuente": "Protocolo de vigilancia de fiebre del Nilo Occidental. Sistema de Vigilancia de las Enfermedades Transmisibles. Red Estatal de Vigilancia en Salud Pública (2026), apartados Descripción de la enfermedad y Definición de caso",
+    "url": "https://cne.isciii.es/documents/d/cne/protocolo-vigilancia-fiebre-nilo-occidental?download=true"
+  },
+  {
+    "id": 92,
+    "area": "Infecciosas y microbiología",
+    "tema": "Neumonía adquirida en la comunidad",
+    "enunciado": "Mujer de 32 años, sin enfermedades crónicas y no fumadora, consulta por fiebre de 39 °C, tos productiva y dolor torácico de 4 días de evolución. A la auscultación hay crepitantes en la base derecha y la radiografía muestra una consolidación lobar. Tensión arterial 110/70 mmHg, frecuencia cardiaca 96 lpm, frecuencia respiratoria 22/min, saturación de oxígeno 96%; no presenta confusión y tiene menos de 65 años. ¿Cuál es el tratamiento empírico de elección?",
+    "opciones": [
+      "Amoxicilina/ácido clavulánico 875/125 mg cada 8 horas durante 5-7 días.",
+      "Azitromicina 500 mg cada 24 horas durante 3 días.",
+      "Levofloxacino 500 mg cada 24 horas durante 5-7 días.",
+      "Amoxicilina 1 g cada 8 horas durante 5-7 días."
+    ],
+    "correcta": 3,
+    "explicacion": "La paciente tiene una neumonía adquirida en la comunidad con CRB-65 de 0 y sin comorbilidades, por lo que puede tratarse de forma ambulatoria. La guía recomienda amoxicilina 1 g cada 8 horas durante 5-7 días en adultos menores de 65 años sin enfermedades crónicas. Amoxicilina/ácido clavulánico se reserva a pacientes de 65 años o más o con comorbilidades que aumentan el riesgo de H. influenzae; azitromicina se plantea ante sospecha de gérmenes atípicos y levofloxacino en alergia a betalactámicos o fracaso terapéutico.",
+    "fuente": "Guía Terapéutica SACYL. Neumonía adquirida en la comunidad (2022), apartados Diagnóstico y valoración pronóstica y Selección de tratamiento",
+    "url": "https://www.saludcastillayleon.es/portalmedicamento/es/estrategias-programas/antimicrobianos/revision-guias-sacyl-pran-proa.ficheros/2274133-Neumon%C3%ADa%20adquirida%20en%20la%20comunidad_DTAF_Gu%C3%ADa_13oct-22.pdf"
+  },
+  {
+    "id": 93,
+    "area": "Infecciosas y microbiología",
+    "tema": "Estudio de contactos de tuberculosis",
+    "enunciado": "Niño de 4 años conviviente de un adulto con tuberculosis pulmonar bacilífera. La prueba de la tuberculina, leída a las 72 horas, es de 0 mm y la radiografía de tórax es normal. El niño está asintomático y no tiene inmunodepresión. ¿Qué conducta está indicada?",
+    "opciones": [
+      "Iniciar quimioprofilaxis primaria y repetir PT/IGRA a las 8-12 semanas; tratar si se positiviza.",
+      "No administrar tratamiento ni repetir pruebas, porque una PT de 0 mm descarta la infección tuberculosa.",
+      "Iniciar tratamiento antituberculoso completo con cuatro fármacos dos meses y dos fármacos cuatro meses.",
+      "Repetir la prueba de la tuberculina a los 6 meses y no administrar tratamiento hasta que aparezcan síntomas."
+    ],
+    "correcta": 0,
+    "explicacion": "En contactos menores de 5 años de un caso bacilífero, con prueba de la tuberculina o IGRA negativos y radiografía de tórax normal, está indicada la quimioprofilaxis primaria y repetir la PT o el IGRA a las 8-12 semanas. Si la repetición es negativa, se interrumpe el tratamiento; si se positiviza, se continúa como tratamiento de la infección tuberculosa tras descartar enfermedad. Una PT negativa precoz no descarta infección por el periodo ventana, y el tratamiento completo con cuatro fármacos se reserva a la enfermedad activa.",
+    "fuente": "Protocolo de vigilancia de tuberculosis. Sistema de Vigilancia de las Enfermedades Transmisibles. Red Estatal de Vigilancia en Salud Pública (2026), apartado Medidas ante los contactos",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/tuberculosis/documentosTecnicosRelevantes/docs/PROTOCOLO_VIGILANCIA_TUBERCULOSIS.pdf"
+  },
+  {
+    "id": 94,
+    "area": "Infecciosas y microbiología",
+    "tema": "Cistitis aguda no complicada y uso prudente de antibióticos",
+    "enunciado": "Mujer de 31 años, no embarazada, con disuria, polaquiuria y urgencia miccional de 2 días, sin fiebre ni dolor lumbar. No tiene alergias ni alteraciones renales. Ante la elevada prevalencia de resistencias a quinolonas y la necesidad de un uso prudente de antibióticos, ¿cuál es el tratamiento empírico de elección?",
+    "opciones": [
+      "Ciprofloxacino 500 mg cada 12 horas durante 7 días.",
+      "Fosfomicina trometamol 3 g por vía oral en dosis única.",
+      "Nitrofurantoína 100 mg cada 12 horas durante 5 días.",
+      "Cefuroxima 250 mg cada 12 horas durante 5 días."
+    ],
+    "correcta": 1,
+    "explicacion": "En la cistitis aguda no complicada de la mujer, la guía recomienda fosfomicina trometamol 3 g por vía oral en dosis única como tratamiento de elección. Nitrofurantoína durante 5 días y cefuroxima durante 5 días son alternativas. Las fluoroquinolonas deben reservarse a infecciones recurrentes o guiadas por antibiograma, tanto por las resistencias de E. coli como por la política de uso prudente de antibióticos. Ante fiebre o dolor lumbar debe descartarse pielonefritis y no se aconsejan fosfomicina ni nitrofurantoína.",
+    "fuente": "Guía Terapéutica SACYL. Infección urinaria. Cistitis aguda no complicada en la mujer, apartados Introducción y Selección de tratamiento",
+    "url": "https://www.saludcastillayleon.es/portalmedicamento/es/estrategias-programas/antimicrobianos/revision-guias-sacyl-pran-proa.ficheros/2045497-Infecci%C3%B3n%20urinaria.Cistitis%20aguda%20no%20complicada%20en%20mujer.pdf"
+  },
+  {
+    "id": 95,
+    "area": "Infecciosas y microbiología",
+    "tema": "Infección por Clostridioides difficile",
+    "enunciado": "Varón de 74 años ingresado por neumonía adquirida en la comunidad. Tras cinco días de ceftriaxona y levofloxacino desarrolla diarrea líquida, dolor abdominal y leucocitosis de 13.000/µl; la toxina A/B de C. difficile en heces es positiva. No presenta hipotensión, íleo paralítico ni megacolon, y la creatinina es normal. Se opta por un antibiótico macrocíclico que inhibe la ARN polimerasa bacteriana. ¿Qué opción identifica ese fármaco y su pauta oral estándar autorizada en adultos?",
+    "opciones": [
+      "Metronidazol 500 mg cada 8 horas durante 10 días.",
+      "Vancomicina 125 mg cada 6 horas durante 10 días.",
+      "Ciprofloxacino 500 mg cada 12 horas durante 7 días.",
+      "Fidaxomicina 200 mg cada 12 horas durante 10 días."
+    ],
+    "correcta": 3,
+    "explicacion": "La fidaxomicina inhibe la síntesis de ARN al actuar sobre la ARN polimerasa bacteriana. La pauta oral estándar autorizada en adultos para la infección por C. difficile es de 200 mg cada 12 horas durante 10 días. La vancomicina oral también se utiliza en esta infección, pero es un glucopéptido que inhibe la síntesis de la pared bacteriana.",
+    "fuente": "Ficha técnica DIFICLIR 200 mg comprimidos recubiertos con película (AEMPS-CIMA), secciones 4.1, 4.2 y 5.1",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/11733004/FT_11733004.html"
+  },
+  {
+    "id": 96,
+    "area": "Infecciosas y microbiología",
+    "tema": "Diagnóstico de hepatitis C",
+    "enunciado": "Mujer de 48 años con antecedente de transfusiones sanguíneas antes de 1990. En una analítica rutinaria presenta anticuerpos anti-VHC positivos y transaminasas normales. ¿Cuál es el siguiente paso más adecuado?",
+    "opciones": [
+      "Repetir la serología anti-VHC a los 6 meses y derivar solo si persiste positiva.",
+      "Realizar biopsia hepática para valorar fibrosis antes de cualquier otra prueba.",
+      "Determinar el ARN del VHC en la misma muestra para confirmar infección activa.",
+      "Considerar hepatitis C resuelta y no realizar más estudios."
+    ],
+    "correcta": 2,
+    "explicacion": "Ante un resultado positivo de anticuerpos anti-VHC debe confirmarse la viremia con ARN del VHC o antígeno core en la misma muestra, preferiblemente en un solo paso. Si el ARN es positivo se confirma infección activa y se deriva para valoración y tratamiento con antivirales de acción directa. La serología puede permanecer positiva tras una infección resuelta, por lo que no distingue infección activa; la biopsia hepática no es el primer paso diagnóstico.",
+    "fuente": "Guía de cribado de la infección por el VHC (Ministerio de Sanidad, revisión 2022), apartado 6.2 Técnicas de laboratorio para el diagnóstico y diagnóstico en un solo paso",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/hepatitis/hepatitisC/docs/GUIIA_DE_CRIBADO_DE_LA_INFECCION_POR_EL_VHC_2020_rev21-10-2022.pdf"
+  },
+  {
+    "id": 97,
+    "area": "Inmunología y alergia",
+    "tema": "Anafilaxia y adrenalina autoinyectable",
+    "enunciado": "Niño de 5 años con alergia a proteínas de leche de vaca, de 20 kg de peso, presenta urticaria generalizada, vómitos y sibilancias tras ingerir helado. Se le administra adrenalina intramuscular y responde adecuadamente. Al alta se decide prescribir un autoinyector de adrenalina. ¿Qué dispositivo y dosis son los adecuados?",
+    "opciones": [
+      "Autoinyector de 300 microgramos, con prescripción de un solo dispositivo.",
+      "Autoinyector de 150 microgramos, con prescripción de dos dispositivos.",
+      "Autoinyector de 300 microgramos, con prescripción de dos dispositivos.",
+      "No está indicado el autoinyector hasta que el niño supere los 30 kg."
+    ],
+    "correcta": 1,
+    "explicacion": "JEXT está indicado en el tratamiento de emergencia de la anafilaxia. En pacientes de 15 a 30 kg la dosis habitual es de 150 microgramos, mientras que por encima de 30 kg se prescribe la presentación de 300 microgramos. Se recomienda prescribir dos autoinyectores y adiestrar al paciente y a sus cuidadores, porque si no hay mejoría o empeora puede ser necesaria una segunda dosis a los 5-15 minutos. La gravedad del episodio con sibilancias y vómitos justifica el autoinyector independientemente del peso.",
+    "fuente": "Ficha técnica JEXT 150 microgramos solución inyectable en pluma precargada (AEMPS-CIMA), secciones 4.1 y 4.2.1",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/73186/FT_73186.html"
+  },
+  {
+    "id": 98,
+    "area": "Inmunología y alergia",
+    "tema": "Inmunodeficiencia variable común",
+    "enunciado": "Mujer de 35 años con neumonías de repetición (tres en dos años), bronquiectasias y diarrea crónica. Analítica: IgG 2,8 g/l, IgA 0,2 g/l, IgM 0,15 g/l; la respuesta de anticuerpos frente a polisacáridos neumocócicos tras vacunación es muy deficiente. Serología VIH negativa y proteinograma sin paraproteína. ¿Qué tratamiento de mantenimiento está indicado?",
+    "opciones": [
+      "Inmunoglobulina humana intravenosa o subcutánea de forma regular.",
+      "Corticoides sistémicos a dosis bajas de mantenimiento.",
+      "Profilaxis antibiótica indefinida con azitromicina, sin inmunoglobulinas.",
+      "Trasplante de progenitores hematopoyéticos como primera opción."
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadro es compatible con una inmunodeficiencia variable común: hipogammaglobulinemia con IgG, IgA e IgM bajas, infecciones sinopulmonares recurrentes, bronquiectasias y respuesta específica alterada, tras excluir causas secundarias. El tratamiento restitutivo con inmunoglobulinas por vía intravenosa o subcutánea está indicado en inmunodeficiencias primarias con alteración de la producción de anticuerpos y reduce las infecciones. Los corticoides no son tratamiento de mantenimiento, la profilaxis antibiótica puede ser de apoyo pero no sustituye la reposición y el trasplante se reserva a casos seleccionados.",
+    "fuente": "Ficha técnica PRIVIGEN 100 mg/ml solución para perfusión (AEMPS-CIMA), sección 4.1",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/08446001/FT_08446001.html"
+  },
+  {
+    "id": 99,
+    "area": "Inmunología y alergia",
+    "tema": "Angioedema hereditario",
+    "enunciado": "Varón de 28 años con episodios recurrentes de tumefacción facial, labial y abdominal, sin urticaria ni prurito, que ceden en 48-72 horas. Su padre tiene episodios similares. En una crisis con edema de glotis presenta estridor y disfonía; C4 bajo y C1-inhibidor disminuido. ¿Cuál es el tratamiento más adecuado?",
+    "opciones": [
+      "Adrenalina intramuscular y corticoides intravenosos.",
+      "Antihistamínico H1 intravenoso a dosis altas.",
+      "Icatibant 30 mg subcutáneo.",
+      "Ácido tranexámico intravenoso en dosis única."
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro es un angioedema hereditario por déficit de C1-inhibidor, mediado por bradicinina, que no responde a antihistamínicos, corticoides ni adrenalina. En la crisis aguda está indicado icatibant 30 mg por vía subcutánea, autorizado en adultos y niños mayores de 2 años con deficiencia del inhibidor de la esterasa C1; también pueden utilizarse concentrados de C1-inhibidor. El edema de glotis exige vigilancia estrecha de la vía aérea y valoración urgente para intubación si progresa.",
+    "fuente": "Ficha técnica FIRAZYR 30 mg solución inyectable en jeringa precargada (AEMPS-CIMA), secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/08461001/FT_08461001.html"
+  },
+  {
+    "id": 100,
+    "area": "Dermatología",
+    "tema": "Melanoma cutáneo",
+    "enunciado": "Mujer de 54 años acude por una lesión pigmentada asimétrica en la espalda de 8 mm, de crecimiento reciente, con bordes irregulares y dos tonalidades de marrón. ¿Cuál es la actitud inicial más adecuada?",
+    "opciones": [
+      "Realizar biopsia incisional de la zona más oscura y programar exéresis si confirma melanoma.",
+      "Aplicar crioterapia y revisar la lesión en 6 meses.",
+      "Practicar seguimiento fotográfico a los 6 meses antes de decidir biopsia.",
+      "Realizar biopsia escisional de la lesión completa con margen estrecho para estudio histológico."
+    ],
+    "correcta": 3,
+    "explicacion": "La lesión cumple varios criterios ABCDE: asimetría, bordes irregulares, color heterogéneo, diámetro mayor de 6 mm y evolución. Ante la sospecha de melanoma, la biopsia debe ser escisional e incluir la totalidad de la lesión con un margen ajustado de 1-2 mm, para permitir el estudio histológico completo y medir el espesor de Breslow. La biopsia parcial solo se considera cuando el tamaño o la localización hacen muy cruenta la exéresis completa; la crioterapia y el seguimiento diferido no son adecuados.",
+    "fuente": "Guía de práctica clínica de prevención y tratamiento del melanoma (Conselleria de Sanitat, Generalitat Valenciana), apartados 5.3 y 7.1.1",
+    "url": "https://www.san.gva.es/documents/3069046/5298007/V.5234-2006.pdf/cc016618-786a-f5cc-619a-365a18571893"
+  },
+  {
+    "id": 101,
+    "area": "Dermatología",
+    "tema": "Carcinoma basocelular avanzado",
+    "enunciado": "Varón de 78 años con carcinoma basocelular localmente avanzado en la mejilla, que invade estructuras profundas y no es susceptible de cirugía completa ni de radioterapia. El paciente está sintomático y se descarta enfermedad metastásica a distancia. ¿Qué tratamiento sistémico está autorizado en España?",
+    "opciones": [
+      "Vismodegib 150 mg por vía oral una vez al día.",
+      "Imiquimod 5% crema aplicada tres veces por semana.",
+      "Acitretina oral 25 mg al día.",
+      "Metotrexato oral 15 mg una vez por semana."
+    ],
+    "correcta": 0,
+    "explicacion": "Vismodegib está indicado en España para el carcinoma de células basales localmente avanzado no susceptible de cirugía ni radioterapia y para el carcinoma basocelular metastásico sintomático; la dosis es de 150 mg por vía oral una vez al día. Imiquimod tópico solo está autorizado para carcinomas basocelulares superficiales pequeños, no para enfermedad localmente avanzada; acitretina y metotrexato no tienen indicación autorizada en este tumor.",
+    "fuente": "Ficha técnica ERIVEDGE 150 mg cápsulas duras (AEMPS-CIMA), secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/113848001/FT_113848001.html"
+  },
+  {
+    "id": 102,
+    "area": "Dermatología",
+    "tema": "Psoriasis en placas y tratamiento biológico",
+    "enunciado": "Mujer de 46 años con psoriasis en placas moderada-grave que ha fracasado a tratamiento tópico y fototerapia; se decide iniciar secukinumab. En el cribado previo presenta una prueba de interferón gamma positiva (IGRA) con radiografía de tórax normal y está asintomática. ¿Qué actuación es correcta antes de iniciar el tratamiento?",
+    "opciones": [
+      "Iniciar secukinumab sin más controles, porque la radiografía normal descarta tuberculosis activa.",
+      "Contraindicar de forma definitiva secukinumab y mantener solo tratamiento tópico.",
+      "Tratar la infección tuberculosa latente según las directrices clínicas y valorar después secukinumab.",
+      "Repetir el IGRA a los 6 meses y, si se mantiene positivo, iniciar secukinumab sin tratamiento antituberculoso."
+    ],
+    "correcta": 2,
+    "explicacion": "Secukinumab puede reactivar una tuberculosis latente y está contraindicado en infecciones activas clínicamente importantes. Antes de iniciar el tratamiento debe examinarse al paciente para descartar tuberculosis activa y, si se detecta tuberculosis latente, debe considerarse el tratamiento antituberculoso conforme a las directrices clínicas antes de comenzar el biológico. Una radiografía de tórax normal no descarta infección latente, y no se debe iniciar el tratamiento biológico sin valorar el tratamiento de la infección tuberculosa latente.",
+    "fuente": "Ficha técnica COSENTYX 150 mg solución inyectable en jeringa precargada (AEMPS-CIMA), secciones 4.3 y 4.4",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/114980003/FT_114980003.html"
+  },
+  {
+    "id": 103,
+    "area": "Dermatología",
+    "tema": "Dermatitis atópica grave en la infancia",
+    "enunciado": "Niño de 4 años con dermatitis atópica grave extensa, prurito intenso y múltiples brotes que afectan al sueño y al crecimiento. Ha fracasado el tratamiento con emolientes, corticoides tópicos y tacrolimus tópico, y se le considera candidato a tratamiento sistémico. ¿Qué fármaco biológico está autorizado en España para su dermatitis atópica?",
+    "opciones": [
+      "Dupilumab por vía subcutánea.",
+      "Omalizumab por vía subcutánea.",
+      "Secukinumab por vía subcutánea.",
+      "Mepolizumab por vía subcutánea."
+    ],
+    "correcta": 0,
+    "explicacion": "Dupilumab está indicado en la dermatitis atópica grave de niños de 6 meses a 11 años candidatos a tratamiento sistémico, y en dermatitis atópica moderada-grave de adultos y adolescentes a partir de 12 años. Omalizumab está autorizado para asma alérgica grave, rinosinusitis crónica con pólipos y urticaria crónica espontánea, no para dermatitis atópica; secukinumab se indica en psoriasis, hidradenitis supurativa y artritis psoriásica, y mepolizumab en asma eosinofílica o granulomatosis eosinofílica con poliangeítis, no en dermatitis atópica.",
+    "fuente": "Ficha técnica DUPIXENT 200 mg solución inyectable en jeringa precargada (AEMPS-CIMA), sección 4.1",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1171229010/FT_1171229010.html"
+  },
+  {
+    "id": 104,
+    "area": "Dermatología",
+    "tema": "Acné nodular grave y isotretinoína",
+    "enunciado": "Mujer de 19 años con acné nodular grave, resistente a ciclos adecuados de doxiciclina y peróxido de benzoilo, inicia tratamiento con isotretinoína. ¿Qué recomendación es correcta?",
+    "opciones": [
+      "Puede asociar tetraciclina oral para controlar el brote inicial, siempre que la dosis sea baja.",
+      "Debe usar anticoncepción eficaz desde un mes antes hasta un mes después de finalizar, con pruebas de embarazo.",
+      "No es necesario controlar lípidos ni transaminasas durante el tratamiento.",
+      "Puede mantenerse el tratamiento si se produce un embarazo, suspendiéndolo al inicio del segundo trimestre."
+    ],
+    "correcta": 1,
+    "explicacion": "La isotretinoína es un potente teratógeno y está contraindicada en el embarazo y en mujeres fértiles que no cumplan el Plan de Prevención de Embarazos. Debe utilizarse un método anticonceptivo eficaz desde al menos un mes antes de iniciar el tratamiento, durante todo el tratamiento y hasta un mes después de finalizarlo, con pruebas de embarazo regulares. Asociar tetraciclinas está contraindicado por el riesgo de hipertensión intracraneal; deben monitorizarse lípidos y transaminasas, y ante un embarazo debe suspenderse de inmediato.",
+    "fuente": "Ficha técnica ISOTRETINOÍNA PHARMATHEN 10 mg cápsulas blandas EFG (AEMPS-CIMA), secciones 4.3 y 4.4",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/91569/FT_91569.html"
+  },
+  {
+    "id": 105,
+    "area": "Dermatología",
+    "tema": "Escabiosis",
+    "enunciado": "Niño de 4 años con prurito intenso de predominio nocturno de 3 semanas, lesiones papulosas y surcos en espacios interdigitales y muñecas; dos hermanos y la madre refieren prurito similar. El pediatra diagnostica escabiosis clínica. ¿Cuál es la conducta terapéutica más adecuada?",
+    "opciones": [
+      "Aplicar permetrina al 5% solo en las lesiones visibles durante 24 horas y tratar únicamente al niño sintomático.",
+      "Administrar ivermectina oral 200 µg/kg en dosis única solo al niño, sin tratar a los convivientes.",
+      "Pautar corticoides tópicos potentes dos semanas y revisar; no es necesario escabicida en menores de 5 años.",
+      "Aplicar permetrina al 5% 8-14 horas, repetir a los 7-14 días y tratar a convivientes y parejas de las últimas 8 semanas."
+    ],
+    "correcta": 3,
+    "explicacion": "En la escabiosis, la permetrina tópica al 5% es el tratamiento de elección en pacientes mayores de 2 meses: se aplica y se deja actuar 8-14 horas, repitiéndola a los 7-14 días. La ivermectina oral a 200 µg/kg en dosis única, repetida a los 7-14 días, es una alternativa en mayores de 15 kg o en fracasos y brotes institucionales. Es imprescindible tratar simultáneamente a los contactos estrechos, convivientes y parejas sexuales de las últimas 8 semanas, y desinfestar ropa de cama y personal; los corticoides no curan la infestación.",
+    "fuente": "Documento de consenso sobre diagnóstico y tratamiento de las infecciones de transmisión sexual en adultos, niños y adolescentes (SEIMC/Ministerio de Sanidad, 2026), apartado 3.5.3.2 Escabiosis",
+    "url": "https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/DC_manejo_ITS_20260415.pdf"
+  }
+]
