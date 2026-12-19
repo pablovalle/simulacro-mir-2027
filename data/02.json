@@ -101,15 +101,15 @@
     "tema": "Colangitis biliar primaria",
     "enunciado": "Mujer de 52 años con prurito y fatiga de 6 meses de evolución. Analítica: fosfatasa alcalina 420 U/L, GGT 310 U/L, ALT 45 U/L y bilirrubina normal; anticuerpos antimitocondriales positivos. La ecografía biliar no muestra dilatación de la vía biliar. ¿Cuál es el tratamiento de primera línea?",
     "opciones": [
-      "Ácido ursodesoxicólico a 12-16 mg/kg/día.",
+      "Ácido ursodesoxicólico a 13–15 mg/kg/día.",
       "Prednisona a dosis bajas.",
       "Colestiramina como tratamiento único.",
       "Metotrexato en monoterapia."
     ],
     "correcta": 0,
-    "explicacion": "El patrón de colestasis con anticuerpos antimitocondriales positivos y vía biliar no dilatada es característico de colangitis biliar primaria. El ácido ursodesoxicólico es el tratamiento de primera línea y mejora la bioquímica hepática; la ficha técnica establece una dosis de 12-16 mg/kg/día en los estadios I-III. La colestiramina solo alivia el prurito y no modifica la enfermedad; los corticoides y la azatioprina no son tratamiento estándar de primera línea.",
-    "fuente": "Ficha técnica de Ácido ursodesoxicólico Grindeks 250 mg cápsulas duras EFG – CIMA AEMPS",
-    "url": "https://cima.aemps.es/cima/dochtml/ft/85534/FT_85534.html"
+    "explicacion": "La colestasis con anticuerpos antimitocondriales positivos y sin dilatación biliar orienta a colangitis biliar primaria. La ficha de Ursobilane recoge esta indicación con la denominación clásica de cirrosis biliar primaria y una pauta de 13–15 mg/kg/día. La colestiramina puede aliviar el prurito sin tratar el proceso de base. La prednisona y el metotrexato no son el tratamiento inicial habitual.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Ursobilane 300 mg cápsulas, apartados 4.1 y 4.2, cirrosis biliar primaria",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/65732/FT_65732.html"
   },
   {
     "id": 29,
@@ -189,7 +189,7 @@
     "correcta": 3,
     "explicacion": "Antes de iniciar adalimumab debe evaluarse a todos los pacientes para detectar tuberculosis activa o latente (historia clínica, prueba cutánea de la tuberculina o IGRA según protocolo local, y radiografía de tórax) y cribarse la infección por VHB. La tuberculosis activa es una contraindicación absoluta y la tuberculosis latente requiere profilaxis antes del inicio del anti-TNF. La determinación de anticuerpos anti-TNF se usa en el fracaso terapéutico, no como evaluación previa inicial. La colonoscopia de vigilancia y la ecografía abdominal solo se realizan si están indicadas por la evolución clínica o el riesgo de displasia.",
     "fuente": "Ficha técnica de Humira 40 mg solución inyectable en jeringa precargada (adalimumab) – CIMA AEMPS",
-    "url": "https://cima.aemps.es/cima/dochtml/ft/03256003/FT_03256003.html"
+    "url": "https://cima.aemps.es/cima/dochtml/ft/103256013/FT_103256013.html"
   },
   {
     "id": 34,
