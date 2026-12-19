@@ -43,3 +43,5 @@ Las pruebas de interacción en Chromium se ejecutan con Node.js, `npm ci` y `CHR
 Con `python3 scripts/cima.py` se consultan los registros reconocibles de las fichas de CIMA citadas. El estado administrativo no sustituye la comprobación de la indicación en la sección 4.1 ni el estudio de las contraindicaciones de la sección 4.3.
 
 Las fuentes tipográficas Inter y Fraunces se sirven desde el propio repositorio con sus [licencias OFL](assets/fonts/).
+
+Consulta también los [recuentos por concepto en los cuadernillos oficiales de 2022–2026](investigacion/temas.md). Tras descargar los cuadernos con [el procedimiento del informe histórico](investigacion/historico.md), ejecuta `python3 scripts/temas.py` con Poppler instalado. El programa comprueba la secuencia de números de las 210 preguntas y sus cuatro opciones antes de contar menciones en cada examen.

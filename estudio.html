@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qué repasar · Simulacro MIR 2027</title>
+<link rel="icon" href="./assets/mir-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/fonts.css">
+<link rel="stylesheet" href="./assets/estudio.css">
+<script src="./assets/estudio.js" defer></script>
+</head>
+<body>
+<header><a href="./">← Volver al simulacro</a><b>MIR 2027</b></header>
+<main>
+<p class="eyebrow">Guía de estudio · Medicina</p>
+<h1>Qué repasar para el MIR</h1>
+<p class="lead">Cardiología, Digestivo e Infecciosas se sitúan entre las cuatro áreas más frecuentes del periodo 2024–2026 en las dos clasificaciones consultadas. En ambas, Cardiología ocupa el primer puesto y gana peso frente a 2021–2023.</p>
+<nav aria-label="Contenido"><a href="#materias">Por especialidad</a><a href="#temas">Temas históricos</a><a href="#actualidad">Novedades en España</a></nav>
+<section id="materias">
+<h2>Cómo cambia el peso de cada especialidad</h2>
+<p>Compara la proporción de preguntas en dos periodos. Cada fuente clasifica de forma distinta los casos que mezclan varias especialidades. Por ejemplo, una urgencia cardiaca puede contar como Urgencias o como Cardiología. Los recuentos se solapan y se analizan por separado.</p>
+<div class="chart">
+<div class="choices">
+<label>Clasificación<select id="source"><option>ApruebaMIR</option><option>RadarMIR</option></select></label>
+<label>Comparar con<select id="period"><option value="1">2021–2023</option><option value="0">Hasta 2020</option></select></label>
+<label>Ordenar por<select id="order"><option value="frequency">Frecuencia reciente</option><option value="rise">Mayor subida</option><option value="fall">Mayor descenso</option></select></label>
+</div>
+<p id="legend" aria-live="polite"></p>
+<div id="bars"></div>
+<button type="button" id="more" aria-expanded="false" aria-controls="bars">Ver todas las áreas</button>
+<p class="note" id="sourceNote"></p>
+</div>
+<p>Los porcentajes se calculan sobre el total clasificado por cada fuente en cada periodo. La diferencia se expresa en puntos porcentuales (pp) antes de redondear. El año corresponde al día del examen. Las categorías proceden de <a href="https://apruebamir.com/mir-en-datos">ApruebaMIR</a> y <a href="https://radarmir.com/estadisticas">RadarMIR</a>. Son clasificaciones docentes independientes del Ministerio.</p>
+<p>En el simulacro se han incluido casos de los bloques frecuentes y de áreas menos representadas. Se busca practicar también el cálculo, la toma de decisiones y la lectura de pruebas clínicas. Las frecuencias históricas no permiten predecir el reparto del próximo examen.</p>
+</section>
+<section id="temas"><h2>Qué se ha preguntado</h2><p>Entre 2000 y 2026 se han estudiado 6.243 registros de 27 exámenes. Según la clasificación de <a href="https://oposicionesgratis.com/mir/preguntas">Oposiciones Gratis</a>, que agrupa Digestivo y Cirugía General, ese bloque concentra 75 de las 1.050 preguntas de 2022–2026. Le siguen Cardiología con 67 y Neurología y Neurocirugía con 58. Geriatría gana 1,8 puntos porcentuales respecto a 2017–2021 y Estadística y Epidemiología pierde 3,5 puntos. Las etiquetas varían entre fuentes, por eso el gráfico permite consultar dos clasificaciones adicionales.</p>
+<h3>Qué aparece en los casos clínicos de 2022 a 2026</h3>
+<p>Se han separado los <strong>1.050 enunciados</strong> de las 4.200 alternativas en los cinco cuadernos de Medicina del <a href="https://fse.sanidad.gob.es/">portal FSE de Sanidad</a>. Cada celda cuenta los enunciados que mencionan al menos una vez el concepto indicado. Incluye reservas y preguntas posteriormente anuladas. Un mismo enunciado puede figurar en varias filas.</p>
+<p>La diabetes se menciona en 58 enunciados y la hipertensión en 43. Ambas aparecen en los cinco años. Es útil entrenar cómo cambian las decisiones ante estas comorbilidades, ya que el diagnóstico principal del caso puede ser otro. En cambio, que un tema sea reciente no garantiza que se nombre en el examen. Por ejemplo, las gliflozinas o los iSGLT2 aparecen explícitamente en dos enunciados de esta serie.</p>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th style="text-align: right;">2022</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">2026</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diabetes</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr>
+<td>Presión arterial elevada</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">43</td>
+</tr>
+<tr>
+<td>Fibrilación auricular</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Insuficiencia cardiaca</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Infarto de miocardio</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>Ictus</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>EPOC</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Enfermedad renal crónica</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Cáncer de mama</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td>Cáncer de pulmón</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>VIH</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Tuberculosis</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Vacunas</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Cribado</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>Inmunoterapia</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Fragilidad</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>Obesidad</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr>
+<td>Anticoagulación</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Pancreatitis</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>EII</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Deterioro cognitivo</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr>
+<td>Gliflozinas o iSGLT2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>GLP-1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cómo interpretar los ceros.</strong> El recuento busca términos literales y algunas variantes en el texto extraído. Un tema puede describirse mediante síntomas, aparecer solo en la imagen o estar entre las opciones. EII agrupa Crohn, colitis ulcerosa y la expresión «enfermedad inflamatoria intestinal». Deterioro cognitivo incluye también demencia y Alzheimer. La selección de conceptos es exploratoria. Se pueden consultar los <a href="https://github.com/pablovalle/simulacro-mir-2027/blob/main/scripts/temas.py">patrones y el método de separación</a>.</p>
+<details><summary>Ver las cifras históricas, las fuentes y el método</summary>
+<p><strong>Fecha de corte:</strong> 19 de diciembre de 2026. <strong>Último examen celebrado:</strong> MIR 2026 (24 de enero de 2026).</p>
+<p>Se analizan <strong>27 exámenes MIR de Medicina (2000–2026)</strong> y <strong>6.243 registros de pregunta</strong> (6.189 no anulados + 54 anuladas marcadas en 2015–2026). La unidad de tema disponible en la fuente es la <strong>materia/asignatura del temario MIR</strong> (33 etiquetas, incluidas dos residuales), no subtemas concretos como “insuficiencia cardiaca” o “diabetes mellitus”. No se publican enunciados, opciones ni respuestas.</p>
+<h3>1. Resumen ejecutivo</h3>
+<ul>
+<li><strong>Cobertura:</strong> 27 años consecutivos (2000–2026). Los últimos 5 exámenes (2022–2026) suman <strong>1.050 preguntas</strong>; los últimos 3 (2024–2026), <strong>630</strong>; el MIR 2026 tuvo <strong>210 registros</strong> (203 no anulados, 7 anulados).</li>
+<li><strong>Validación de recuentos:</strong> el total y las anuladas coinciden <strong>5/5</strong> con los cuadernillos y plantillas oficiales del portal FSE de Sanidad para 2022–2026. El número de preguntas no anuladas coincide <strong>10/10</strong> con HEAD-QA v2 para 2014–2023. Los años 2000–2013 solo proceden de la web agregadora y no se pudieron contrastar con el cuadernillo oficial original.</li>
+<li><strong>Mayor peso histórico (2000–2026):</strong> Digestivo y Cirugía General (555; 8,9 %), Estadística y Epidemiología (433; 6,9 %), Infecciosas y Microbiología (414; 6,6 %), Cardiología (396; 6,3 %) y Neumología (386; 6,2 %). El top 7 concentra el 45,5 % y el top 15 el 75,4 % del total histórico.</li>
+<li><strong>Mayor peso reciente (2022–2026):</strong> Digestivo (75; 7,1 %), Cardiología (67; 6,4 %), Neurología (58; 5,5 %), Ginecología y Obstetricia (54; 5,1 %), Endocrinología (53; 5,0 %), Neumología (51; 4,9 %) e Infecciosas (51; 4,9 %). El top 7 baja al 39,0 % y el top 15 al 68,6 %: la distribución reciente está algo más repartida que la histórica.</li>
+<li><strong>Tendencias claras (exploratorias):</strong> caen Estadística y Epidemiología (−3,5 pp en 2022–2026 frente a 2017–2021; pendiente −0,23 pp/año, p&lt;0,001), Infecciosas (−1,2 pp; −0,14 pp/año), Hematología (−1,0 pp; −0,09 pp/año), Neumología (−0,6 pp; −0,07 pp/año) y Pediatría (−0,07 pp/año). Suben Geriatría (+1,8 pp; +0,14 pp/año), Traumatología (+0,8 pp; +0,06 pp/año), Medicina Preventiva (+0,8 pp; +0,06 pp/año) y, en el tramo reciente, Psiquiatría (+1,4 pp) aunque su pendiente de largo plazo es plana.</li>
+<li><strong>MIR 2026:</strong> Digestivo 24, Cardiología 16, Neumología 13, Neurología 11, Medicina Preventiva 10, Ginecología 9 y Geriatría 9 son las materias más representadas.</li>
+</ul>
+<h3>2. Fuentes, corpus y cobertura</h3>
+<h4>Fuentes utilizadas</h4>
+<table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>Enlace</th>
+<th>Qué aporta</th>
+<th>Uso en este informe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oposiciones Gratis – MIR</td>
+<td><a href="https://oposicionesgratis.com/mir">https://oposicionesgratis.com/mir</a> · <a href="https://oposicionesgratis.com/mir/examenes">https://oposicionesgratis.com/mir/examenes</a> · <a href="https://oposicionesgratis.com/mir/preguntas">https://oposicionesgratis.com/mir/preguntas</a></td>
+<td>Catálogo público 2000–2026 con materia y marca de anulada por pregunta</td>
+<td>Fuente principal de recuentos por materia en los 27 exámenes (solo metadatos)</td>
+</tr>
+<tr>
+<td>Ministerio de Sanidad – portal FSE</td>
+<td><a href="https://fse.sanidad.gob.es">https://fse.sanidad.gob.es</a> · API pública <code>/hera/api/datos/convocatoria/...</code></td>
+<td>Cuadernillos oficiales MIR y hojas de respuestas de convocatorias 2021–2025 (exámenes 2022–2026)</td>
+<td>Validación independiente de totales y anuladas 2022–2026</td>
+</tr>
+<tr>
+<td>HEAD-QA v2 (HuggingFace)</td>
+<td><a href="https://huggingface.co/datasets/alesi12/head_qa_v2">https://huggingface.co/datasets/alesi12/head_qa_v2</a></td>
+<td>Banco académico abierto; fila <code>category=medicine</code>, convocatorias 2013–2022 (exámenes 2014–2023)</td>
+<td>Validación independiente de preguntas no anuladas 2014–2023</td>
+</tr>
+<tr>
+<td>juanalvarez96/mir-questions-analysis (GitHub)</td>
+<td><a href="https://github.com/juanalvarez96/mir-questions-analysis">https://github.com/juanalvarez96/mir-questions-analysis</a></td>
+<td>Cuaderno y scripts de análisis MIR 2014–2026; los datos y etiquetas por pregunta <strong>no están versionados</strong> en el repo</td>
+<td>Referencia metodológica; no se usó como fuente de recuentos</td>
+</tr>
+<tr>
+<td>Fardatxet/Entrenador_MIR (GitHub)</td>
+<td><a href="https://github.com/Fardatxet/Entrenador_MIR">https://github.com/Fardatxet/Entrenador_MIR</a></td>
+<td>400 preguntas de 2024–2025 en JS</td>
+<td>Duplica años ya cubiertos; no se usó para el histórico</td>
+</tr>
+<tr>
+<td>foundation29org/MIR_AI_F29 (GitHub)</td>
+<td><a href="https://github.com/foundation29org/MIR_AI_F29">https://github.com/foundation29org/MIR_AI_F29</a></td>
+<td>Excel/PDF de 2024, 2025 y 2026</td>
+<td>Solo años recientes; no aporta histórico anterior a 2024</td>
+</tr>
+</tbody>
+</table>
+<h4>Cobertura por examen</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Examen</th>
+<th style="text-align: left;">Fecha</th>
+<th style="text-align: right;">Total</th>
+<th style="text-align: right;">No anuladas</th>
+<th style="text-align: right;">Anuladas marcadas</th>
+<th style="text-align: left;">Verificación independiente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">2000</td>
+<td style="text-align: left;">8 abr 2000</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2001</td>
+<td style="text-align: left;">7 abr 2001</td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2002</td>
+<td style="text-align: left;">23 feb 2002</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2003</td>
+<td style="text-align: left;">15 feb 2003</td>
+<td style="text-align: right;">245</td>
+<td style="text-align: right;">245</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2004</td>
+<td style="text-align: left;">31 ene 2004</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2005</td>
+<td style="text-align: left;">22 ene 2005</td>
+<td style="text-align: right;">245</td>
+<td style="text-align: right;">245</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2006</td>
+<td style="text-align: left;">21 ene 2006</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2007</td>
+<td style="text-align: left;">20 ene 2007</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2008</td>
+<td style="text-align: left;">19 ene 2008</td>
+<td style="text-align: right;">254</td>
+<td style="text-align: right;">254</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2009</td>
+<td style="text-align: left;">24 ene 2009</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2010</td>
+<td style="text-align: left;">23 ene 2010</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2011</td>
+<td style="text-align: left;">29 ene 2011</td>
+<td style="text-align: right;">224</td>
+<td style="text-align: right;">224</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">28 ene 2012</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2013</td>
+<td style="text-align: left;">2 feb 2013</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Solo web agregadora</td>
+</tr>
+<tr>
+<td style="text-align: right;">2014</td>
+<td style="text-align: left;">1 feb 2014</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">n/e</td>
+<td style="text-align: left;">Web y HEAD-QA coinciden</td>
+</tr>
+<tr>
+<td style="text-align: right;">2015</td>
+<td style="text-align: left;">31 ene 2015</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2016</td>
+<td style="text-align: left;">6 feb 2016</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2017</td>
+<td style="text-align: left;">28 ene 2017</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">232</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2018</td>
+<td style="text-align: left;">10 feb 2018</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">2 feb 2019</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2020</td>
+<td style="text-align: left;">25 ene 2020</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2021</td>
+<td style="text-align: left;">27 mar 2021</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">HEAD-QA coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2022</td>
+<td style="text-align: left;">29 ene 2022</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">HEAD-QA y FSE coinciden</td>
+</tr>
+<tr>
+<td style="text-align: right;">2023</td>
+<td style="text-align: left;">21 ene 2023</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">206</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">HEAD-QA y FSE coinciden</td>
+</tr>
+<tr>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">20 ene 2024</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">FSE oficial coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2025</td>
+<td style="text-align: left;">25 ene 2025</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">FSE oficial coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;">2026</td>
+<td style="text-align: left;">24 ene 2026</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">FSE oficial coincide</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>Total</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"><strong>6.243</strong></td>
+<td style="text-align: right;"><strong>6.189</strong></td>
+<td style="text-align: right;"><strong>54</strong></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<p>Notas de lectura: el tamaño del examen incluye reserva y cambia por convocatoria (235 = 225+10 hasta 2019; 185 = 175+10 en 2020–2021; 210 = 200+10 desde 2022). “n/e” significa que la web no marca anuladas antes de 2015. El MIR 2021 se celebró en marzo por la pandemia.</p>
+<h4>Validación exacta de recuentos</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Examen</th>
+<th style="text-align: right;">Web total</th>
+<th style="text-align: right;">Web anuladas</th>
+<th style="text-align: right;">Web no anuladas</th>
+<th style="text-align: right;">HEAD-QA</th>
+<th style="text-align: right;">FSE oficial total (no anuladas)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">227 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2015</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">228 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2016</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">231 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2017</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">232</td>
+<td style="text-align: right;">232 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2018</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">231 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2019</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">230 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2020</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">181 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2021</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">183 ✓</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">2022</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">207 ✓</td>
+<td style="text-align: right;">210 (207) ✓</td>
+</tr>
+<tr>
+<td style="text-align: right;">2023</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">206</td>
+<td style="text-align: right;">206 ✓</td>
+<td style="text-align: right;">210 (206) ✓</td>
+</tr>
+<tr>
+<td style="text-align: right;">2024</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">210 (205) ✓</td>
+</tr>
+<tr>
+<td style="text-align: right;">2025</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">210 (204) ✓</td>
+</tr>
+<tr>
+<td style="text-align: right;">2026</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">210 (203) ✓</td>
+</tr>
+</tbody>
+</table>
+<p>Resultado: <strong>HEAD-QA 10/10 años coinciden</strong> en preguntas no anuladas; <strong>FSE 5/5 exámenes coinciden</strong> en total (210) y anuladas. La validación comprueba recuentos, no la calidad de las etiquetas de materia.</p>
+<h3>3. Recuentos por materia/tema: totales y recientes</h3>
+<p>Base: 6.243 registros (incluye las 54 anuladas; su peso es &lt;0,9 % y no altera las conclusiones). Porcentajes calculados sobre el total de cada ventana. “Δ pp vs 2017–21” compara 2022–2026 con los cinco exámenes anteriores (2017–2021). “Tend.” es la pendiente de una regresión lineal de la cuota anual (% del examen) frente al año, en puntos porcentuales por año; <em>p</em> de dos colas, exploratoria.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Materia</th>
+<th style="text-align: right;">Total 2000–26</th>
+<th style="text-align: right;">% total</th>
+<th style="text-align: right;">2022–26</th>
+<th style="text-align: right;">% rec.5</th>
+<th style="text-align: right;">2024–26</th>
+<th style="text-align: right;">2026</th>
+<th style="text-align: right;">Δ pp vs 2017–21</th>
+<th style="text-align: right;">Tend. pp/año (p)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Digestivo y Cirugía General</td>
+<td style="text-align: right;">555</td>
+<td style="text-align: right;">8,9 %</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">7,1 %</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">−0,5</td>
+<td style="text-align: right;">−0,11 (0,009)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Estadística y Epidemiología</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">6,9 %</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">2,5 %</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">−3,5</td>
+<td style="text-align: right;">−0,23 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infecciosas y Microbiología</td>
+<td style="text-align: right;">414</td>
+<td style="text-align: right;">6,6 %</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">4,9 %</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">−1,2</td>
+<td style="text-align: right;">−0,14 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cardiología</td>
+<td style="text-align: right;">396</td>
+<td style="text-align: right;">6,3 %</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">6,4 %</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">+0,3</td>
+<td style="text-align: right;">−0,01 (0,681)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Neumología</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">6,2 %</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">4,9 %</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">−0,6</td>
+<td style="text-align: right;">−0,07 (0,009)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ginecología y Obstetricia</td>
+<td style="text-align: right;">332</td>
+<td style="text-align: right;">5,3 %</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">5,1 %</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">−0,2</td>
+<td style="text-align: right;">−0,04 (0,093)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Neurología y Neurocirugía</td>
+<td style="text-align: right;">325</td>
+<td style="text-align: right;">5,2 %</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">5,5 %</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">+0,6</td>
+<td style="text-align: right;">−0,01 (0,683)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Endocrinología y Nutrición</td>
+<td style="text-align: right;">315</td>
+<td style="text-align: right;">5,0 %</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">5,0 %</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">+0,9</td>
+<td style="text-align: right;">−0,04 (0,072)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Hematología</td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">4,4 %</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">2,9 %</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">−1,0</td>
+<td style="text-align: right;">−0,09 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Reumatología</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: right;">4,0 %</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">4,1 %</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">+0,05 (0,090)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pediatría</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">3,7 %</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">3,5 %</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">+0,4</td>
+<td style="text-align: right;">−0,07 (0,009)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Traumatología y Ortopedia</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">3,6 %</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">4,7 %</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+0,8</td>
+<td style="text-align: right;">+0,06 (0,022)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Nefrología</td>
+<td style="text-align: right;">213</td>
+<td style="text-align: right;">3,4 %</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">3,2 %</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">−0,6</td>
+<td style="text-align: right;">−0,00 (0,917)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Psiquiatría</td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">3,2 %</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">3,8 %</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">+1,4</td>
+<td style="text-align: right;">−0,00 (0,989)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Farmacología</td>
+<td style="text-align: right;">155</td>
+<td style="text-align: right;">2,5 %</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">2,3 %</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">−0,9</td>
+<td style="text-align: right;">+0,01 (0,567)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medicina Preventiva y Salud Pública</td>
+<td style="text-align: right;">147</td>
+<td style="text-align: right;">2,4 %</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">3,4 %</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">+0,8</td>
+<td style="text-align: right;">+0,06 (0,026)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Urología</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">2,2 %</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">1,8 %</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">−0,3</td>
+<td style="text-align: right;">−0,03 (0,131)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Otorrinolaringología</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">2,1 %</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">2,8 %</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">+1,0</td>
+<td style="text-align: right;">+0,02 (0,271)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inmunología</td>
+<td style="text-align: right;">125</td>
+<td style="text-align: right;">2,0 %</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">2,7 %</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+0,5</td>
+<td style="text-align: right;">+0,03 (0,072)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Anestesia, Urgencias y Cuidados Críticos</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">2,0 %</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">3,0 %</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">−0,5</td>
+<td style="text-align: right;">+0,13 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dermatología</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">1,9 %</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">2,7 %</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">+0,8</td>
+<td style="text-align: right;">+0,02 (0,304)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Oftalmología</td>
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">1,7 %</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">1,8 %</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+0,5</td>
+<td style="text-align: right;">−0,02 (0,040)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fisiología y Bioquímica</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">1,6 %</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">2,6 %</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+0,4</td>
+<td style="text-align: right;">+0,07 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Geriatría</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">1,6 %</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">3,9 %</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">+1,8</td>
+<td style="text-align: right;">+0,14 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Oncología</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">1,5 %</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">2,2 %</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">+0,3</td>
+<td style="text-align: right;">+0,04 (0,043)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Genética y Biología Molecular</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">1,2 %</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">1,6 %</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">−0,4</td>
+<td style="text-align: right;">+0,07 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Anatomía Patológica</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">1,1 %</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0,8 %</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">−0,5</td>
+<td style="text-align: right;">−0,03 (0,073)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Angiología y Cirugía Vascular</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">1,1 %</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1,2 %</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">−0,2</td>
+<td style="text-align: right;">+0,02 (0,094)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medicina Legal y Bioética</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">0,9 %</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">2,0 %</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">+0,5</td>
+<td style="text-align: right;">+0,08 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cirugía Plástica y Maxilofacial</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">0,7 %</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1,1 %</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">−0,1</td>
+<td style="text-align: right;">+0,05 (&lt;0,001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sin clasificar</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0,4 %</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,0 %</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−1,0</td>
+<td style="text-align: right;">+0,02 (0,279)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rehabilitación y Medicina Física</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0,1 %</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0,6 %</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+0,6</td>
+<td style="text-align: right;">+0,02 (0,075)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medicina general</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0,1 %</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,0 %</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−0,1</td>
+<td style="text-align: right;">+0,00 (0,616)</td>
+</tr>
+</tbody>
+</table>
+<h4>Matriz de los últimos 5 exámenes (top 15 por total 2022–2026)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Materia</th>
+<th style="text-align: right;">2022</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">2026</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Digestivo y Cirugía General</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">75</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cardiología</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">67</td>
+</tr>
+<tr>
+<td style="text-align: left;">Neurología y Neurocirugía</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ginecología y Obstetricia</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">54</td>
+</tr>
+<tr>
+<td style="text-align: left;">Endocrinología y Nutrición</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infecciosas y Microbiología</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr>
+<td style="text-align: left;">Neumología</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr>
+<td style="text-align: left;">Traumatología y Ortopedia</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">49</td>
+</tr>
+<tr>
+<td style="text-align: left;">Reumatología</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">43</td>
+</tr>
+<tr>
+<td style="text-align: left;">Geriatría</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">41</td>
+</tr>
+<tr>
+<td style="text-align: left;">Psiquiatría</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pediatría</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">37</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medicina Preventiva y Salud Pública</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr>
+<td style="text-align: left;">Nefrología</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">34</td>
+</tr>
+<tr>
+<td style="text-align: left;">Anestesia, Urgencias y Cuidados Críticos</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">31</td>
+</tr>
+</tbody>
+</table>
+<h3>4. Tendencias e interpretación</h3>
+<ul>
+<li><strong>Estadística y Epidemiología es la caída más nítida:</strong> 433 preguntas en 27 años (6,9 %), pero solo 26 en 2022–2026 (2,5 %); frente a 6,0 % en 2017–2021, cae 3,5 pp. Por año: 21–24 preguntas por examen hasta 2015, 8 en 2016, 19 en 2017, 14–15 en 2018–2019 y 3–7 en 2022–2026. Pendiente −0,23 pp/año (p&lt;0,001).</li>
+<li><strong>Infecciosas y Microbiología también desciende:</strong> de 20–24 preguntas/examen en 2000–2006 a 7–13 en 2022–2026 (−1,2 pp; −0,14 pp/año, p&lt;0,001). Hematología baja de 11–14 a 4–7 (−1,0 pp; −0,09 pp/año). Neumología cae de 13–19 a 8–13 (−0,6 pp; −0,07 pp/año).</li>
+<li><strong>Geriatría gana peso de forma sostenida:</strong> 99 preguntas históricas (1,6 %) y 41 en 2022–2026 (3,9 %); +1,8 pp frente a 2017–2021 y +0,14 pp/año (p&lt;0,001). En 2026 aportó 9 preguntas.</li>
+<li><strong>Traumatología y Medicina Preventiva suben moderadamente:</strong> +0,8 pp cada una en la comparación reciente; pendientes +0,06 pp/año (p=0,022 y p=0,026). Endocrinología rebota en la ventana reciente (+0,9 pp), aunque su pendiente de largo plazo es ligeramente negativa (−0,04 pp/año, p=0,072).</li>
+<li><strong>Psiquiatría:</strong> +1,4 pp en 2022–2026 frente a 2017–2021 (40 preguntas; 3,8 %), pero con tendencia lineal plana (p=0,99): el salto es reciente y no monótono (2022–2023 con 9 por examen, 2024–2026 con 7–9). No debe leerse como tendencia estructural creciente.</li>
+<li><strong>Anestesia, Urgencias y Cuidados Críticos:</strong> pendiente positiva de largo plazo (+0,13 pp/año, p&lt;0,001) porque pasó de 0–3 preguntas/examen en 2000–2008 a 5–9 en 2019–2023; en 2024–2026 baja a 4–6 y la ventana reciente queda −0,5 pp respecto a 2017–2021. Es un ejemplo de que una pendiente lineal no resume bien un cambio no monótono.</li>
+<li><strong>Estabilidad de los grandes bloques:</strong> Digestivo (8,9 % histórico; 7,1 % reciente), Cardiología (6,3 %; 6,4 %) y Neurología (5,2 %; 5,5 %) se mantienen en cabeza. La concentración del top 7 cae del 45,5 % histórico al 39,0 % reciente; el top 15, del 75,4 % al 68,6 %.</li>
+<li><strong>Lectura cauta:</strong> son tendencias descriptivas sobre 27 años y 33 categorías, con comparaciones múltiples y tamaños anuales distintos (235 → 185 → 210). No implican causalidad ni permiten predecir el reparto de 2027.</li>
+</ul>
+<h3>5. Limitaciones</h3>
+<ol>
+<li><strong>Cobertura histórica desigual en verificación:</strong> 2000–2013 proviene solo de la web agregadora; no se recuperaron los cuadernillos oficiales originales de esos años en el portal FSE (que solo ofrece convocatorias 2021–2025). Algunos años antiguos tienen recuentos menores (p. ej., 2011: 224; 2012–2014: 227) que no se pudieron auditar contra el original; pueden reflejar anuladas, reservas o huecos de la fuente.</li>
+<li><strong>Anuladas no marcadas antes de 2015:</strong> la web solo etiqueta anuladas desde 2015 (54 en total, 2015–2026). Para 2000–2014 no existe columna fiable de anuladas.</li>
+<li><strong>Granularidad de “tema”:</strong> los recuentos son por <strong>materia/asignatura</strong> (33 etiquetas, incluyendo “Sin clasificar” con 22 registros y “Medicina general” con 7, ambos concentrados en años antiguos). No hay etiquetas públicas por subtema en el corpus descargado. El repo juanalvarez96 describe 607 temas canónicos etiquetados con LLM, pero no publica los datos ni las etiquetas por pregunta, así que no se reproducen esos recuentos para no inventarlos.</li>
+<li><strong>Calidad de etiquetas:</strong> la asignación de materia es de la fuente agregadora, no auditada pregunta a pregunta por este trabajo. La validación independiente cubre recuentos oficiales (FSE/HEAD-QA), no la clasificación temática.</li>
+<li><strong>Definiciones temporales:</strong> “examen_year” es el año de celebración (enero; 2021 en marzo); la convocatoria del Ministerio es el año anterior. HEAD-QA usa el año de convocatoria (se sumó 1 para comparar). Los cálculos incluyen preguntas de reserva y, en la tabla principal, las anuladas marcadas (&lt;0,9 %).</li>
+<li><strong>Muestra y estadística:</strong> 27 puntos anuales; p-valores OLS sin corrección por multiplicidad; cambios en el número de preguntas por examen (235/185/210) hacen que los porcentajes sean más comparables que los conteos brutos.</li>
+<li><strong>Disponibilidad:</strong> la web agregadora puede cambiar estructura o retirar contenido; el script cachea HTML/PDF temporalmente fuera del repo y no redistribuye enunciados.</li>
+</ol>
+<p><a href="https://github.com/pablovalle/simulacro-mir-2027/blob/main/investigacion/historico.md">Informe completo y pasos de reproducción</a></p>
+</details>
+<details><summary>Abrir el análisis de términos de 2000 a 2012</summary>
+<h3>Términos que se repiten entre 2000 y 2012</h3>
+<p>El archivo de <a href="https://www.portalesmedicos.com/publicaciones/articles/4716/1/Examenes-de-Medicina.-Preguntas-y-respuestas-Examen-MIR-1999---2000">PortalesMedicos</a> permite retroceder a los exámenes de principios de siglo. Se han recorrido 303 páginas de 13 convocatorias, hasta el <a href="https://www.portalesmedicos.com/publicaciones/articles/4723/1/Examenes-de-Medicina.-Preguntas-y-respuestas-Examen-MIR-2011---2012">examen de 2012</a>. La tabla muestra una selección de diez términos clínicos. El dato más útil para el repaso es en cuántos años vuelve a aparecer cada término.</p>
+<table>
+<thead>
+<tr>
+<th>Términos buscados</th>
+<th style="text-align: right;">Años con menciones, de 13</th>
+<th style="text-align: right;">Menciones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diabetes y formas de «diabético»</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">176</td>
+</tr>
+<tr>
+<td>Hipertensión arterial o HTA</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">107</td>
+</tr>
+<tr>
+<td>VIH o sida</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">102</td>
+</tr>
+<tr>
+<td>Tuberculosis</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">69</td>
+</tr>
+<tr>
+<td>Insuficiencia cardiaca</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">71</td>
+</tr>
+<tr>
+<td>Infarto de miocardio o IAM</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">68</td>
+</tr>
+<tr>
+<td>Fibrilación auricular</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">55</td>
+</tr>
+<tr>
+<td>EPOC</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr>
+<td>Crohn</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr>
+<td>Ictus</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">17</td>
+</tr>
+</tbody>
+</table>
+<p>La búsqueda incluye enunciados y opciones. Un antecedente clínico, una alternativa incorrecta o una repetición dentro de un caso también cuentan. Se normalizan tildes y mayúsculas, pero faltan sinónimos como «accidente cerebrovascular». Por eso las cifras sirven para identificar conceptos recurrentes y no equivalen a preguntas, diagnósticos correctos ni probabilidades. La extensión y la integridad de las transcripciones varían. Los tratamientos antiguos no se han usado como recomendaciones actuales.</p>
+<p>Para reproducir el análisis se incluye el <a href="https://github.com/pablovalle/simulacro-mir-2027/blob/main/scripts/archivo.py">script de recuento y los identificadores de los 13 exámenes</a>. Los años coincidentes con otros análisis de esta página solo se cuentan dentro de cada serie.</p>
+</details></section>
+<section id="actualidad"><h2>Novedades en España</h2><p>Revisión del 19 de diciembre de 2026. Estos temas permiten practicar decisiones que han cambiado o se han precisado recientemente. Ninguna fuente oficial anticipa las preguntas del examen. La autorización de un medicamento, su recomendación en una guía y la financiación por el SNS son decisiones diferentes.</p>
+<h3>Prevención e inmunización</h3>
+<p><strong>1. VPH y virus respiratorio sincitial.</strong> En el calendario común de 2027, la vacunación sistemática frente al VPH de niñas y niños a los 12 años consta de una dosis. En los lactantes, la protección estacional frente al VRS mediante un anticuerpo monoclonal confiere inmunidad pasiva. Conviene distinguir ambos mecanismos y comprobar las excepciones en los grupos de riesgo. Consulta el <a href="https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_Todalavida.pdf">calendario común</a> y el <a href="https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_GRadultos.pdf">calendario de adultos con condiciones de riesgo</a>.</p>
+<p><strong>2. Sarampión.</strong> En enero de 2026, Sanidad comunicó el restablecimiento de la transmisión endémica en España tras la evaluación de los datos de 2024. Repasa el manejo de una sospecha de sarampión, la notificación y la comprobación de la pauta de triple vírica. La fecha de comunicación y el periodo evaluado son distintos. Véase la <a href="https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6834">nota del Ministerio de Sanidad</a>.</p>
+<p><strong>3. Cribado colorrectal y prenatal.</strong> La <a href="https://www.boe.es/boe/dias/2026/04/20/pdfs/BOE-A-2026-8592.pdf">Orden SND/356/2026</a> amplió progresivamente el cribado poblacional colorrectal hasta los 74 años e incorporó el cribado de preeclampsia a la cartera común. Un caso sobre cribado debe indicar si el paciente es asintomático y de riesgo medio. El estudio de signos de alarma sigue un circuito diagnóstico. Consulta también el <a href="https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6892">resumen de los cambios en la cartera</a>.</p>
+<p><strong>4. Cribado de mama.</strong> El <a href="https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6990">acuerdo de octubre de 2026</a> se refiere al proyecto para ampliar el intervalo a 45–74 años con mamografía bienal y aplicación progresiva. No se presupone que esa cobertura esté implantada de forma uniforme. En preguntas sobre programas concretos importa la fecha y el territorio.</p>
+<h3>Infección por VIH</h3>
+<p><strong>5. Profilaxis preexposición.</strong> El <a href="https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6860">acuerdo de la comisión de precios</a> de febrero de 2026 sobre cabotegravir de acción prolongada permite revisar la selección de candidatos y la comprobación del estado serológico. Diferencia la prevención en personas sin VIH de la terapia de una infección ya establecida. Consulta la <a href="https://cima.aemps.es/cima/dochtml/ft/1231760002/FT_1231760002.html">ficha en CIMA</a> y el <a href="https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2024/IPT-288-Apretude-cabotegravir.pdf">informe de posicionamiento de la AEMPS</a>.</p>
+<p><strong>6. Diagnóstico tardío.</strong> El <a href="https://cne.isciii.es/documents/d/cne/informe-vih_2025_nov-2026">informe del Centro Nacional de Epidemiología</a> sobre 2025, actualizado a junio de 2026, sitúa el diagnóstico tardío en el 49,9 %. Al interpretar el dato, revisa qué población tiene recuento de CD4 disponible y qué umbral se usa. Esta proporción no es la prevalencia de VIH en España. Véase la <a href="https://www.isciii.es/w/dia_mundial_sida_2026_datos_vih">síntesis del ISCIII</a>.</p>
+<h3>Farmacología y seguridad</h3>
+<p><strong>7. Anticuerpos frente al amiloide.</strong> Los informes españoles sobre <a href="https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-445-Lequembi-lecanemab.pdf">lecanemab</a> y <a href="https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-444-Kisunla-donanemab.pdf">donanemab</a> permiten discutir la magnitud clínica del efecto y el riesgo de alteraciones en la resonancia relacionadas con el amiloide. Estudia las restricciones de la población candidata en las fichas de <a href="https://cima.aemps.es/cima/dochtml/ft/1241891001/FT_1241891001.html">Leqembi</a> y <a href="https://cima.aemps.es/cima/dochtml/ft/1251926001/FT_1251926001.html">Kisunla</a>. La presencia en CIMA no acredita financiación pública.</p>
+<p><strong>8. Metamizol.</strong> Ante fiebre, escalofríos, dolor de garganta o lesiones dolorosas en las mucosas durante el uso de metamizol o poco después, conviene reconocer la posible agranulocitosis. La <a href="https://www.aemps.gob.es/informa/metamizol-y-riesgo-de-agranulocitosis-conclusiones-de-la-evaluacion-europea/">alerta de la AEMPS</a> distingue las actuaciones ante síntomas de los controles rutinarios en personas asintomáticas.</p>
+<p><strong>9. Semaglutida.</strong> La AEMPS identificó en junio de 2025 una reacción adversa muy infrecuente, la neuropatía óptica isquémica anterior no arterítica. Una pérdida brusca de visión requiere valoración urgente. La <a href="https://www.aemps.gob.es/informa/la-aemps-informa-de-una-reaccion-adversa-ocular-muy-infrecuente-en-pacientes-tratados-con-semaglutida/">nota de seguridad</a> explica la conducta si se confirma el diagnóstico.</p>
+<h3>Atención primaria y envejecimiento</h3>
+<p><strong>10. Hipertensión arterial.</strong> La <a href="https://portal.guiasalud.es/gpc/hta_ap/">guía de Atención Primaria de GuíaSalud</a> permite repasar cuándo confirmar la presión elevada en consulta mediante automedida domiciliaria o monitorización ambulatoria. En los casos clínicos distingue el umbral diagnóstico, el método de medición y el objetivo terapéutico. Consulta la <a href="https://portal.guiasalud.es/wp-content/uploads/2026/12/gpc_666_hta_ap_sescs_compl_doi.pdf">guía completa</a>.</p>
+<p><strong>11. Enfermedad renal crónica.</strong> El <a href="https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6882">consenso del SNS para 2025–2028</a> refuerza la detección en población de riesgo. Practica cómo interpretar juntos el filtrado glomerular estimado y el cociente albúmina/creatinina en orina. Una alteración aislada no demuestra cronicidad.</p>
+<p><strong>12. Fragilidad y caídas.</strong> La <a href="https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6883">actualización del SNS de 2026</a> prioriza la detección desde los 70 años. En un caso de caídas repetidas valora el rendimiento físico, la medicación, el entorno y el ejercicio multicomponente. Distingue la fragilidad de la dependencia ya establecida.</p></section>
+<footer><a href="./">Volver al simulacro →</a><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-17429">Convocatoria oficial</a></footer>
+</main></body></html>
