@@ -78,6 +78,9 @@ function home() {
 }
 
 function matches(i, choice = filter) {
+  if (choice.startsWith('area')) {
+    return i < 200 && bank[i].area === bank[Number(choice.slice(4))].area;
+  }
   switch (choice) {
     case 'wrong': return state.finished && answered(i) && !correct(i);
     case 'blank': return !answered(i);
@@ -92,7 +95,7 @@ function indices(choice) {
 function question() {
   const i = state.i, q = bank[i], locked = reviewed(i), done = state.finished;
   const list = indices(), pos = list.indexOf(i);
-  const title = done ? 'Revisión' : practice() ? 'Práctica' : 'Examen';
+  const title = done ? (filter.startsWith('area') ? escapeText(q.area) : 'Revisión') : practice() ? 'Práctica' : 'Examen';
   const n = state.answers.filter(isAnswer).length;
   const opts = q.opciones.map((text,k) => {
     const selected = state.answers[i] === k;
@@ -136,6 +139,22 @@ function score(start, end) {
   const errors = ids.length - hits - blanks;
   return { hits, blanks, errors, points: 3*hits-errors };
 }
+function byArea() {
+  const groups = new Map();
+  bank.slice(0,200).forEach(({area}, i) => {
+    if (!groups.has(area)) groups.set(area,{area, first:i, hits:0, errors:0, blanks:0});
+    const group = groups.get(area);
+    group[!answered(i) ? 'blanks' : correct(i) ? 'hits' : 'errors']++;
+  });
+  const rows = [...groups.values()].sort((a,b) => b.errors - a.errors || a.area.localeCompare(b.area,'es'));
+  return `<details class="areas"><summary>Resultados por especialidad</summary>
+    <p class="muted">Solo preguntas ordinarias. Selecciona una especialidad para repasar sus casos.</p>
+    <table><thead><tr><th scope="col">Especialidad</th><th scope="col">Aciertos</th><th scope="col">Fallos</th><th scope="col">Blancos</th></tr></thead>
+    <tbody>${rows.map(r => `<tr><th scope="row">${button('review-area'+r.first, escapeText(r.area),'quiet')}</th>
+      <td>${r.hits}</td><td>${r.errors}</td><td>${r.blanks}</td></tr>`).join('')}</tbody></table>
+  </details>`;
+}
+
 function results() {
   const a = score(0,200), r = score(200,210);
   return `<section class="card"><p class="kicker">${practice() ? 'Práctica' : 'Examen'} · ${state.expired ? 'Tiempo agotado' : 'Finalizado'}</p>
@@ -147,7 +166,7 @@ function results() {
     ${[['all','Todas'],['wrong','Fallos'],['blank','En blanco'],['flag','Marcadas'],['reserve','Reservas']].map(([key,title])=>{
       const total=indices(key).length;
       return button('review-'+key,title+' ('+total+')', key==='wrong' ? 'primary':'secondary', !total);
-    }).join('')}</div><p>${button('home','← Inicio y nuevo intento','quiet')}</p></section>`;
+    }).join('')}</div>${byArea()}<p>${button('home','← Inicio y nuevo intento','quiet')}</p></section>`;
 }
 function render(reset = true) {
   const prev = document.activeElement?.dataset.action;

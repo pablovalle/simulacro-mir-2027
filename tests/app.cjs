@@ -1,12 +1,12 @@
 const { chromium } = require("playwright-core"),
   fs = require("fs"),
   assert = require("node:assert/strict");
-const root = "https://mir.test/proyecto/",
-  key = "simulacro-mir-2027:v1";
+const root = process.env.PAGES_URL || "https://mir.test/proyecto/";
+const key = "simulacro-mir-2027:v1";
 const items = JSON.parse(fs.readFileSync("data/banco.json"));
 (async () => {
   const browser = await chromium.launch({
-    executablePath: process.env.CHROMIUM || "/snap/bin/chromium",
+    executablePath: process.env.CHROMIUM,
     args: ["--no-sandbox"],
   });
   try {
@@ -15,14 +15,15 @@ const items = JSON.parse(fs.readFileSync("data/banco.json"));
     });
     const errors = [];
     page.on("pageerror", (e) => errors.push(String(e)));
-    page.setDefaultTimeout(5000);
-    await page.route(root + "**", (route) => {
-      let path =
-        new URL(route.request().url()).pathname.slice("/proyecto/".length) ||
-        "index.html";
-      if (path === "data/banco.json") return route.fulfill({ json: items });
-      return route.fulfill({ path });
-    });
+    page.setDefaultTimeout(process.env.PAGES_URL ? 20000 : 5000);
+    if (!process.env.PAGES_URL)
+      await page.route(root + "**", (route) => {
+        let path =
+          new URL(route.request().url()).pathname.slice("/proyecto/".length) ||
+          "index.html";
+        if (path === "data/banco.json") return route.fulfill({ json: items });
+        return route.fulfill({ path });
+      });
     const sel = (a) => '[data-action="' + a + '"]';
     const click = (a) => page.locator(sel(a)).first().click();
     const saved = () =>
@@ -43,6 +44,10 @@ const items = JSON.parse(fs.readFileSync("data/banco.json"));
     await click("practice");
     await resize(320);
     await resize(390);
+    assert.deepEqual(
+      await page.evaluate(() => [...bank].sort((a, b) => a.id - b.id)),
+      items,
+    );
     const order = await page.evaluate(() => bank.map((q) => q.id));
     assert.equal(new Set(order).size, 210);
     assert.deepEqual(
@@ -96,6 +101,15 @@ const items = JSON.parse(fs.readFileSync("data/banco.json"));
       "198",
       "2",
     ]);
+    await page.locator(".areas summary").click();
+    await resize(320);
+    const totals = await page.locator(".areas tbody tr").evaluateAll(rows =>
+      rows.reduce((a,row) => a.map((n,i) => n + Number(row.cells[i+1].textContent)),[0,0,0]));
+    assert.deepEqual(totals,[1,1,198]);
+    const area = await page.locator(".areas button").first().textContent();
+    await page.locator(".areas button").first().click();
+    assert(await page.evaluate(a => indices().every(i => i < 200 && bank[i].area === a),area));
+    await click("results");
     await click("review-wrong");
     assert.equal(await page.locator(".wrong").count(), 1);
     await click("results");

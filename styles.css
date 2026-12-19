@@ -1639,3 +1639,17 @@ section.card .actions {
   .hero h1 { font-size: 3.6rem; }
   .hero .facts { margin-top: 1.2rem; }
 }
+
+.areas { margin-top: 1.65rem; border-block: 1px solid var(--line); padding-block: 1rem; }
+.areas summary { cursor: pointer; color: var(--petrol); font-weight: 700; }
+.areas table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.areas th, .areas td { padding: .5rem .3rem; text-align: center; border-bottom: 1px solid var(--line); }
+.areas th:first-child { text-align: left; }
+.areas th button { text-align: left; padding: .3rem 0; justify-content: flex-start; min-height: 2rem; white-space: normal; overflow-wrap: anywhere; }
+.areas td:nth-child(2) { color: var(--correct); }
+.areas td:nth-child(3) { color: var(--wrong); }
+@media (max-width: 580px) {
+  .areas table, .areas th button { font-size: .75rem; }
+  .areas th, .areas td { padding-inline: .12rem; }
+  .areas th:first-child { width: 46%; overflow-wrap: anywhere; }
+}

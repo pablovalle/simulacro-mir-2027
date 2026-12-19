@@ -1,9 +1,10 @@
 const { chromium } = require("playwright-core"),
   fs = require("fs"),
   assert = require("assert");
+const root = process.env.PAGES_URL || "https://mir.test/proyecto/";
 (async () => {
   const browser = await chromium.launch({
-    executablePath: process.env.CHROMIUM || "/snap/bin/chromium",
+    executablePath: process.env.CHROMIUM,
     args: ["--no-sandbox"],
   });
   try {
@@ -12,13 +13,14 @@ const { chromium } = require("playwright-core"),
     });
     const errors = [];
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.route("https://mir.test/proyecto/**", (route) => {
-      let path = new URL(route.request().url()).pathname.slice(
-        "/proyecto/".length,
-      );
-      return route.fulfill({ path });
-    });
-    await page.goto("https://mir.test/proyecto/estudio.html");
+    if (!process.env.PAGES_URL)
+      await page.route("https://mir.test/proyecto/**", (route) => {
+        let path = new URL(route.request().url()).pathname.slice(
+          "/proyecto/".length,
+        );
+        return route.fulfill({ path });
+      });
+    await page.goto(root + "estudio.html");
     await page.waitForSelector(".row");
     for (const w of [320, 390, 1280]) {
       await page.setViewportSize({ width: w, height: 820 });

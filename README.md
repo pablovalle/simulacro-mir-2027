@@ -9,7 +9,7 @@ Examen de práctica independiente para la convocatoria del **23 de enero de 2027
 - En **examen** tienes 4 horas y 30 minutos. Puedes revisar tu selección antes de terminar. El tiempo sigue corriendo al cerrar la pestaña.
 - En **práctica** puedes consultar la respuesta, el razonamiento y la referencia de cada pregunta al corregirla.
 - Las primeras 200 preguntas dan 3 puntos por acierto, restan 1 por error y dejan los blancos a cero. Las netas se calculan restando un tercio de punto por fallo al número de aciertos. Por ejemplo, 140 aciertos, 45 errores y 15 blancos dan 375 puntos brutos y 125 netas.
-- Las 10 reservas se corrigen por separado. En la prueba oficial la comisión determina qué reservas sustituyen a las preguntas anuladas. El simulacro no estima la puntuación normalizada ni el número de orden.
+- El desglose por especialidad permite repasar todos los casos de un área. Las 10 reservas se corrigen por separado. En la prueba oficial la comisión determina qué reservas sustituyen a las preguntas anuladas. El simulacro no estima la puntuación normalizada ni el número de orden.
 - El progreso queda en el almacenamiento local de ese navegador. Si borras los datos del sitio o cambias de dispositivo, no se transfiere el intento.
 
 ## Cómo se eligieron los temas
@@ -38,10 +38,12 @@ El cálculo de tendencias necesita acceso a las dos fuentes. Revisa sus periodos
 
 El [análisis léxico de 2000 a 2012](investigacion/archivo.md) se reproduce con `python3 scripts/archivo.py`. Para comprobar los archivos enlazados antes de publicar, ejecuta `python3 scripts/verificar_pages.py --local`. Después del despliegue, usa `python3 scripts/verificar_pages.py` para contrastar el contenido publicado con los archivos locales.
 
-Las pruebas de interacción en Chromium se ejecutan con Node.js, `npm ci` y `CHROMIUM=/ruta/al/ejecutable npm test`. Simulan una subruta de Pages mediante interceptación local, con el banco real. Comprueban ambos modos, el reloj, las reservas, el almacenamiento, los filtros, el ajuste a pantallas pequeñas y las 210 correcciones. Para verificar también las fuentes por HTTP se puede usar `python3 scripts/banco.py --check --urls`. Un estado HTTP correcto no demuestra por sí solo validez clínica.
+Las pruebas de interacción en Chromium se ejecutan con Node.js, `npm ci` y `npx playwright-core install chromium --only-shell`, seguidos de `npm test`. También puedes indicar un Chromium ya instalado con `CHROMIUM=/ruta/al/ejecutable npm test`. Simulan una subruta de Pages mediante interceptación local, con el banco real. Comprueban ambos modos, el reloj, las reservas, el almacenamiento, los filtros, el ajuste a pantallas pequeñas y las 210 correcciones. Para verificar también las fuentes por HTTP se puede usar `python3 scripts/banco.py --check --urls`. Un estado HTTP correcto no demuestra por sí solo validez clínica.
 
 Con `python3 scripts/cima.py` se consultan los registros reconocibles de las fichas de CIMA citadas. El estado administrativo no sustituye la comprobación de la indicación en la sección 4.1 ni el estudio de las contraindicaciones de la sección 4.3.
 
 Las fuentes tipográficas Inter y Fraunces se sirven desde el propio repositorio con sus [licencias OFL](assets/fonts/).
 
 Consulta también los [recuentos por concepto en los cuadernillos oficiales de 2022–2026](investigacion/temas.md). Tras descargar los cuadernos con [el procedimiento del informe histórico](investigacion/historico.md), ejecuta `python3 scripts/temas.py` con Poppler instalado. El programa comprueba la secuencia de números de las 210 preguntas y sus cuatro opciones antes de contar menciones en cada examen.
+
+Para repetir las pruebas sobre la versión pública en un perfil de Chromium desechable y sin interceptar las peticiones, usa `PAGES_URL=https://pablovalle.github.io/simulacro-mir-2027/ npm test`. La prueba contrasta el contenido completo del cuestionario con el banco local.

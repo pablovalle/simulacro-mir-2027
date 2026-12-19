@@ -1,0 +1,338 @@
+[
+  {
+    "id": 169,
+    "area": "Traumatología y ortopedia",
+    "tema": "Fractura de cadera del anciano",
+    "enunciado": "Varón de 84 años que acude a urgencias tras caída en su domicilio. Presenta dolor inguinal derecho, imposibilidad para apoyar el miembro y acortamiento con rotación externa del mismo. La radiografía anteroposterior de pelvis muestra una solución de continuidad en el cuello femoral derecho con desplazamiento de la cabeza respecto al macizo trocantéreo. No existe contraindicación médica formal para la cirugía. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Mantener inmovilización y tracción cutánea durante 7-10 días antes de valorar la cirugía.",
+      "Tratamiento conservador con carga parcial precoz y control radiográfico ambulatorio.",
+      "Programar la cirugía tan pronto como lo permitan las condiciones clínicas, idealmente en las primeras 24 horas y sin demorarla más de 48 horas.",
+      "Solicitar una resonancia magnética de cadera para confirmar el diagnóstico antes de decidir."
+    ],
+    "correcta": 2,
+    "explicacion": "El acortamiento con rotación externa y la imposibilidad de apoyo son propios de una fractura desplazada de cadera; la radiografía AP de pelvis confirma la fractura intracapsular desplazada, por lo que no se precisa RM para el diagnóstico. En el paciente anciano con fractura de cadera, el proceso asistencial indica intervenir tan pronto como lo permitan las condiciones clínicas, idealmente en las primeras 24 horas y sin demorarlo más allá del día siguiente al ingreso (indicador de calidad: cirugía en menos de 48 horas). La tracción cutánea rutinaria no está recomendada, el tratamiento conservador no procede en una fractura desplazada potencialmente operable y la resonancia no aporta indicación quirúrgica adicional.",
+    "fuente": "Proceso Asistencial Integrado. Fractura de Cadera (Junta de Andalucía). Recomendaciones clave: valoración inicial, Radiografía AP de pelvis y tratamiento quirúrgico precoz.",
+    "url": "https://www.juntadeandalucia.es/export/drupaljda/salud_5af1957011c6d_fractura_cadera_julio_2014.pdf"
+  },
+  {
+    "id": 170,
+    "area": "Traumatología y ortopedia",
+    "tema": "Artrosis de rodilla",
+    "enunciado": "Mujer de 68 años con dolor mecánico de rodilla derecha de 3 años de evolución, rigidez matutina de 10 minutos y crepitación al flexionar. La radiografía muestra estrechamiento del espacio articular medial, esclerosis subcondral y osteofitos marginales. No refiere bloqueos mecánicos ni episodios de gran derrame. ¿Cuál de las siguientes actuaciones no está indicada?",
+    "opciones": [
+      "Ejercicio terapéutico y control de peso.",
+      "Analgesia escalonada según el dolor y las comorbilidades.",
+      "Infiltración intraarticular de corticoides si el dolor es refractario.",
+      "Lavado artroscópico con desbridamiento."
+    ],
+    "correcta": 3,
+    "explicacion": "La clínica mecánica y los hallazgos radiográficos (pinzamiento medial, esclerosis subcondral y osteofitos) son característicos de gonartrosis. El lavado artroscópico con desbridamiento no está indicado en pacientes con artrosis de rodilla salvo que exista una clara historia de bloqueo mecánico, que no es el caso. El ejercicio terapéutico, el control de peso, la analgesia y las infiltraciones de corticoides en dolor refractario son medidas conservadoras razonables; no debe plantearse cirugía artroscópica solo por los hallazgos radiográficos.",
+    "fuente": "Recomendaciones «No Hacer» (GuíaSalud): El lavado artroscópico con desbridamiento no está indicado en los pacientes con artrosis de rodilla salvo clara historia de bloqueo mecánico.",
+    "url": "https://portal.guiasalud.es/no-hacer/el-lavado-artroscopico-con-desbridamiento-no-esta-indicado-en-los-pacientes-con-artrosis-de-rodilla-salvo-clara-historia-de-bloqueo-mecanico/"
+  },
+  {
+    "id": 171,
+    "area": "Traumatología y ortopedia",
+    "tema": "Artrosis de rodilla y cadera",
+    "enunciado": "Varón de 62 años que consulta por un primer episodio de dolor agudo de rodilla tras caminar. No tiene fiebre ni signos inflamatorios locales. La radiografía muestra osteofitos marginales y pinzamiento articular moderado. ¿Cuál es la actitud inicial más adecuada?",
+    "opciones": [
+      "Indicar prótesis total de rodilla de inmediato.",
+      "Tratamiento conservador con analgesia, ejercicio y control de peso.",
+      "Realizar lavado artroscópico urgente.",
+      "Pautar corticoides sistémicos durante 6 semanas."
+    ],
+    "correcta": 1,
+    "explicacion": "El primer episodio de dolor agudo de rodilla o cadera no debe tratarse con una prótesis articular aunque existan signos radiográficos de artrosis; la indicación quirúrgica de artroplastia requiere dolor persistente con repercusión funcional y fracaso del tratamiento conservador, además de valorar el riesgo-beneficio. El tratamiento inicial es conservador (analgesia, ejercicio y control de peso). El lavado artroscópico no está indicado sin bloqueo mecánico y los corticoides sistémicos prolongados no son el tratamiento de la artrosis.",
+    "fuente": "Recomendaciones «No Hacer» (GuíaSalud): No indicar una prótesis articular en el primer episodio de dolor agudo de rodilla o cadera, aunque existan signos radiográficos artrósicos.",
+    "url": "https://portal.guiasalud.es/no-hacer/no-indicar-una-protesis-articular-en-el-primer-episodio-de-dolor-agudo-de-rodilla-o-cadera-aunque-existan-signos-radiograficos-artrosicos/"
+  },
+  {
+    "id": 172,
+    "area": "Traumatología y ortopedia",
+    "tema": "Lumbalgia inespecífica",
+    "enunciado": "Varón de 45 años con dolor lumbar de 5 días tras levantar peso. El dolor es mecánico, no irradiado, y mejora con el reposo relativo. La exploración muestra movilidad lumbar dolorosa sin déficit motor ni sensitivo, reflejos rotuliano y aquíleo normales, Lasègue negativo y no presenta fiebre, pérdida de peso ni alteraciones esfinterianas. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Solicitar resonancia magnética lumbar urgente.",
+      "Solicitar tomografía computarizada lumbar.",
+      "Tratamiento sintomático y movilización precoz, sin TAC ni RMN.",
+      "Solicitar radiografía de columna en flexoextensión."
+    ],
+    "correcta": 2,
+    "explicacion": "Se trata de una lumbalgia inespecífica sin signos de alarma ni radiculopatía, con exploración neurológica normal. En la cervicalgia y lumbalgia inespecíficas sin signos de alarma no se recomienda la práctica rutinaria de TAC ni RMN, porque no modifica el manejo y puede aumentar hallazgos incidentales. La conducta inicial es sintomática y con movilización precoz; las pruebas de imagen se reservan a red flags, déficit neurológico o evolución atípica.",
+    "fuente": "Recomendaciones «No Hacer» (GuíaSalud): No se recomienda la práctica de TAC ni de RMN en la cervicalgia o lumbalgia inespecíficas sin signos de alarma.",
+    "url": "https://portal.guiasalud.es/no-hacer/no-se-recomienda-la-practica-de-tac-ni-de-rmn-en-la-cervicalgia-o-lumbalgia-inespecificas-sin-signos-de-alarma/"
+  },
+  {
+    "id": 173,
+    "area": "Traumatología y ortopedia",
+    "tema": "Osteoporosis",
+    "enunciado": "Mujer de 70 años sin fracturas previas. La radiografía lumbar muestra desmineralización difusa. La densitometría ósea por DXA central informa de un T-score de -2,7 en cuello femoral y de -2,4 en columna lumbar. ¿Cuál es la interpretación más correcta?",
+    "opciones": [
+      "Normal, porque no existe fractura por fragilidad.",
+      "Osteoporosis, porque el T-score de cuello femoral es ≤ -2,5.",
+      "Osteopenia, porque el T-score lumbar es -2,4.",
+      "Osteoporosis establecida, porque la radiografía muestra desmineralización."
+    ],
+    "correcta": 1,
+    "explicacion": "La DXA central (columna lumbar y cadera) es la técnica diagnóstica de la osteoporosis. En mujeres posmenopáusicas se diagnostica osteoporosis cuando el T-score es ≤ -2,5 en columna lumbar, cadera total o cuello femoral; el T-score de -2,7 en cuello femoral cumple el criterio. La osteopenia se define entre -1,0 y -2,4, pero el valor más bajo y la localización diagnosticada mandan sobre el T-score lumbar. La osteoporosis establecida exige fractura por fragilidad, que no existe, y la radiografía simple no diagnostica osteoporosis.",
+    "fuente": "Guía de Práctica Clínica sobre Osteoporosis y Prevención de Fracturas por Fragilidad (SNS/AIAQS). Sección 5.2: Densitometría radiológica dual (DXA) y criterios diagnósticos.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_476_osteoporosis_aiaqs_compl.pdf"
+  },
+  {
+    "id": 174,
+    "area": "Traumatología y ortopedia",
+    "tema": "Traumatismo torácico cerrado no grave",
+    "enunciado": "Varón de 35 años que acude tras caída de bicicleta con dolor torácico localizado. No presenta disnea, la saturación de oxígeno es del 98 % y la auscultación es normal. La radiografía posteroanterior y lateral de tórax muestra dos fracturas costales no desplazadas de los arcos 5.º y 6.º, sin neumotórax, derrame pleural ni contusión pulmonar. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Solicitar TC torácica urgente para descartar lesiones ocultas.",
+      "Solicitar una radiografía adicional de parrilla costal.",
+      "Ingresar en observación durante 48 horas por las dos fracturas costales.",
+      "Alta con analgesia y seguimiento, sin TC torácica."
+    ],
+    "correcta": 3,
+    "explicacion": "En el traumatismo torácico cerrado no grave, la guía recomienda no realizar TC torácica cuando la radiografía posteroanterior y lateral es normal o cuando hay menos de tres fracturas costales, salvo que afecten a la primera a la tercera costilla. Tampoco está indicada de forma rutinaria una radiografía de parrilla costal tras la radiografía de tórax. Este paciente joven, con dos fracturas costales, sin afectación pleural ni hipoxemia, puede manejarse con analgesia y seguimiento ambulatorio, con instrucciones de alarma.",
+    "fuente": "Guía de Práctica Clínica sobre el diagnóstico y tratamiento del traumatismo torácico cerrado no grave (SNS/OSTEBA). Diagnóstico: TC torácica; Seguimiento.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2021/05/gpc_604_traumatismo_toracico_osteba_compl.pdf"
+  },
+  {
+    "id": 175,
+    "area": "Traumatología y ortopedia",
+    "tema": "Tendinopatía crónica",
+    "enunciado": "Varón de 48 años con dolor crónico en la cara lateral del codo, de 6 meses de evolución, que aumenta al extender la muñeca contra resistencia. La palpación duele en el epicóndilo lateral. La ecografía muestra engrosamiento hipoecoico del tendón de los extensores sin rotura. ¿Cuál es el planteamiento más adecuado?",
+    "opciones": [
+      "Ejercicio activo progresivo y control de carga, con analgesia si precisa.",
+      "Solo ultrasonidos y TENS locales durante 8 semanas.",
+      "Reposo absoluto hasta que desaparezca el dolor.",
+      "Infiltraciones repetidas de corticoides como tratamiento único."
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadro y la ecografía son compatibles con tendinopatía crónica de los extensores (epicondilopatía lateral) sin rotura. En las tendinopatías crónicas no se deben utilizar solo técnicas pasivas, porque la terapia activa y el manejo de carga son más efectivos; el ejercicio activo progresivo es el núcleo del tratamiento. El reposo absoluto, las modalidades pasivas aisladas y las infiltraciones repetidas de corticoides como monoterapia no corrigen la capacidad de carga del tendón y pueden favorecer recaídas.",
+    "fuente": "Recomendaciones «No Hacer» (GuíaSalud): No utilizar sólo técnicas pasivas en el tratamiento de las tendinopatías crónicas, pues la terapia activa es más efectiva.",
+    "url": "https://portal.guiasalud.es/no-hacer/no-utilizar-solo-tecnicas-pasivas-en-el-tratamiento-de-las-tendinopatias-cronicas-pues-la-terapia-activa-es-mas-efectiva/"
+  },
+  {
+    "id": 176,
+    "area": "Reumatología y autoinmunidad",
+    "tema": "Artritis reumatoide",
+    "enunciado": "Mujer de 45 años con poliartritis simétrica de metacarpofalángicas, interfalángicas proximales y muñecas de 6 meses de evolución, con rigidez matutina de más de una hora. La exploración muestra sinovitis de varias articulaciones y el signo de la compresión dolorosa de las manos es positivo. La radiografía muestra tumefacción de partes blandas y osteopenia yuxtaarticular sin erosiones. Factor reumatoide y anti-CCP positivos. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "AINE en monoterapia y revisión en 6 meses.",
+      "FAME convencional (metotrexato) junto con glucocorticoides orales a dosis bajas-moderadas en pauta descendente.",
+      "FAME biológico anti-TNF en monoterapia.",
+      "Hidroxicloroquina en monoterapia como fármaco de elección."
+    ],
+    "correcta": 1,
+    "explicacion": "La artritis simétrica de pequeñas articulaciones, la rigidez matutina prolongada, la positividad de factor reumatoide y anti-CCP y la tumefacción sinovial con osteopenia yuxtaarticular configuran una artritis reumatoide temprana. La guía recomienda iniciar tratamiento con glucocorticoides a dosis bajas-moderadas (equivalentes a 10-30 mg/día de prednisona) combinados con uno o varios FAME convencionales, con reducción progresiva del glucocorticoide; el metotrexato es el FAME convencional de referencia. Los AINE solo no controlan la progresión, el FAME biológico se reserva tras fracaso o intolerancia a FAME convencionales y la hidroxicloroquina no es el fármaco de elección.",
+    "fuente": "Guía de Práctica Clínica para el manejo de pacientes con Artritis Reumatoide (SER, catálogo GuíaSalud-SNS). Recomendaciones de la GPC: tratamiento farmacológico inicial.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/06/gpc_582_artritis_reumatoide_rapida.pdf"
+  },
+  {
+    "id": 177,
+    "area": "Reumatología y autoinmunidad",
+    "tema": "Espondiloartritis axial",
+    "enunciado": "Varón de 34 años con dolor lumbar inflamatorio de 2 años de evolución, rigidez matutina de más de 30 minutos que mejora con el ejercicio y dolor nocturno. La prueba de Schober está limitada. La resonancia magnética muestra edema de médula ósea en ambas articulaciones sacroilíacas; HLA-B27 positivo y PCR elevada. Ha presentado fracaso e intolerancia a dos AINE a dosis máximas. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Iniciar un inhibidor de IL-17A o un inhibidor de JAK.",
+      "Iniciar metotrexato semanal.",
+      "Iniciar leflunomida.",
+      "Mantener AINE a dosis máxima indefinidamente sin añadir tratamiento."
+    ],
+    "correcta": 0,
+    "explicacion": "El dolor lumbar inflamatorio, la limitación de la movilidad, el HLA-B27, la PCR elevada y el edema de médula ósea sacroilíaco en la RM son compatibles con espondiloartritis axial activa con inflamación objetiva. Tras fracaso o intolerancia a AINE, la guía recomienda como opciones terapéuticas los inhibidores de IL-17A, IL-17A/F y los inhibidores de JAK. Los FAME sintéticos convencionales como metotrexato o leflunomida no son eficaces para los síntomas axiales, y mantener AINE indefinidamente sin escalar no es adecuado ante enfermedad activa.",
+    "fuente": "Guía de Práctica Clínica para el Tratamiento de la Espondiloartritis Axial y la Artritis Psoriásica (actualización ESPOGUÍA 2024). Recomendación 1: espondiloartritis axial activa tras fallo o intolerancia a AINE.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2025/02/gpc_636_espoguia_ser_compl.pdf"
+  },
+  {
+    "id": 178,
+    "area": "Reumatología y autoinmunidad",
+    "tema": "Artritis psoriásica",
+    "enunciado": "Mujer de 47 años con psoriasis en placas, oligoartritis asimétrica de rodillas y tobillos, dactilitis del cuarto dedo del pie y pitting ungueal. La radiografía muestra erosiones marginales y datos de proliferación ósea. No tiene afectación axial. ¿Cuál de los siguientes fármacos se considera de primera elección como FAME sintético convencional?",
+    "opciones": [
+      "Hidroxicloroquina como primera elección.",
+      "Apremilast como primera elección.",
+      "Inhibidor de IL-17A como primera elección.",
+      "Metotrexato como primera elección."
+    ],
+    "correcta": 3,
+    "explicacion": "La psoriasis, la oligoartritis asimétrica, la dactilitis, el pitting ungueal y las erosiones con proliferación ósea son característicos de artritis psoriásica periférica. En la artritis psoriásica periférica activa, la primera línea son los FAME sintéticos convencionales (metotrexato, leflunomida, sulfasalazina), y el metotrexato es el de primera elección por su efecto sobre la artritis y la psoriasis. Apremilast y los inhibidores de IL-17A se reservan para pacientes con respuesta insuficiente o intolerancia a FAME sintéticos convencionales, y la hidroxicloroquina no es un tratamiento de primera línea.",
+    "fuente": "Guía de Práctica Clínica para el Tratamiento de la Espondiloartritis Axial y la Artritis Psoriásica (actualización ESPOGUÍA 2024). Recomendaciones 17 y 17.1: FAME sintéticos convencionales en artritis psoriásica periférica.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2025/02/gpc_636_espoguia_ser_compl.pdf"
+  },
+  {
+    "id": 179,
+    "area": "Reumatología y autoinmunidad",
+    "tema": "Gota",
+    "enunciado": "Varón de 58 años con episodios recurrentes de artritis aguda del primer metatarsiano, tofos en el pabellón auricular y el codo, y uricemia de 8,9 mg/dL. La función renal es normal. La radiografía del pie muestra erosiones paraarticulares en sacabocados con bordes sobresalientes. Acude para control tras varios episodios, sin crisis en la actualidad. ¿Cuál es la estrategia inicial más adecuada?",
+    "opciones": [
+      "Iniciar febuxostat 120 mg/día de entrada por la gravedad.",
+      "Colchicina en monoterapia indefinida para controlar la uricemia.",
+      "Iniciar alopurinol a dosis baja y escalar hasta uricemia <5 mg/dL, con profilaxis de crisis.",
+      "Dieta hipopurínica estricta y no iniciar hipouricemiante hasta que ceda el episodio agudo."
+    ],
+    "correcta": 2,
+    "explicacion": "La clínica recurrente del primer metatarsiano, los tofos, la hiperuricemia y las erosiones en sacabocados con bordes sobresalientes son de gota tofácea crónica. En la gota grave (tofácea o con alta carga de urato) se propone una uricemia diana inferior a 5 mg/dL. El tratamiento hipouricemiante se inicia con un inhibidor de la xantino-oxidasa, preferentemente alopurinol a dosis baja con escalada progresiva hasta alcanzar el objetivo, y debe asociarse profilaxis de crisis con colchicina o AINE. La colchicina no reduce la uricemia, el febuxostat no se inicia a 120 mg de entrada y no debe retrasarse el tratamiento hipouricemiante en la gota tofácea.",
+    "fuente": "Guía de Práctica Clínica para el Manejo de Pacientes con Gota (SER, catálogo GuíaSalud-SNS). Recomendaciones: diana terapéutica y tratamiento farmacológico en monoterapia; prevención de crisis.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2020/11/gpc_605_gota_ser_completa.pdf"
+  },
+  {
+    "id": 180,
+    "area": "Reumatología y autoinmunidad",
+    "tema": "Lupus eritematoso sistémico",
+    "enunciado": "Mujer de 30 años con eritema malar, fotosensibilidad, úlceras orales y artralgias simétricas. Presenta edemas en miembros inferiores. Analítica: hemoglobina 10,5 g/dL, leucocitos 3.200/µL, plaquetas 110.000/µL, ANA 1/640, anti-DNA de doble cadena positivo, C3 y C4 bajos. El sedimento urinario es activo y la proteinuria de 24 horas es de 1,2 g. ¿Cuál es el siguiente paso más adecuado?",
+    "opciones": [
+      "Iniciar hidroxicloroquina y repetir la proteinuria en 6 meses.",
+      "Iniciar antibiótico empírico por posible infección urinaria.",
+      "Solicitar ecografía renal y tratar con AINE.",
+      "Realizar biopsia renal."
+    ],
+    "correcta": 3,
+    "explicacion": "La clínica cutánea y articular, las citopenias, los anti-DNA de doble cadena, el consumo de complemento y la proteinuria con sedimento activo son sugestivos de lupus eritematoso sistémico con nefritis lúpica. La guía recomienda biopsia renal en personas con LES y proteinuria confirmada ≥0,5 g/día, especialmente si hay sedimento activo o insuficiencia renal. La biopsia permite clasificar la nefritis y guiar el tratamiento inmunosupresor. La hidroxicloroquina está indicada en el LES, pero no sustituye la biopsia ante sospecha de nefritis; la ecografía y los AINE no aclaran el diagnóstico histológico.",
+    "fuente": "Guía de Práctica Clínica sobre Lupus Eritematoso Sistémico (SNS/SESCS). Nefritis lúpica: indicación de biopsia renal.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_549_lupus_sescs_compl.pdf"
+  },
+  {
+    "id": 181,
+    "area": "Reumatología y autoinmunidad",
+    "tema": "Fibromialgia",
+    "enunciado": "Mujer de 50 años con dolor generalizado de más de 3 meses de evolución, fatiga, sueño no reparador y rigidez matutina. La VSG, la PCR y la TSH son normales; la exploración no muestra sinovitis y presenta varios puntos dolorosos. ¿Cuál es la actitud farmacológica más adecuada?",
+    "opciones": [
+      "Iniciar opioides mayores de forma crónica.",
+      "No emplear opioides mayores ni benzodiacepinas; plantear tratamiento no farmacológico y valorar alternativas según la evolución.",
+      "Pautar benzodiacepinas de forma indefinida.",
+      "Iniciar glucocorticoides orales a dosis bajas durante 3 meses."
+    ],
+    "correcta": 1,
+    "explicacion": "El dolor generalizado crónico con fatiga, sueño no reparador, puntos dolorosos y ausencia de sinovitis o reactantes de fase aguda elevados es compatible con fibromialgia. La recomendación es no utilizar opioides mayores ni benzodiacepinas en las personas con fibromialgia; el manejo debe apoyarse en educación, ejercicio y terapias no farmacológicas, individualizando otras alternativas. Los corticoides orales no tienen indicación y los opioides o benzodiacepinas crónicos no están recomendados por su perfil de riesgo y escaso beneficio.",
+    "fuente": "Recomendaciones «No Hacer» (GuíaSalud): No utilizar fármacos como los opioides mayores y las benzodiacepinas para el tratamiento de las personas con fibromialgia.",
+    "url": "https://portal.guiasalud.es/no-hacer/opioides-mayores-benzodiacepinas-fibromialgia/"
+  },
+  {
+    "id": 182,
+    "area": "Oftalmología",
+    "tema": "Catarata",
+    "enunciado": "Mujer de 72 años con disminución progresiva de la visión de 2 años de evolución, deslumbramiento y dificultad para leer y conducir. La lámpara de hendidura muestra una catarata nuclear; la agudeza visual mejor corregida es de 0,3 y no se identifica otra causa de la pérdida visual. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Indicar cirugía de catarata, porque la limitación funcional justifica la intervención.",
+      "No operar hasta que la agudeza visual sea ≤0,05.",
+      "Tratar con colirios antioxidantes para frenar la catarata.",
+      "Indicar únicamente corrección óptica y revisión anual."
+    ],
+    "correcta": 0,
+    "explicacion": "La catarata es la opacidad del cristalino que produce pérdida visual progresiva y deslumbramiento. La guía recomienda cirugía cuando la agudeza visual es ≤0,1 o cuando la catarata limita la calidad de vida, con agudeza visual entre 0,2 y 0,4 y repercusión en actividades diarias, o con agudeza visual >0,4 y deslumbramiento, diplopía o disparidad visual documentados. Esta paciente tiene 0,3 con deslumbramiento y dificultad para leer y conducir, por lo que la cirugía está indicada. No existe tratamiento médico eficaz para frenar la catarata y esperar a una agudeza visual ≤0,05 retrasaría injustificadamente la intervención.",
+    "fuente": "Guía de Práctica Clínica sobre catarata en el adulto (actualización 2013, SNS/AVALIA-T). Criterios de indicación quirúrgica.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_523_Catarata_Adulto_actualiz_2013.pdf"
+  },
+  {
+    "id": 183,
+    "area": "Oftalmología",
+    "tema": "Glaucoma de ángulo abierto",
+    "enunciado": "Varón de 65 años asintomático. En la revisión presenta presión intraocular de 28 mmHg en ambos ojos, excavación papilar de 0,7 con adelgazamiento del anillo neuroretiniano y un defecto campimétrico arqueado. La gonioscopia confirma un ángulo abierto. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Mantener observación y control anual sin tratamiento.",
+      "Iniciar corticoides tópicos.",
+      "Realizar iridotomía periférica con láser YAG.",
+      "Iniciar un análogo de prostaglandinas tópico (latanoprost)."
+    ],
+    "correcta": 3,
+    "explicacion": "La elevación de la presión intraocular, la excavación papilar con adelgazamiento del anillo neuroretiniano, el defecto campimétrico arqueado y el ángulo abierto en la gonioscopia son compatibles con glaucoma de ángulo abierto. El tratamiento inicial recomendado es un análogo de prostaglandinas (latanoprost), reservando los betabloqueantes para cuando no se puedan usar prostaglandinas. La observación no es adecuada ante daño glaucomatoso establecido; los corticoides no tratan el glaucoma y la iridotomía con láser está indicada en el glaucoma de ángulo cerrado, no en el abierto.",
+    "fuente": "Guía de Práctica Clínica sobre Glaucoma de Ángulo Abierto (SNS). Diagnóstico y tratamiento farmacológico del glaucoma de ángulo abierto: primera línea.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/10/gpc_568_glaucoma_aquas_compl.pdf"
+  },
+  {
+    "id": 184,
+    "area": "Oftalmología",
+    "tema": "Glaucoma agudo de ángulo cerrado",
+    "enunciado": "Mujer de 68 años hipermétrope que consulta por dolor ocular derecho intenso de inicio brusco, cefalea, náuseas, vómitos y visión borrosa con halos de colores. En el ojo derecho se observa inyección ciliar, edema corneal, pupila en midriasis media arrefléxica y el globo está duro a la palpación; la presión intraocular es de 54 mmHg. El ojo contralateral es normal. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Instilar atropina y remitir a consulta de oftalmología en una semana.",
+      "Tratar con antibiótico tópico y frío local por sospecha de conjuntivitis.",
+      "Derivación urgente al oftalmólogo e iniciar analgesia, antiemético y diurético sistémico de acción rápida si procede.",
+      "Pilocarpina tópica aislada y alta domiciliaria con revisión en 48 horas."
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro es característico de un ataque agudo de glaucoma por cierre angular: dolor ocular intenso con cefalea y vómitos, halos de colores, inyección ciliar, edema corneal, pupila en midriasis media arrefléxica, ojo duro y cámara anterior estrecha. Es una verdadera urgencia oftalmológica. En atención primaria debe derivarse de forma urgente al oftalmólogo e iniciar analgesia, antiemético y un diurético sistémico de acción rápida (por ejemplo, acetazolamida) si procede. El tratamiento definitivo incluye hipotensores oculares, mióticos, corticoides tópicos e iridotomía con láser YAG. La atropina es un midriático y está contraindicada; el alta o el antibiótico tópico retrasarían un tratamiento que debe ser inmediato.",
+    "fuente": "Guía clínica de manejo de las urgencias oftalmológicas en Atención Primaria (Sacyl/IOBA). Capítulo 4: Ojo rojo agudo. Ataque agudo de glaucoma.",
+    "url": "https://www.saludcastillayleon.es/profesionales/es/programas-guias-clinicas/guias-practica-clinica/guias-clinicas.ficheros/690214-guia_urgencias_oftalmologicas_WWW2%20%282%29.pdf"
+  },
+  {
+    "id": 185,
+    "area": "Oftalmología",
+    "tema": "Uveítis anterior aguda",
+    "enunciado": "Varón de 35 años con dolor ocular izquierdo intenso, fotofobia y visión borrosa de 2 días de evolución. No hay traumatismo ni secreción purulenta. En la lámpara de hendidura se aprecia inyección ciliar, pupila pequeña, células y flare en la cámara anterior; la agudeza visual es de 0,6. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Alta con antihistamínicos orales y lágrimas artificiales.",
+      "Remitir a oftalmología en las primeras 24 horas; el tratamiento incluirá corticoides tópicos y ciclopléjico.",
+      "Antibiótico tópico y sistémico por probable úlcera bacteriana.",
+      "Observación domiciliaria con analgesia y revisión en una semana."
+    ],
+    "correcta": 1,
+    "explicacion": "El dolor intenso con fotofobia, inyección ciliar, pupila pequeña y células y flare en cámara anterior es característico de una uveítis anterior aguda. Debe remitirse a oftalmología en las primeras 24 horas; el tratamiento lo prescribe el oftalmólogo y consiste en corticoides tópicos para reducir la inflamación y ciclopléjico para aliviar el espasmo ciliar y prevenir sinequias. La conjuntivitis bacteriana cursa con secreción y no presenta células y flare; la queratitis bacteriana mostraría defecto epitelial o infiltrado estromal, y el alta con antihistamínicos o analgesia sola retrasaría el tratamiento.",
+    "fuente": "Guía clínica de manejo de las urgencias oftalmológicas en Atención Primaria (Sacyl/IOBA). Capítulo 4: Ojo rojo agudo. Uveítis anteriores.",
+    "url": "https://www.saludcastillayleon.es/profesionales/es/programas-guias-clinicas/guias-practica-clinica/guias-clinicas.ficheros/690214-guia_urgencias_oftalmologicas_WWW2%20%282%29.pdf"
+  },
+  {
+    "id": 186,
+    "area": "Otorrinolaringología",
+    "tema": "Otitis media aguda con fracaso terapéutico",
+    "enunciado": "Niño de 5 años con otitis media aguda diagnosticada por otoscopia. Tras 72 horas de amoxicilina oral a dosis adecuada, con buena adherencia y analgesia, persisten la fiebre, la otalgia intensa y el abombamiento timpánico. Tolera la vía oral y no presenta alergias, signos de mastoiditis ni afectación sistémica grave. Según la guía terapéutica del PRAN, ¿cuál es el siguiente paso?",
+    "opciones": [
+      "Cambiar a amoxicilina con ácido clavulánico por vía oral.",
+      "Mantener la misma pauta sin reevaluación hasta completar 14 días.",
+      "Retirar el antibiótico y administrar solo un antihistamínico.",
+      "Sustituir la amoxicilina por ciprofloxacino tópico con el tímpano íntegro."
+    ],
+    "correcta": 0,
+    "explicacion": "La persistencia de los síntomas y del abombamiento tras 48–72 horas de amoxicilina correctamente administrada indica fracaso terapéutico. Tras reevaluar y descartar complicaciones, la guía del PRAN recomienda amoxicilina con ácido clavulánico por vía oral. Las gotas antibióticas no alcanzan el oído medio a través de un tímpano íntegro.",
+    "fuente": "AEMPS, PRAN. Infecciones de tracto respiratorio superior en pediatría, apartado 6, otitis media aguda sin mejoría tras 48–72 horas de amoxicilina",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/03/gpc_657_infecciones_tracto_respiratorio_superior_pediatria_aemps_compl.pdf"
+  },
+  {
+    "id": 187,
+    "area": "Otorrinolaringología",
+    "tema": "Faringoamigdalitis aguda",
+    "enunciado": "Niño de 6 años con fiebre de 39 °C, odinofagia, exudado amigdalar y adenopatías cervicales anteriores dolorosas, sin tos ni rinorrea. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Amoxicilina empírica sin pruebas complementarias.",
+      "Administrar antibiótico sistémico empírico de forma inmediata.",
+      "Solo antipirético y observación, sin estudio microbiológico.",
+      "Realizar test rápido de estreptococo A (o cultivo faríngeo) y prescribir antibiótico solo si es positivo."
+    ],
+    "correcta": 3,
+    "explicacion": "La faringoamigdalitis aguda pediátrica con exudado, fiebre y adenopatías sin tos es sugestiva de origen estreptocócico, pero no debe iniciarse tratamiento antibiótico sin confirmación microbiológica mediante test rápido de detección de antígeno estreptocócico o cultivo faríngeo. Si el test es positivo, se prescribe el antibiótico; si es negativo, no está indicado. La amoxicilina empírica o cualquier antibiótico sistémico empírico y la observación sin estudio microbiológico no se ajustan a la recomendación.",
+    "fuente": "Recomendaciones «No Hacer» (GuíaSalud): No iniciar tratamiento antibiótico en un paciente pediátrico con faringoamigdalitis aguda sin haber confirmado microbiológicamente su origen estreptocócico mediante test rápido de detección de antígeno estreptocócico o cultivo faríngeo.",
+    "url": "https://portal.guiasalud.es/no-hacer/no-iniciar-tratamiento-antibiotico-en-un-paciente-pediatrico-con-faringoamigdalitis-aguda-sin-haber-confirmado-microbiologicamente-su-origen-estreptococico-mediante-test-rapido-de-deteccion-de-antigen/"
+  },
+  {
+    "id": 188,
+    "area": "Otorrinolaringología",
+    "tema": "Vértigo central",
+    "enunciado": "Mujer de 67 años con vértigo de inicio brusco, náuseas e inestabilidad para la marcha. En la exploración presenta nistagmo vertical, dismetría en la prueba dedo-nariz, disartria y Romberg con caída hacia atrás; no refiere hipoacusia ni acúfenos. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Vértigo posicional paroxístico benigno; realizar maniobra de Epley y alta.",
+      "Neuritis vestibular; sedantes vestibulares y alta.",
+      "Sospecha de vértigo central; traslado urgente a hospital para valoración neurológica y pruebas.",
+      "Enfermedad de Menière; dieta hiposódica y diurético."
+    ],
+    "correcta": 2,
+    "explicacion": "El vértigo periférico suele ser intenso, con cortejo vegetativo marcado, nistagmo horizontal, Romberg lateralizado y posible hipoacusia o acúfenos. La presencia de nistagmo vertical, dismetría, disartria y caída hacia atrás con Romberg variable indica afectación del sistema nervioso central. Ante la sospecha de vértigo central (ictus de tronco o cerebelo, esclerosis múltiple entre otras causas), debe realizarse traslado urgente a un hospital para valoración neurológica y pruebas complementarias. El Epley, el alta con sedantes o el tratamiento de Menière serían inadecuados y potencialmente peligrosos.",
+    "fuente": "Manual de actuación clínica en las Unidades Medicalizadas de Emergencia. Volumen 1 (Sacyl). Urgencias neurológicas: Vértigo.",
+    "url": "https://www.saludcastillayleon.es/profesionales/es/programas-guias-clinicas/guias-practica-clinica/guias-clinicas.ficheros/1482932-Manual%20de%20actuaci%C3%B3n%20cl%C3%ADnica%20en%20las%20Unidades%20Medicalizadas%20de%20Emergencia%20Volumen%201.pdf"
+  },
+  {
+    "id": 189,
+    "area": "Otorrinolaringología",
+    "tema": "Síndrome de apneas-hipopneas del sueño",
+    "enunciado": "Varón de 55 años con obesidad, ronquido intenso, apneas presenciadas por su pareja y somnolencia diurna. La polisomnografía muestra un índice de apneas-hipopneas de 32/hora. Se indicó CPAP y, tras optimizar su adaptación, persiste la intolerancia. La valoración dental y de la articulación temporomandibular no muestra contraindicación y no hay indicación quirúrgica ORL. ¿Cuál es la alternativa más adecuada?",
+    "opciones": [
+      "Valorar un dispositivo de avance mandibular hecho a medida y graduable.",
+      "Mantener CPAP aunque no la tolere, sin otras medidas.",
+      "Iniciar un hipnótico oral como alternativa a la CPAP.",
+      "Indicar uvulopalatofaringoplastia como tratamiento de elección."
+    ],
+    "correcta": 0,
+    "explicacion": "En pacientes adultos con síndrome de apneas-hipopneas del sueño candidatos a CPAP, se recomienda el tratamiento con un dispositivo de avance mandibular graduable hecho a medida cuando no se adaptan a la CPAP. El dispositivo debe indicarlo y seguirlo un dentista experto en coordinación con la unidad del sueño, requiere evaluación dental y de la articulación temporomandibular previa y hay que comprobar su eficacia con un estudio del sueño. Mantener CPAP intolerada sin alternativa, un hipnótico o la cirugía como primera elección no son las opciones recomendadas en este caso.",
+    "fuente": "Guía española de práctica clínica sobre la utilización de los dispositivos de avance mandibular (DAM) en el tratamiento de pacientes adultos con síndrome de apneas-hipopneas del sueño (SES, catálogo GuíaSalud-SNS). Recomendaciones 1, 3, 6 y 8.",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_564_SES_Guia-DAM-2017_compl.pdf"
+  }
+]
