@@ -1,0 +1,338 @@
+[
+  {
+    "id": 22,
+    "area": "Aparato digestivo",
+    "tema": "Dispepsia no investigada",
+    "enunciado": "Mujer de 38 años con dispepsia de 6 meses de evolución, caracterizada por saciedad precoz y ardor epigástrico. No presenta pérdida de peso, disfagia, vómitos, anemia, hemorragia digestiva ni masa abdominal palpable, y no toma antiinflamatorios no esteroideos. No ha tomado antibióticos ni antisecretores en los dos últimos meses. Si se opta por la estrategia de investigar y tratar H. pylori, ¿qué actuación se recomienda?",
+    "opciones": [
+      "Solicitar una endoscopia digestiva alta preferente con toma de biopsias.",
+      "Iniciar tratamiento empírico con un inhibidor de la bomba de protones durante 8 semanas y reevaluar.",
+      "Realizar una prueba del aliento con urea marcada con 13C y tratar la infección si resulta positiva.",
+      "Determinar serología IgG frente a Helicobacter pylori y tratar únicamente si resulta positiva."
+    ],
+    "correcta": 2,
+    "explicacion": "En pacientes menores de 55 años con dispepsia no investigada y sin síntomas ni signos de alarma, la estrategia «test and treat» es la primera opción, por delante del tratamiento antisecretor empírico y de la endoscopia. La prueba del aliento con urea marcada con 13C es el método no invasivo recomendado para el diagnóstico inicial; el antígeno monoclonal en heces es una alternativa. La serología no se recomienda para confirmar la erradicación y solo se plantea como alternativa inicial si el test del aliento no puede realizarse. La endoscopia inicial se reserva para pacientes con signos de alarma o con inicio de síntomas por encima de los 55 años.",
+    "fuente": "Manejo del paciente con dispepsia. Guía de práctica clínica. Actualización 2011 (catálogo de GPC del SNS, GuíaSalud)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_519_dispepsia_compl.pdf"
+  },
+  {
+    "id": 23,
+    "area": "Aparato digestivo",
+    "tema": "Dispepsia con signos de alarma",
+    "enunciado": "Varón de 62 años que consulta por dispepsia de 2 meses de evolución con saciedad precoz. Refiere pérdida de peso de 5 kg no intencionada y disfagia ocasional. ¿Cuál es la exploración inicial más adecuada?",
+    "opciones": [
+      "Endoscopia digestiva alta con toma de biopsias.",
+      "Prueba del aliento con urea-13C y tratamiento erradicador si es positiva.",
+      "Ecografía abdominal para descartar patología litiásica biliar.",
+      "Tratamiento empírico con inhibidor de la bomba de protones durante 4 semanas."
+    ],
+    "correcta": 0,
+    "explicacion": "La presencia de signos de alarma, como pérdida de peso no intencionada y disfagia, obliga a realizar una gastroscopia como exploración inicial para descartar patología orgánica, especialmente una neoplasia gastroesofágica. Además, el inicio de la dispepsia por encima de los 55 años también indica endoscopia inicial aunque no existan signos de alarma. La estrategia «test and treat» y el tratamiento empírico con inhibidor de la bomba de protones se reservan para pacientes más jóvenes y sin datos de alarma; la ecografía biliar no estudia la mucosa gastroduodenal.",
+    "fuente": "Manejo del paciente con dispepsia. Guía de práctica clínica. Actualización 2011 (catálogo de GPC del SNS, GuíaSalud)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_519_dispepsia_compl.pdf"
+  },
+  {
+    "id": 24,
+    "area": "Aparato digestivo",
+    "tema": "Enfermedad celíaca",
+    "enunciado": "Mujer de 29 años con anemia ferropénica refractaria al tratamiento oral y diarrea intermitente de meses de evolución. Consume gluten de forma habitual y no presenta signos de alarma. Ante la sospecha de enfermedad celíaca, ¿qué determinación inicial es más adecuada?",
+    "opciones": [
+      "Anticuerpos anti-endomisio de clase IgA aislados.",
+      "Anticuerpos anti-péptidos de gliadina desamidada de clase IgA aislados.",
+      "Anticuerpos anti-transglutaminasa tisular tipo 2 de clase IgG aislados.",
+      "Anticuerpos anti-transglutaminasa tisular tipo 2 de clase IgA junto con IgA sérica total."
+    ],
+    "correcta": 3,
+    "explicacion": "Ante la sospecha clínica de enfermedad celíaca en un adulto que consume gluten, el protocolo recomienda solicitar anticuerpos anti-transglutaminasa tisular tipo 2 (anti-TG2) de clase IgA y determinar además la IgA sérica total, ya que el déficit selectivo de IgA puede producir falsos negativos. Si existe déficit de IgA, se utilizan anti-TG2 IgG o anti-péptidos de gliadina desamidada IgG. Los anticuerpos anti-endomisio IgA se reservan habitualmente para confirmar resultados positivos de anti-TG2, y los anti-DGP IgA aislados tienen menor especificidad.",
+    "fuente": "Protocolo para el diagnóstico precoz de la enfermedad celíaca (Ministerio de Sanidad, Servicios Sociales e Igualdad; SESCS, 2018)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/07/pr_2_sescs_2018_protocolo_diag_precoz_enf_celiaca.pdf"
+  },
+  {
+    "id": 25,
+    "area": "Aparato digestivo",
+    "tema": "Hepatitis C crónica",
+    "enunciado": "Varón de 58 años con hepatitis C crónica por genotipo 1b, no tratada previamente, que presenta cirrosis descompensada (Child-Pugh B) con ascitis controlada. ¿Cuál es el esquema antivírico más adecuado?",
+    "opciones": [
+      "Glecaprevir/pibrentasvir durante 8 semanas.",
+      "Sofosbuvir/velpatasvir junto con ribavirina durante 12 semanas.",
+      "Sofosbuvir/velpatasvir durante 12 semanas en monoterapia.",
+      "Interferón pegilado junto con ribavirina durante 48 semanas."
+    ],
+    "correcta": 1,
+    "explicacion": "En pacientes con hepatitis C y cirrosis descompensada (Child-Pugh B o C), la ficha técnica de sofosbuvir/velpatasvir recomienda asociar ribavirina durante 12 semanas; en pacientes sin cirrosis o con cirrosis compensada basta sofosbuvir/velpatasvir durante 12 semanas. Glecaprevir/pibrentasvir no está recomendado en insuficiencia hepática moderada (Child-Pugh B) y está contraindicado en Child-Pugh C. El interferón pegilado está contraindicado en la cirrosis descompensada.",
+    "fuente": "Ficha técnica de Epclusa 400 mg/100 mg comprimidos recubiertos con película (sofosbuvir/velpatasvir) – CIMA AEMPS",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1161116001/FT_1161116001.html"
+  },
+  {
+    "id": 26,
+    "area": "Aparato digestivo",
+    "tema": "Cirrosis hepática y ascitis",
+    "enunciado": "Mujer de 61 años con cirrosis hepática de origen alcohólico y ascitis moderada. Se encuentra estable, con diuresis conservada y natremia de 131 mEq/L. ¿Qué medida general debe aplicarse respecto a la ingesta de líquidos?",
+    "opciones": [
+      "Restringir los líquidos a 1 litro al día.",
+      "Restringir los líquidos a 1,5 litros al día.",
+      "No restringir la ingesta de líquidos.",
+      "Restringir los líquidos según el volumen de diuresis de las últimas 24 horas."
+    ],
+    "correcta": 2,
+    "explicacion": "La recomendación «no hacer» de la SEPD recogida en GuíaSalud establece que no debe restringirse la ingesta de líquidos en pacientes con ascitis, salvo que presenten hiponatremia dilucional con natremia inferior a 125 mEq/L. Con una natremia de 131 mEq/L, la restricción hídrica no está indicada y puede empeorar la función renal y la tolerancia; las medidas generales se centran en la restricción moderada de sodio y el tratamiento diurético. Las restricciones fijas o basadas en la diuresis no sustituyen este criterio.",
+    "fuente": "Recomendación «No Hacer»: No restringir la ingesta de líquidos en los pacientes con ascitis, salvo en presencia de hiponatremia dilucional con natremia inferior a 125 mEq/L (GuíaSalud, SEPD)",
+    "url": "https://portal.guiasalud.es/no-hacer/no-restringir-la-ingesta-de-liquidos-en-los-pacientes-con-ascitis-salvo-en-presencia-de-hiponatremia-dilucional-con-natremia-inferior-a-125-meq-l/"
+  },
+  {
+    "id": 27,
+    "area": "Aparato digestivo",
+    "tema": "Encefalopatía hepática",
+    "enunciado": "Varón de 65 años con cirrosis hepática que ingresó por encefalopatía hepática precipitada por una infección urinaria y que ha recuperado el nivel de conciencia tras el tratamiento del episodio. ¿Qué tratamiento de mantenimiento está indicado para prevenir nuevos episodios?",
+    "opciones": [
+      "Metronidazol oral de forma indefinida.",
+      "Neomicina oral de forma indefinida.",
+      "Dieta con restricción estricta de proteínas.",
+      "Lactulosa por vía oral."
+    ],
+    "correcta": 3,
+    "explicacion": "La lactulosa está indicada en el tratamiento y la prevención de la encefalopatía hepática portosistémica; por tanto, es el tratamiento de mantenimiento de elección tras un episodio resuelto. El metronidazol y la neomicina no se emplean de forma indefinida como primera línea por sus efectos adversos y toxicidad. La restricción proteica estricta no está recomendada y debe mantenerse un aporte proteico adecuado. En pacientes con hiperamonemia persistente puede valorarse rifaximina como terapia coadyuvante, pero no sustituye a la lactulosa como prevención de base.",
+    "fuente": "Ficha técnica de Lactulosa Lainco 10 g solución oral en sobres EFG – CIMA AEMPS",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/69299/FT_69299.html"
+  },
+  {
+    "id": 28,
+    "area": "Aparato digestivo",
+    "tema": "Colangitis biliar primaria",
+    "enunciado": "Mujer de 52 años con prurito y fatiga de 6 meses de evolución. Analítica: fosfatasa alcalina 420 U/L, GGT 310 U/L, ALT 45 U/L y bilirrubina normal; anticuerpos antimitocondriales positivos. La ecografía biliar no muestra dilatación de la vía biliar. ¿Cuál es el tratamiento de primera línea?",
+    "opciones": [
+      "Ácido ursodesoxicólico a 12-16 mg/kg/día.",
+      "Prednisona a dosis bajas.",
+      "Colestiramina como tratamiento único.",
+      "Metotrexato en monoterapia."
+    ],
+    "correcta": 0,
+    "explicacion": "El patrón de colestasis con anticuerpos antimitocondriales positivos y vía biliar no dilatada es característico de colangitis biliar primaria. El ácido ursodesoxicólico es el tratamiento de primera línea y mejora la bioquímica hepática; la ficha técnica establece una dosis de 12-16 mg/kg/día en los estadios I-III. La colestiramina solo alivia el prurito y no modifica la enfermedad; los corticoides y la azatioprina no son tratamiento estándar de primera línea.",
+    "fuente": "Ficha técnica de Ácido ursodesoxicólico Grindeks 250 mg cápsulas duras EFG – CIMA AEMPS",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/85534/FT_85534.html"
+  },
+  {
+    "id": 29,
+    "area": "Aparato digestivo",
+    "tema": "Pancreatitis crónica e insuficiencia pancreática exocrina",
+    "enunciado": "Varón de 48 años con pancreatitis crónica de origen alcohólico que consulta por heces pastosas, pérdida de peso y esteatorrea. ¿Cuál es la medida terapéutica más adecuada para corregir la malabsorción?",
+    "opciones": [
+      "Enzimas pancreáticas en ayunas, 30 minutos antes de las comidas.",
+      "Inhibidor de la bomba de protones a dosis alta en monoterapia.",
+      "Enzimas pancreáticas con las comidas.",
+      "Restricción de grasas a menos de 20 g al día de forma mantenida."
+    ],
+    "correcta": 2,
+    "explicacion": "La esteatorrea y la pérdida de peso indican insuficiencia pancreática exocrina. La pancreatina está indicada en la insuficiencia pancreática exocrina y debe administrarse durante o inmediatamente después de las comidas, ajustando la dosis según la grasa ingerida; la ficha técnica sitúa la dosis habitual por comida entre 25.000 y 80.000 unidades Ph.Eur. de lipasa. Administrarla antes de las comidas o en ayunas reduce su eficacia. El inhibidor de la bomba de protones en monoterapia no sustituye a los enzimas, y la restricción severa y mantenida de grasas agravaría el déficit nutricional.",
+    "fuente": "Ficha técnica de Kreon 10.000 U cápsulas duras gastrorresistentes (pancreatina) – CIMA AEMPS",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/58719/FT_58719.html"
+  },
+  {
+    "id": 30,
+    "area": "Aparato digestivo",
+    "tema": "Pancreatitis aguda leve",
+    "enunciado": "Varón de 40 años con pancreatitis aguda de origen biliar, sin fallo orgánico y con TC abdominal que no muestra necrosis ni colecciones. ¿Qué actitud respecto al tratamiento antibiótico es correcta?",
+    "opciones": [
+      "Iniciar profilaxis con cefuroxima y metronidazol durante 48 horas.",
+      "Iniciar profilaxis con imipenem durante 7 días.",
+      "Iniciar antibioterapia si la procalcitonina es superior a 0,5 ng/mL.",
+      "No administrar profilaxis antibiótica."
+    ],
+    "correcta": 3,
+    "explicacion": "En la pancreatitis aguda leve no está indicada la profilaxis antibiótica: no reduce la necrosis infectada ni la mortalidad y favorece la aparición de resistencias. Los antibióticos se reservan para la sospecha o confirmación de necrosis infectada o para infecciones concomitantes. La elevación de procalcitonina o de lipasa por sí sola no justifica el inicio de antibioterapia en la pancreatitis aguda leve.",
+    "fuente": "Recomendación «No Hacer»: No dar profilaxis antibiótica a personas con pancreatitis aguda leve (GuíaSalud, SEPD)",
+    "url": "https://portal.guiasalud.es/no-hacer/no-dar-profilaxis-antibiotica-a-personas-con-pancreatitis-aguda-leve/"
+  },
+  {
+    "id": 31,
+    "area": "Aparato digestivo",
+    "tema": "Diverticulitis aguda no complicada",
+    "enunciado": "Mujer de 56 años diagnosticada por TC de diverticulitis aguda no complicada, con resolución clínica completa tras tratamiento conservador. No presenta síntomas de alarma, la TC no muestra hallazgos sospechosos y tiene el cribado de cáncer colorrectal actualizado. ¿Qué actuación es correcta?",
+    "opciones": [
+      "Solicitar colonoscopia de control en 6-8 semanas.",
+      "No solicitar colonoscopia de control.",
+      "Solicitar colonoscopia de control en 1 año.",
+      "Solicitar TC de control con contraste a las 6 semanas."
+    ],
+    "correcta": 1,
+    "explicacion": "La recomendación «no hacer» de la SEPD recogida en GuíaSalud establece que no debe solicitarse colonoscopia de control tras una diverticulitis aguda no complicada confirmada por TC, con resolución clínica completa, sin hallazgos radiológicos sospechosos ni síntomas de alarma, siempre que el cribado de cáncer colorrectal no esté pendiente. Sí está indicada en diverticulitis complicada, evolución atípica o sospecha de neoplasia. Tampoco está indicada de rutina una TC de control en este escenario.",
+    "fuente": "Recomendación «No Hacer»: No solicitar colonoscopia de control tras una diverticulitis aguda no complicada confirmada por TC (GuíaSalud, SEPD)",
+    "url": "https://portal.guiasalud.es/no-hacer/colonoscopia-de-control-tras-diverticulitis-aguda/"
+  },
+  {
+    "id": 32,
+    "area": "Aparato digestivo",
+    "tema": "Colitis ulcerosa leve-moderada",
+    "enunciado": "Mujer de 32 años con colitis ulcerosa leve-moderada de reciente diagnóstico, con 5 deposiciones sanguinolentas al día, sin fiebre ni taquicardia y con reactantes de fase aguda normales. ¿Cuál es el tratamiento de inducción más adecuado?",
+    "opciones": [
+      "Mesalazina oral a dosis de 1,5-4 g al día.",
+      "Prednisona oral a 1 mg/kg al día.",
+      "Azatioprina en monoterapia.",
+      "Metronidazol oral durante 14 días."
+    ],
+    "correcta": 0,
+    "explicacion": "En la colitis ulcerosa leve-moderada, la mesalazina es el tratamiento de inducción de elección; la ficha técnica de mesalazina indica una dosis de 1,5-4 g al día en la fase aguda y recomienda reevaluar a las 8 semanas. Los corticosteroides sistémicos se reservan para enfermedad moderada-grave o fracaso de la mesalazina. La azatioprina no es un tratamiento de inducción en monoterapia y el metronidazol no tiene un papel de primera línea en la colitis ulcerosa.",
+    "fuente": "Ficha técnica de Claversal 500 mg comprimidos gastrorresistentes (mesalazina) – CIMA AEMPS",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/58101/FT_58101.html"
+  },
+  {
+    "id": 33,
+    "area": "Aparato digestivo",
+    "tema": "Enfermedad de Crohn antes de iniciar anti-TNF",
+    "enunciado": "Varón de 35 años con enfermedad de Crohn activa moderada-grave que no ha respondido a corticosteroides ni a azatioprina. Se decide iniciar adalimumab. ¿Qué evaluación es imprescindible antes de la primera dosis?",
+    "opciones": [
+      "Determinación de anticuerpos anti-TNF séricos.",
+      "Colonoscopia con biopsias para descartar displasia.",
+      "Ecografía abdominal para descartar absceso intraabdominal.",
+      "Cribado de tuberculosis activa o latente y de infección por VHB."
+    ],
+    "correcta": 3,
+    "explicacion": "Antes de iniciar adalimumab debe evaluarse a todos los pacientes para detectar tuberculosis activa o latente (historia clínica, prueba cutánea de la tuberculina o IGRA según protocolo local, y radiografía de tórax) y cribarse la infección por VHB. La tuberculosis activa es una contraindicación absoluta y la tuberculosis latente requiere profilaxis antes del inicio del anti-TNF. La determinación de anticuerpos anti-TNF se usa en el fracaso terapéutico, no como evaluación previa inicial. La colonoscopia de vigilancia y la ecografía abdominal solo se realizan si están indicadas por la evolución clínica o el riesgo de displasia.",
+    "fuente": "Ficha técnica de Humira 40 mg solución inyectable en jeringa precargada (adalimumab) – CIMA AEMPS",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/03256003/FT_03256003.html"
+  },
+  {
+    "id": 34,
+    "area": "Aparato digestivo",
+    "tema": "Vía biliar: colecistitis aguda",
+    "enunciado": "Mujer de 54 años con dolor en hipocondrio derecho de 24 horas de evolución, fiebre de 38,5 °C, signo de Murphy positivo y leucocitosis de 14.000/µL. La ecografía muestra litiasis vesicular, pared vesicular engrosada y líquido pericolecístico, sin dilatación de la vía biliar. Está hemodinámicamente estable y es buena candidata quirúrgica. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Tratamiento antibiótico exclusivo y colecistectomía diferida a las 6 semanas.",
+      "Colecistectomía laparoscópica precoz, en las primeras 72 horas.",
+      "Colecistectomía abierta urgente de entrada.",
+      "CPRE con esfinterotomía urgente."
+    ],
+    "correcta": 1,
+    "explicacion": "El cuadro clínico y ecográfico corresponde a una colecistitis aguda litiásica. El proceso asistencial integrado de colelitiasis/colecistitis recomienda la colecistectomía laparoscópica precoz, con demora quirúrgica inferior a 72 horas desde el contacto con el hospital, y considera preferente el abordaje laparoscópico. El tratamiento antibiótico aislado con cirugía diferida se asocia a más complicaciones y reingresos. La CPRE no está indicada si no hay coledocolitiasis ni colangitis, y la cirugía abierta se reserva para casos seleccionados o conversión.",
+    "fuente": "Proceso Asistencial Integrado Colelitiasis/Colecistitis (Junta de Andalucía, 2002)",
+    "url": "https://www.juntadeandalucia.es/export/drupaljda/salud_5af1956ecd031_colelitiasis.pdf"
+  },
+  {
+    "id": 35,
+    "area": "Cirugía general y digestiva",
+    "tema": "Apendicitis aguda no complicada",
+    "enunciado": "Varón de 25 años con apendicitis aguda no complicada, sin perforación ni absceso, es intervenido mediante apendicectomía laparoscópica. Se ha administrado la profilaxis antibiótica perioperatoria. ¿Qué conducta respecto a los antibióticos postoperatorios es correcta?",
+    "opciones": [
+      "Mantener cefuroxima y metronidazol durante 5 días.",
+      "Mantener cefuroxima y metronidazol durante 24 horas.",
+      "No administrar antibioterapia postoperatoria.",
+      "Administrar una dosis única adicional de gentamicina al finalizar la cirugía."
+    ],
+    "correcta": 2,
+    "explicacion": "En la apendicitis aguda no complicada no está indicada la antibioterapia postoperatoria; la profilaxis perioperatoria es suficiente. Prolongar los antibióticos después de la apendicectomía no reduce las infecciones de la herida quirúrgica y aumenta el riesgo de resistencias y efectos adversos. La recomendación se aplica cuando no hay perforación, absceso ni otra complicación infecciosa.",
+    "fuente": "Recomendación «No Hacer»: No indicar antibioterapia postoperatoria en apendicitis no complicada (GuíaSalud, AEC)",
+    "url": "https://portal.guiasalud.es/no-hacer/no-indicar-antibioterapia-postoperatoria-en-apendicitis-no-complicada/"
+  },
+  {
+    "id": 36,
+    "area": "Cirugía general y digestiva",
+    "tema": "Colelitiasis asintomática",
+    "enunciado": "Mujer de 46 años a la que se descubre incidentalmente en una ecografía abdominal una litiasis vesicular de 1,5 cm. No tiene síntomas biliares, diabetes ni otras comorbilidades. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Seguimiento expectante, sin colecistectomía.",
+      "Colecistectomía laparoscópica programada.",
+      "Colecistectomía abierta programada.",
+      "Ácido ursodesoxicólico para disolver el cálculo."
+    ],
+    "correcta": 0,
+    "explicacion": "En pacientes con colelitiasis asintomática no está indicada la colecistectomía, ya que el riesgo de complicaciones es bajo y la cirugía no está exenta de morbilidad. Debe mantenerse seguimiento expectante y educar sobre la aparición de síntomas. El ácido ursodesoxicólico para disolución de cálculos solo se plantea en pacientes seleccionados con síntomas que rechazan la cirugía o tienen contraindicaciones, no en la colelitiasis asintomática.",
+    "fuente": "Recomendación «No Hacer»: No realizar colecistectomía en pacientes con colelitiasis asintomática (GuíaSalud, AEC)",
+    "url": "https://portal.guiasalud.es/no-hacer/no-realizar-colecistectomia-en-pacientes-con-colelitiasis-asintomatica/"
+  },
+  {
+    "id": 37,
+    "area": "Cirugía general y digestiva",
+    "tema": "Hernia de pared abdominal",
+    "enunciado": "Varón de 58 años con hernia inguinal derecha sintomática, reductible, sin signos de incarceración ni de estrangulación. Se acuerda una intervención electiva por vía anterior abierta. ¿Qué técnica permite una reparación sin tensión?",
+    "opciones": [
+      "Herniorrafia sin malla (Bassini).",
+      "Reparación laparoscópica como abordaje preferente en la hernia inguinal primaria unilateral.",
+      "Tratamiento conservador con faja inguinal de forma indefinida.",
+      "Hernioplastia protésica con malla de tipo Lichtenstein."
+    ],
+    "correcta": 3,
+    "explicacion": "La técnica de Lichtenstein refuerza la pared posterior del conducto inguinal con una malla por vía anterior abierta, sin aproximar tejidos bajo tensión. La técnica de Bassini es una reparación mediante sutura de los tejidos propios. La laparoscopia no corresponde al abordaje abierto acordado y una faja no repara el defecto.",
+    "fuente": "Proceso Asistencial Integrado Hernias de pared abdominal (Junta de Andalucía, 2003)",
+    "url": "https://www.juntadeandalucia.es/export/drupaljda/salud_5af195703e213_hernias_pared_abdominal.pdf"
+  },
+  {
+    "id": 38,
+    "area": "Cirugía general y digestiva",
+    "tema": "Cuidados perioperatorios: ayuno preoperatorio",
+    "enunciado": "Varón de 60 años programado para hemicolectomía derecha laparoscópica por cáncer de colon. No presenta contraindicaciones para la ingesta oral. ¿Qué pauta de ayuno preoperatorio es la recomendada?",
+    "opciones": [
+      "Ayuno absoluto desde las 22:00 del día anterior.",
+      "Comida ligera hasta 6 horas antes y líquidos claros hasta 2 horas antes de la inducción.",
+      "Dieta líquida durante 48 horas y ayuno desde la medianoche.",
+      "Sólidos hasta 2 horas antes de la inducción anestésica y líquidos claros hasta 6 horas antes."
+    ],
+    "correcta": 1,
+    "explicacion": "La vía clínica RICA recomienda permitir la ingesta de alimentos sólidos hasta 6 horas antes de la inducción anestésica y de líquidos claros hasta 2 horas antes de la anestesia. El ayuno prolongado desde la noche anterior no aporta ventajas y aumenta la sed, el malestar y la resistencia a la insulina; además, puede administrarse una bebida rica en carbohidratos hasta 2 horas antes. La pauta que invierte los tiempos de sólidos y líquidos no es fisiológica ni segura.",
+    "fuente": "Vía clínica de Recuperación Intensificada en Cirugía del Adulto (RICA) (Ministerio de Sanidad, IACS, GERM, 2021)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2021/07/via-clinica-cirugia-adulto-rica-2021.-accesible.pdf"
+  },
+  {
+    "id": 39,
+    "area": "Cirugía general y digestiva",
+    "tema": "Cuidados postoperatorios en cirugía abdominal",
+    "enunciado": "En un paciente sometido a cirugía abdominal mayor por vía laparoscópica, sin complicaciones intraoperatorias, ¿qué medida postoperatoria es coherente con la vía clínica de recuperación intensificada?",
+    "opciones": [
+      "Mantener ayuno absoluto y reposo en cama durante 24 horas.",
+      "Mantener sonda nasogástrica y drenaje abdominal hasta el quinto día.",
+      "Iniciar tolerancia oral a las 6 horas y movilización a las 8 horas.",
+      "Iniciar la deambulación tras la retirada del sondaje vesical, habitualmente después de 48 horas."
+    ],
+    "correcta": 2,
+    "explicacion": "La vía clínica RICA propone iniciar la tolerancia oral a las 6 horas de la cirugía y la movilización a las 8 horas, dentro de un programa multimodal de recuperación intensificada. No se recomienda el uso rutinario de sonda nasogástrica ni de drenajes abdominales, y el sondaje vesical debe retirarse lo antes posible, habitualmente en las primeras 24 horas. El ayuno prolongado y el reposo en cama retrasan la recuperación y aumentan las complicaciones.",
+    "fuente": "Vía clínica de Recuperación Intensificada en Cirugía del Adulto (RICA) (Ministerio de Sanidad, IACS, GERM, 2021)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2021/07/via-clinica-cirugia-adulto-rica-2021.-accesible.pdf"
+  },
+  {
+    "id": 40,
+    "area": "Cirugía general y digestiva",
+    "tema": "Cáncer de recto: cirugía radical",
+    "enunciado": "Varón de 67 años con adenocarcinoma de recto medio localmente avanzado, tratado con quimiorradioterapia neoadyuvante y reestadificado. Persiste tumor residual y es posible conseguir márgenes libres conservando el aparato esfinteriano. Se decide cirugía radical. ¿Cuál es el procedimiento quirúrgico indicado?",
+    "opciones": [
+      "Resección anterior baja con disección mesorrectal total.",
+      "Hemicolectomía izquierda con anastomosis primaria.",
+      "Resección local transanal con microcirugía.",
+      "Proctocolectomía total con reservorio ileoanal."
+    ],
+    "correcta": 0,
+    "explicacion": "En el cáncer de recto medio o inferior, el proceso asistencial integrado indica la resección anterior baja con disección mesorrectal total, que es la técnica que garantiza márgenes adecuados y control local. La hemicolectomía izquierda corresponde al cáncer de colon izquierdo; la resección local transanal se limita a tumores T1 muy seleccionados sin criterios de mal pronóstico y no es adecuada en un tumor localmente avanzado; la proctocolectomía con reservorio ileoanal está indicada en colitis ulcerosa o poliposis adenomatosa familiar, no en el cáncer de recto.",
+    "fuente": "Proceso Asistencial Integrado Cáncer colorrectal (Junta de Andalucía, 2019)",
+    "url": "https://www.juntadeandalucia.es/export/drupaljda/PAI_Cancer_colorrectal_v6.pdf"
+  },
+  {
+    "id": 41,
+    "area": "Cirugía general y digestiva",
+    "tema": "Manejo perioperatorio de anticoagulantes orales directos",
+    "enunciado": "Varón de 72 años con fibrilación auricular no valvular en tratamiento con apixabán y función renal normal. Se ha programado una intervención abdominal de alto riesgo hemorrágico bajo anestesia general, sin técnica neuroaxial. Según la ficha técnica española de Eliquis, ¿con qué antelación mínima debe interrumpirse el anticoagulante para esta cirugía electiva?",
+    "opciones": [
+      "12 horas.",
+      "24 horas.",
+      "36 horas.",
+      "48 horas."
+    ],
+    "correcta": 3,
+    "explicacion": "La ficha técnica de apixabán establece un intervalo de al menos 48 horas antes de una cirugía electiva de riesgo hemorrágico moderado o alto. El mínimo de 24 horas corresponde a intervenciones de bajo riesgo. La pregunta se refiere al mínimo de la ficha técnica y no a situaciones que puedan requerir un intervalo más prolongado.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Eliquis 5 mg, apartado 4.4, cirugía y procedimientos invasivos",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html"
+  },
+  {
+    "id": 42,
+    "area": "Cirugía general y digestiva",
+    "tema": "Traumatismo abdominal grave",
+    "enunciado": "Varón de 30 años con traumatismo abdominal cerrado tras un accidente de tráfico. Tras la reanimación inicial con cristaloides mantiene tensión arterial 85/50 mmHg y frecuencia cardíaca 130 lpm; la eFAST muestra líquido libre intraperitoneal. ¿Cuál es la actitud inmediata?",
+    "opciones": [
+      "Realizar TC abdominal con contraste antes de decidir.",
+      "Laparotomía urgente.",
+      "Embolización selectiva del bazo.",
+      "Observación en UCI con repetición de eFAST en 6 horas."
+    ],
+    "correcta": 1,
+    "explicacion": "El paciente permanece hemodinámicamente inestable tras la reanimación inicial y presenta líquido libre intraperitoneal en la eFAST, hallazgo que obliga a realizar una laparotomía urgente inmediata. La TC con contraste no debe retrasar la cirugía en el paciente inestable. La embolización selectiva se reserva para pacientes estables con sangrado arterial activo demostrado, y la observación solo es adecuada en pacientes estables sin signos de peritonitis. La laparotomía media es el acceso quirúrgico de elección en el trauma abdominal.",
+    "fuente": "Proceso Asistencial Integrado Atención al Trauma Grave (Junta de Andalucía, 2020)",
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/11/PAI_ATG_2020.pdf"
+  }
+]

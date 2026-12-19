@@ -1,0 +1,338 @@
+[
+  {
+    "id": 64,
+    "area": "Pediatría",
+    "tema": "Inmunización frente al VRS con nirsevimab",
+    "enunciado": "Recién nacido a término de 3,2 kg nacido en noviembre, sin patología perinatal. La madre recibió la vacuna frente al virus respiratorio sincitial (VRS) durante el embarazo. ¿Cuál es la conducta más adecuada respecto a la inmunización frente al VRS?",
+    "opciones": [
+      "No administrar nirsevimab, porque la vacunación materna ya protege al recién nacido durante toda la temporada.",
+      "Administrar nirsevimab 50 mg por vía intramuscular en las primeras 24-48 horas de vida.",
+      "Administrar nirsevimab 100 mg por vía intramuscular al cumplir el primer mes de vida.",
+      "Retrasar la inmunización hasta los 6 meses, cuando el riesgo de enfermedad grave es menor."
+    ],
+    "correcta": 1,
+    "explicacion": "El recién nacido nació durante la temporada de VRS (octubre-marzo) y pertenece a la población diana: todos los nacidos entre el 1 de abril y el 31 de marzo, con independencia del antecedente de vacunación materna. Debe recibir el anticuerpo monoclonal lo antes posible, preferiblemente en las primeras 24-48 horas, porque la enfermedad grave es más frecuente en los primeros días de vida. Con peso inferior a 5 kg la dosis única es de 50 mg intramusculares; los 100 mg corresponden a lactantes de 5 kg o más y no deben administrarse en esta situación. Vacunar a la madre no permite omitir ni demorar la inmunización del lactante, y retrasarla hasta los 6 meses dejaría sin protección el periodo de mayor riesgo.",
+    "fuente": "Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 (Ministerio de Sanidad, 2024), apartado 9.B (población menor de 6 meses), aspecto ii y anexo 4",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/VRS/poblacionInfantil/docs/VRS_infantil.pdf"
+  },
+  {
+    "id": 65,
+    "area": "Pediatría",
+    "tema": "Bronquiolitis aguda",
+    "enunciado": "Lactante de 3 meses previamente sano, en enero, con 48 horas de rinorrea y tos. Presenta FR 68 rpm, tiraje subcostal, SatO2 90% respirando aire ambiente e ingesta inferior al 40% de lo habitual, sin apneas. ¿Cuál es la actitud inicial más adecuada?",
+    "opciones": [
+      "Alta domiciliaria con salbutamol inhalado a demanda y revisión en 48 horas.",
+      "Ingreso para antibioterapia intravenosa y glucocorticoides sistémicos.",
+      "Ingreso hospitalario para oxigenoterapia y soporte hidratante, sin broncodilatadores, glucocorticoides ni antibióticos de rutina.",
+      "Radiografía de tórax urgente y tratamiento antibiótico empírico por posible neumonía bacteriana."
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro es compatible con bronquiolitis aguda con criterios de ingreso: dificultad respiratoria, hipoxemia, edad pequeña y rechazo parcial de la ingesta. El tratamiento es de soporte: oxígeno para mantener saturaciones adecuadas, hidratación y alimentación. No se recomiendan broncodilatadores, glucocorticoides ni antibióticos de forma rutinaria, ni la radiografía de tórax sistemática, porque no modifican la evolución y aumentan intervenciones innecesarias. El alta con salbutamol o el ingreso para antibióticos y corticoides no están justificados; la sospecha de neumonía bacteriana exigiría datos clínicos o analíticos adicionales.",
+    "fuente": "Guía de Práctica Clínica sobre Bronquiolitis Aguda (Guías de Práctica Clínica en el SNS, 2010), apartados 4.4, 5.4, 6.1, 6.2, 6.5, 6.7 y 6.10",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_475_bronquiolitis_aiaqs_compl.pdf"
+  },
+  {
+    "id": 66,
+    "area": "Pediatría",
+    "tema": "Asma infantil",
+    "enunciado": "Niño de 8 años con asma leve persistente, síntomas diurnos dos veces por semana y nocturnos dos veces al mes, con prueba de reversibilidad positiva. ¿Cuál es el tratamiento de mantenimiento de elección?",
+    "opciones": [
+      "Glucocorticoide inhalado diario a dosis bajas.",
+      "Montelukast oral diario como monoterapia.",
+      "Macrólido oral continuado.",
+      "Glucocorticoide oral diario a dosis bajas."
+    ],
+    "correcta": 0,
+    "explicacion": "En escolares con asma leve persistente la guía recomienda el glucocorticoide inhalado a dosis bajas como tratamiento de mantenimiento de primera línea, por su eficacia para reducir exacerbaciones y mejorar el control. Montelukast puede ser una alternativa en casos seleccionados, pero no es superior al glucocorticoide inhalado y no debe ser el tratamiento inicial. Los macrólidos no se recomiendan en la práctica habitual y los glucocorticoides orales mantenidos no están indicados por sus efectos adversos sistémicos. Es imprescindible comprobar la técnica de inhalación y la adherencia.",
+    "fuente": "Guía de Práctica Clínica sobre Asma Infantil (Guías de Práctica Clínica en el SNS, 2015), apartado 7.1 'Montelukast en monoterapia' y recomendaciones de tratamiento farmacológico",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_548_asma_infantil_osteba_comp.pdf"
+  },
+  {
+    "id": 67,
+    "area": "Pediatría",
+    "tema": "Gastroenteritis aguda",
+    "enunciado": "Niño de 18 meses, 11 kg, con diarrea acuosa y vómitos de 48 horas. Ha perdido el 5% del peso, tiene lágrimas presentes, relleno capilar normal y bebe con avidez. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Sueroterapia intravenosa con 20 mL/kg de suero salino fisiológico en bolus.",
+      "Loperamida oral y dieta astringente a base de zumos e infusiones.",
+      "Antibiótico empírico con azitromicina y cambio a fórmula sin lactosa.",
+      "Suero de rehidratación oral 50-100 mL/kg en 3-4 horas, manteniendo la alimentación habitual y la lactancia si la recibe."
+    ],
+    "correcta": 3,
+    "explicacion": "La deshidratación leve-moderada por gastroenteritis aguda se trata con solución de rehidratación oral hipotónica a 50-100 mL/kg en 3-4 horas, con reposición de pérdidas y realimentación precoz con dieta normal; la lactancia materna no debe interrumpirse. La vía intravenosa se reserva para deshidratación grave, shock o vómitos persistentes que impidan la rehidratación oral. No se recomiendan loperamida en niños ni bebidas azucaradas, y los antibióticos no son de uso rutinario, salvo patógenos o situaciones específicas. Las fórmulas sin lactosa o diluidas no han mostrado ventaja.",
+    "fuente": "Guía de Práctica Clínica Gastroenteritis aguda en el niño (SEGNHP-SEIP, 2010), apartados 5.1, 6.2, 6.3 y 6.4",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_464_Gastroenteritis.pdf"
+  },
+  {
+    "id": 68,
+    "area": "Pediatría",
+    "tema": "Infección urinaria pediátrica",
+    "enunciado": "Niña de 3 años con fiebre de 38,8 °C, disuria y urocultivo con Escherichia coli. Recibe cefixima oral y mejora en 48 horas. La ecografía prenatal fue normal. ¿Qué conducta es más adecuada después del episodio?",
+    "opciones": [
+      "Realizar cistografía miccional rutinaria para descartar reflujo vesicoureteral.",
+      "Iniciar profilaxis antibiótica continua durante al menos 12 meses.",
+      "Realizar ecografía de vías urinarias, sin cistografía rutinaria.",
+      "Realizar gammagrafía renal con DMSA en fase aguda."
+    ],
+    "correcta": 2,
+    "explicacion": "Se trata de una primera infección urinaria febril; en este contexto está recomendada la ecografía de vías urinarias, pero no la cistografía rutinaria tras un primer episodio. La profilaxis antibiótica no está indicada de forma sistemática tras una única infección sin anomalías estructurales, y la gammagrafía DMSA se reserva para situaciones seleccionadas y suele realizarse de forma diferida, no en fase aguda. La cistografía se indicaría de forma selectiva, por ejemplo en infecciones recurrentes, alteraciones ecográficas o disfunción del tracto urinario inferior.",
+    "fuente": "Guía de Práctica Clínica sobre Infección del Tracto Urinario en la Población Pediátrica (Guías de Práctica Clínica en el SNS, 2011), apartados 10 y 14",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_483_itu_poblacion_pediatrica_ics_compl.pdf"
+  },
+  {
+    "id": 69,
+    "area": "Pediatría",
+    "tema": "Enfermedad de Kawasaki",
+    "enunciado": "Niño de 3 años con fiebre de 5 días, inyección conjuntival bilateral, labios agrietados, lengua aframbuesada, edema indurado de manos y adenopatía cervical. ¿Cuál es el tratamiento de primera línea?",
+    "opciones": [
+      "Penicilina intravenosa y analgésicos.",
+      "Inmunoglobulina intravenosa 2 g/kg en dosis única y ácido acetilsalicílico a dosis antiinflamatoria.",
+      "Glucocorticoides sistémicos en monoterapia.",
+      "Observación con antiinflamatorios hasta disponer de serología confirmatoria."
+    ],
+    "correcta": 1,
+    "explicacion": "El cuadro cumple criterios clínicos de enfermedad de Kawasaki. El tratamiento debe iniciarse precozmente, idealmente en los primeros 10 días, con inmunoglobulina intravenosa 2 g/kg en dosis única y ácido acetilsalicílico a dosis antiinflamatoria (30-50 mg/kg/día cada 6-8 horas) hasta 48-72 horas después de la desaparición de la fiebre. Se recomienda además ecocardiografía y valorar corticoides en pacientes de alto riesgo o con mala respuesta. Los antibióticos no tienen papel, los corticoides no son monoterapia de primera línea y no debe esperarse a una prueba serológica para iniciar el tratamiento.",
+    "fuente": "Protocolo de manejo y atención a la enfermedad de Kawasaki (AETSA, 2021), apartado 'Secuencia terapéutica. Tratamiento en fase aguda'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/02/opbe_protocolo_kawasaki_aetsa_2021.pdf"
+  },
+  {
+    "id": 70,
+    "area": "Pediatría",
+    "tema": "Diabetes mellitus tipo 1",
+    "enunciado": "Niño de 9 años con diabetes mellitus tipo 1 en tratamiento basal-bolo. Desde hace 12 horas presenta gastroenteritis con vómitos y apenas tolera alimentos. ¿Cuál es la actitud correcta?",
+    "opciones": [
+      "Mantener la insulina basal, medir glucemia y cetonemia cada 3-4 horas, hidratar con suero oral y consultar si empeora.",
+      "Suspender la insulina basal hasta que desaparezcan los vómitos.",
+      "Administrar únicamente insulina rápida si la glucosa supera 300 mg/dL.",
+      "Ingresar siempre para insulinoterapia intravenosa."
+    ],
+    "correcta": 0,
+    "explicacion": "Durante una enfermedad intercurrente aguda con vómitos o ayuno las necesidades basales de insulina persisten; suspenderla favorece la cetosis y la cetoacidosis. La actuación consiste en mantener la insulina basal (y la tasa basal si usa bomba), monitorizar la glucosa cada 3-4 horas y, preferiblemente, la cetona capilar, asegurar hidratación con soluciones de rehidratación oral en población pediátrica y ajustar la insulina según los valores y la tolerancia. No se debe tratar solo con bolos de insulina rápida ni indicar hospitalización de entrada a todos los pacientes; la mala tolerancia, la cetosis importante o el deterioro neurológico son criterios para valoración urgente.",
+    "fuente": "Guía de Práctica Clínica sobre Diabetes Mellitus Tipo 1 (Ministerio de Sanidad, 2026), apartado 'Enfermedades intercurrentes agudas ambulatorias'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_659_diabetes_mellitus_tipo_1_sescs_compl-1.pdf"
+  },
+  {
+    "id": 71,
+    "area": "Pediatría",
+    "tema": "Lactancia materna y recién nacido sano",
+    "enunciado": "Recién nacido a término sano de 2 horas de vida, en contacto piel con piel y con lactancia a demanda. La madre no tiene factores de riesgo y el neonato está estable. ¿Cuál es la conducta más adecuada?",
+    "opciones": [
+      "Administrar 10-15 mL de fórmula tras cada toma para prevenir la hipoglucemia.",
+      "Realizar glucemias capilares cada 2 horas de forma sistemática y suplementar si son bajas.",
+      "Ofrecer agua glucosada hasta que se inicie la subida de la leche.",
+      "No administrar suplementos ni controles de glucemia rutinarios; favorecer el piel con piel y la lactancia a demanda, vigilando la alimentación y el peso."
+    ],
+    "correcta": 3,
+    "explicacion": "En un recién nacido sano a término sin factores de riesgo de hipoglucemia no están indicados los controles de glucemia ni los suplementos de forma rutinaria; el contacto piel con piel y la lactancia a demanda favorecen el inicio de la lactancia y la regulación metabólica. El suplemento se reserva para indicaciones clínicas, como hipoglucemia documentada, pérdida de peso excesiva o problemas maternos o neonatales que lo justifiquen. La fórmula sistemática y el agua glucosada interfieren con la lactancia y no están recomendadas; las glucemias universales aumentan intervenciones innecesarias.",
+    "fuente": "Guía de Práctica Clínica sobre lactancia materna (Guías de Práctica Clínica en el SNS, 2017), apartados 4.1, 8.1 y 8.2",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/10/gpc_560_lactancia_osteba_comp.pdf"
+  },
+  {
+    "id": 72,
+    "area": "Pediatría",
+    "tema": "Método madre canguro en el prematuro",
+    "enunciado": "Prematuro de 32 semanas, clínicamente estable, con CPAP nasal y catéter venoso central en la unidad neonatal. La madre pregunta si puede realizar método madre canguro. ¿Qué respuesta es la más adecuada?",
+    "opciones": [
+      "Contraindicado mientras precise CPAP o catéter venoso central, por riesgo de extubación o retirada accidental.",
+      "Solo puede iniciarse a partir de las 36 semanas de edad corregida y sin soporte respiratorio.",
+      "Es seguro y beneficioso: puede iniciarse cuanto antes y mantenerse al menos 6-8 horas al día, con protección térmica y ambiente tranquilo.",
+      "Debe limitarse a 30 minutos al día para evitar sobreestimulación y displasia broncopulmonar."
+    ],
+    "correcta": 2,
+    "explicacion": "El método madre canguro está recomendado en el prematuro estable, incluso con soporte respiratorio invasivo o no invasivo y con catéter venoso central; no ha mostrado aumento de extubaciones accidentales ni retiradas de catéteres. Se recomienda iniciarlo lo antes posible y mantenerlo al menos 6-8 horas al día, con exposición a luz y ruido controlados y protección térmica (gorro, cobertor o bolsa de polietileno en prematuros extremos). Mejora la termorregulación, la estabilidad cardiorrespiratoria, la lactancia, el neurodesarrollo y reduce la estancia hospitalaria y las infecciones. No es necesario esperar a las 36 semanas ni a la retirada del soporte respiratorio.",
+    "fuente": "Guía de Práctica Clínica Método Madre Canguro (Sociedad Española de Enfermería Neonatal, 2024), bloques 1, 2, 4 y 6",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2025/09/gpc_633_madre_metodo_canguro_compl.pdf"
+  },
+  {
+    "id": 73,
+    "area": "Pediatría",
+    "tema": "Otitis media aguda",
+    "enunciado": "Niño de 4 años con otalgia izquierda de 12 horas, fiebre de 38,2 °C y otoscopia con membrana timpánica abombada y eritematosa, sin otorrea. El dolor es leve y el estado general está conservado. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Analgesia con paracetamol o ibuprofeno y actitud expectante con revisión a las 48 horas o prescripción diferida.",
+      "Amoxicilina oral 80-90 mg/kg/día durante 5-7 días.",
+      "Amoxicilina-clavulánico oral durante 10 días.",
+      "Gotas óticas antibióticas y descongestivo nasal durante 7 días."
+    ],
+    "correcta": 0,
+    "explicacion": "En un niño mayor de 2 años con otitis media aguda no complicada, otalgia leve de menos de 48 horas, fiebre inferior a 39 °C y sin otorrea, no está indicado el antibiótico inicial; se recomienda analgesia y actitud expectante con revisión a las 48 horas o prescripción diferida. La amoxicilina a 80-90 mg/kg/día es el antibiótico de elección cuando se decide tratar (por ejemplo, dolor intenso, fiebre alta, afectación bilateral, otorrea o fracaso previo), y amoxicilina-clavulánico se reserva para fracaso terapéutico. Las gotas óticas no se recomiendan salvo en portadores de drenajes transtimpánicos, y los descongestivos o antihistamínicos no han demostrado utilidad.",
+    "fuente": "Infecciones de tracto respiratorio superior en pediatría. Guía terapéutica PRAN del SNS (AEMPS, actualización 2025), apartado 6 'Otitis media aguda en pediatría'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/03/gpc_657_infecciones_tracto_respiratorio_superior_pediatria_aemps_compl.pdf"
+  },
+  {
+    "id": 74,
+    "area": "Pediatría",
+    "tema": "Profilaxis de la enfermedad hemorrágica por vitamina K",
+    "enunciado": "Recién nacido sano a término, con lactancia materna exclusiva y sin factores de riesgo de malabsorción. Los progenitores rechazan la vitamina K intramuscular tras recibir información y aceptan la vía oral. Según la ficha técnica española de Konakion pediátrico, ¿qué pauta oral completa debe indicarse?",
+    "opciones": [
+      "1 mg al nacer y 1 mg al cumplir un mes.",
+      "2 mg al nacer, 2 mg a los 4–7 días y 2 mg al mes de vida.",
+      "2 mg al nacer y 2 mg a los 4–7 días, sin más dosis.",
+      "1 mg al nacer, 1 mg al mes y 1 mg a los tres meses."
+    ],
+    "correcta": 1,
+    "explicacion": "En un recién nacido sano a término, la alternativa oral que recoge la ficha de Konakion pediátrico consiste en tres dosis de 2 mg. La tercera, al mes de vida, puede omitirse si el lactante se alimenta exclusivamente con fórmula. No es el caso. La pauta de 1 mg en una sola administración corresponde a la vía intramuscular.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Konakion 2 mg/0,2 ml pediátrico, apartado 4.2, neonatos sanos de 36 semanas de gestación o mayores",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/21610/FichaTecnica_21610.html"
+  },
+  {
+    "id": 75,
+    "area": "Obstetricia y ginecología",
+    "tema": "Cribado de estreptococo del grupo B",
+    "enunciado": "Gestante de 36 semanas sin complicaciones y sin cultivo previo para estreptococo del grupo B. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Iniciar penicilina intravenosa empírica hasta el parto sin realizar cultivo.",
+      "Realizar cultivo solo si aparece fiebre intraparto o rotura prolongada de membranas.",
+      "Obtener cultivo rectal del recién nacido al nacer.",
+      "Realizar cultivo rectovaginal entre las 35 y 37 semanas para detectar colonización."
+    ],
+    "correcta": 3,
+    "explicacion": "El cribado universal de la colonización por estreptococo del grupo B se recomienda entre las 35 y 37 semanas de gestación para identificar a las portadoras que deben recibir profilaxis antibiótica intraparto y reducir la sepsis neonatal precoz. No debe esperarse a la aparición de fiebre o a la rotura prolongada de membranas, porque muchas portadoras son asintomáticas. La profilaxis empírica universal no está indicada sin conocer el estado de colonización, y el cultivo neonatal no sustituye el cribado prenatal.",
+    "fuente": "Guía de Práctica Clínica de atención en el embarazo y puerperio (Guías de Práctica Clínica en el SNS, 2014), apartado 'Cribado de Estreptococo B'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_533_embarazo_aetsa_compl.pdf"
+  },
+  {
+    "id": 76,
+    "area": "Obstetricia y ginecología",
+    "tema": "Cribado de diabetes gestacional",
+    "enunciado": "Mujer de 33 años con diabetes gestacional en un embarazo anterior. Actualmente está embarazada de 11 semanas. ¿Qué actitud de cribado está indicada?",
+    "opciones": [
+      "Esperar a las 24-28 semanas y realizar únicamente el test de O'Sullivan.",
+      "Realizar cribado de diabetes gestacional en el primer trimestre y, si es normal, repetirlo entre las 24 y 28 semanas.",
+      "No repetir el cribado porque el antecedente de diabetes gestacional ya la clasifica como diabética.",
+      "Determinar solo HbA1c a las 12 semanas y no repetir si el resultado es normal."
+    ],
+    "correcta": 1,
+    "explicacion": "El antecedente de diabetes gestacional es un factor de riesgo que justifica realizar el cribado de diabetes gestacional ya en el primer trimestre; si el resultado es normal, o si hay alteración con curva de glucemia normal, debe repetirse entre las 24 y 28 semanas con el test de O'Sullivan. El antecedente no convierte a la paciente en diabética y no permite omitir el cribado posterior; la HbA1c aislada no sustituye el cribado recomendado en el embarazo.",
+    "fuente": "Guía de Práctica Clínica de atención en el embarazo y puerperio (Guías de Práctica Clínica en el SNS, 2014), apartado 'Cribado de diabetes gestacional'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_533_embarazo_aetsa_compl.pdf"
+  },
+  {
+    "id": 77,
+    "area": "Obstetricia y ginecología",
+    "tema": "Profilaxis anti-D",
+    "enunciado": "Gestante de 28 semanas, Rh negativa, no sensibilizada y con anticuerpos irregulares negativos. ¿Qué profilaxis está indicada?",
+    "opciones": [
+      "Esperar al posparto y administrar inmunoglobulina anti-D solo si el recién nacido es Rh positivo.",
+      "Administrar 300 µg de inmunoglobulina anti-D cada semana hasta el parto.",
+      "Administrar 300 µg de inmunoglobulina anti-D ahora (28-30 semanas) y repetir en el posparto si el recién nacido es Rh positivo.",
+      "No administrar profilaxis prenatal si la pareja es Rh positiva."
+    ],
+    "correcta": 2,
+    "explicacion": "En la embarazada Rh negativa no sensibilizada se recomienda profilaxis prenatal rutinaria con 300 µg (1.500 UI) de inmunoglobulina anti-D en dosis única entre las 28 y 30 semanas, además de repetir la determinación de anticuerpos anti-Rh entre las 24 y 28 semanas. Si el recién nacido es Rh positivo, se administra otra dosis de 300 µg durante las primeras 72 horas posparto. También está indicada una dosis tras episodios de potencial sensibilización. No es una pauta semanal y el grupo Rh del padre no sustituye la profilaxis.",
+    "fuente": "Guía de Práctica Clínica de atención en el embarazo y puerperio (Guías de Práctica Clínica en el SNS, 2014), apartado 'Profilaxis anti-D'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_533_embarazo_aetsa_compl.pdf"
+  },
+  {
+    "id": 78,
+    "area": "Obstetricia y ginecología",
+    "tema": "Prevención de hemorragia posparto",
+    "enunciado": "Tras un parto vaginal espontáneo a término y la expulsión de la placenta, se prescribe oxitocina para prevenir la hemorragia posparto. La mujer no había recibido oxitocina durante el parto. Según la ficha técnica española de Syntocinon 10 UI/ml, ¿qué pauta profiláctica es adecuada?",
+    "opciones": [
+      "10 UI por vía intramuscular.",
+      "10 UI en bolo intravenoso rápido.",
+      "5 UI por vía subcutánea.",
+      "1 UI intramuscular repetida cada hora durante 6 horas."
+    ],
+    "correcta": 0,
+    "explicacion": "La ficha técnica recoge 5 a 10 UI intramusculares tras la expulsión de la placenta. También contempla 5 UI diluidas en perfusión intravenosa durante más de cinco minutos. Un bolo intravenoso rápido puede producir hipotensión brusca y taquicardia refleja.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Syntocinon 10 UI/ml, apartados 4.2 y 4.4, prevención de la hemorragia uterina posparto",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/39393/FichaTecnica_39393.html"
+  },
+  {
+    "id": 79,
+    "area": "Obstetricia y ginecología",
+    "tema": "Episiotomía",
+    "enunciado": "Primípara a término en periodo expulsivo, presentación cefálica, sin signos de sufrimiento fetal ni distocia. ¿Qué actitud respecto a la episiotomía es la recomendada?",
+    "opciones": [
+      "Realizar episiotomía medial rutinaria para acortar el expulsivo.",
+      "Realizar episiotomía mediolateral rutinaria al coronar la cabeza.",
+      "Realizar episiotomía solo si se sospecha un desgarro de tercer grado.",
+      "Reservar la episiotomía para una indicación clínica concreta."
+    ],
+    "correcta": 3,
+    "explicacion": "No debe practicarse episiotomía de rutina en el parto vaginal espontáneo, porque no reduce el daño perineal grave ni mejora los resultados neonatales. Debe reservarse para una necesidad clínica, como sospecha de compromiso fetal o parto instrumental; cuando se realiza se prefiere la técnica mediolateral y debe asegurarse analgesia previa salvo emergencia fetal aguda. En gestantes con desgarros de tercer o cuarto grado previos es preferible evitarla si es posible. La episiotomía no es una maniobra de prevención del desgarro ni debe hacerse por rutina al coronar.",
+    "fuente": "Guía de Práctica Clínica sobre la Atención al Parto Normal (Guías de Práctica Clínica en el SNS, 2010), apartado 6.7 'Episiotomía'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_472_parto_normal_osteba_compl.pdf"
+  },
+  {
+    "id": 80,
+    "area": "Obstetricia y ginecología",
+    "tema": "Anticoncepción en obesidad con riesgo cardiovascular",
+    "enunciado": "Mujer de 38 años, IMC 32 kg/m², fumadora de 10 cigarrillos al día y sin otros antecedentes, solicita anticoncepción. ¿Cuál es el método más adecuado?",
+    "opciones": [
+      "Anticonceptivo hormonal combinado oral.",
+      "DIU de levonorgestrel o implante subdérmico de gestágeno.",
+      "Anillo vaginal combinado.",
+      "Parche anticonceptivo combinado."
+    ],
+    "correcta": 1,
+    "explicacion": "La obesidad junto con otros factores de riesgo cardiovascular, como la edad avanzada o el tabaquismo, desaconseja los anticonceptivos hormonales combinados por el aumento del riesgo trombótico y cardiovascular. En estas mujeres pueden considerarse los dispositivos intrauterinos o los métodos hormonales de solo gestágeno, que mantienen una elevada eficacia sin ese incremento de riesgo. El anillo y el parche también son métodos combinados, por lo que no son adecuados en este perfil.",
+    "fuente": "Guía de Práctica Clínica de Anticoncepción Hormonal e Intrauterina (Guías de Práctica Clínica en el SNS, 2019), apartado 'Sobrepeso y obesidad'",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/10/gpc_585_anticoncepcion_iacs_compl.pdf"
+  },
+  {
+    "id": 81,
+    "area": "Obstetricia y ginecología",
+    "tema": "Anticoncepción de urgencia",
+    "enunciado": "Mujer de 24 años con ciclo regular, relación sexual sin protección hace 96 horas. Solicita anticoncepción de urgencia. ¿Cuál es la opción más eficaz y adecuada?",
+    "opciones": [
+      "Levonorgestrel 1,5 mg por vía oral ahora.",
+      "Píldora combinada con estrógeno y progestágeno en pauta de Yuzpe.",
+      "DIU de cobre insertado lo antes posible, dentro de las 120 horas.",
+      "Observar y repetir el test de embarazo, porque han pasado más de 72 horas."
+    ],
+    "correcta": 2,
+    "explicacion": "La anticoncepción de urgencia debe ofrecerse precozmente y el DIU de cobre es el método más eficaz; puede insertarse hasta 120 horas (5 días) después de la relación sin protección o del fallo anticonceptivo, o más tarde si se estima la ovulación y no han pasado 5 días desde ella. El levonorgestrel 1,5 mg está recomendado antes de las 72 horas, por lo que a las 96 horas no es la medida más adecuada; el acetato de ulipristal 30 mg es una alternativa oral eficaz hasta las 120 horas, aunque menos eficaz que el DIU de cobre. La pauta de Yuzpe tiene menor eficacia y no debe demorarse la atención por superar las 72 horas.",
+    "fuente": "Guía de Práctica Clínica de Anticoncepción Hormonal e Intrauterina (Guías de Práctica Clínica en el SNS, 2019), apartado 'Anticoncepción de urgencia' y capítulo 5.1",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/10/gpc_585_anticoncepcion_iacs_compl.pdf"
+  },
+  {
+    "id": 82,
+    "area": "Obstetricia y ginecología",
+    "tema": "Síntomas vaginales de la menopausia",
+    "enunciado": "Mujer de 55 años, postmenopáusica desde hace 4 años, con sequedad vaginal intensa y dispareunia que afectan su calidad de vida. Conserva útero, no tiene antecedentes de cáncer de mama ni de endometrio y no presenta sangrado vaginal. ¿Cuál es el tratamiento más adecuado?",
+    "opciones": [
+      "Estrógenos por vía vaginal (crema, óvulo o anillo) a dosis habituales, sin necesidad de añadir gestágeno.",
+      "Terapia hormonal sistémica combinada con estrógenos y gestágenos.",
+      "Progestágeno oral en monoterapia.",
+      "Testosterona transdérmica."
+    ],
+    "correcta": 0,
+    "explicacion": "En la mujer posmenopáusica con síntomas vaginales moderados o intensos se recomienda ofrecer estrógenos vaginales locales, que son eficaces para la sequedad y la dispareunia. Con las dosis habituales de estrógenos locales no es necesario añadir gestágeno aunque se conserve el útero, porque la exposición sistémica es mínima. El tratamiento hormonal sistémico se reserva para síntomas vasomotores relevantes o cuando no se controlan con la vía local; el progestágeno aislado y la testosterona no son tratamientos de elección para estos síntomas. Ante cualquier sangrado vaginal habría que reevaluar.",
+    "fuente": "Guía de Práctica Clínica sobre el abordaje de síntomas vasomotores y vaginales asociados a la menopausia y la postmenopausia (Ministerio de Sanidad/AETSA), apartado 6 'Tratamiento de los síntomas vaginales'",
+    "url": "https://portal.guiasalud.es/egpc/menopausia-recomendaciones/"
+  },
+  {
+    "id": 83,
+    "area": "Obstetricia y ginecología",
+    "tema": "Endometriosis",
+    "enunciado": "Mujer de 26 años con dismenorrea intensa y dispareunia profunda de 2 años de evolución. La ecografía transvaginal no muestra endometriomas. Desea alivio sintomático y no busca embarazo por ahora. ¿Cuál es la actitud inicial más adecuada?",
+    "opciones": [
+      "Laparoscopia diagnóstica obligada antes de iniciar cualquier tratamiento.",
+      "Agonista de la hormona liberadora de gonadotropina como primera línea durante 6 meses.",
+      "Histerectomía con doble anexectomía.",
+      "Tratamiento hormonal con progestágeno y analgesia si precisa."
+    ],
+    "correcta": 3,
+    "explicacion": "En mujeres con sospecha clínica de endometriosis dolorosa se recomienda iniciar tratamiento hormonal con anticonceptivo oral combinado o progestágeno, sin exigir laparoscopia diagnóstica previa, y puede asociarse analgesia con paracetamol o AINE durante un periodo breve. La laparoscopia se reserva para casos con persistencia de síntomas, infertilidad o dudas diagnósticas; no debe demorarse el tratamiento sintomático por esperar una confirmación quirúrgica. Los agonistas de GnRH no son primera línea y en adolescentes o mujeres jóvenes requieren valoración especial; la cirugía radical no está indicada en este contexto.",
+    "fuente": "Modelo de atención a las mujeres con endometriosis. Revisión sistemática de guías de práctica clínica (AETSA, 2020), recomendaciones 25 y 73-82",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2020/11/opbe_endometriosis_aetsa.pdf"
+  },
+  {
+    "id": 84,
+    "area": "Obstetricia y ginecología",
+    "tema": "Cistitis recurrente en la mujer posmenopáusica",
+    "enunciado": "Mujer de 68 años, posmenopáusica, con incontinencia urinaria de esfuerzo y prolapso genital leve. Ha presentado cuatro episodios de cistitis aguda en los últimos 12 meses. Prefiere evitar antibióticos prolongados y presenta atrofia vaginal. ¿Cuál es la medida preventiva de primera elección?",
+    "opciones": [
+      "Estrógenos por vía oral de forma continua.",
+      "Profilaxis antibiótica continua durante 12 meses.",
+      "Estrógenos vaginales tópicos (crema, óvulo o anillo).",
+      "Extracto de arándano como monoterapia exclusiva."
+    ],
+    "correcta": 2,
+    "explicacion": "En la mujer posmenopáusica con cistitis recurrente y atrofia vaginal, los estrógenos vaginales son la medida preventiva de primera elección porque restauran la flora de lactobacilos, disminuyen el pH vaginal y reducen las recurrencias; están especialmente indicados si se desea evitar antibióticos prolongados. Los estrógenos por vía oral no reducen las infecciones urinarias recurrentes. La profilaxis antibiótica continua es eficaz, pero se reserva para casos seleccionados por el riesgo de resistencias y efectos adversos, y el extracto de arándano puede ser una alternativa preventiva eficaz, aunque en presencia de atrofia vaginal los estrógenos tópicos son la medida preferente.",
+    "fuente": "Guía de práctica clínica. Diagnóstico y tratamiento de la infección urinaria en la mujer con patología del suelo pélvico (incontinencia urinaria y prolapso genital) (SEGO/Guías de Práctica Clínica en el SNS), apartados 5.1.2 y 6.1.2",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_457_ITU_Suelo_Pelvico.pdf"
+  }
+]

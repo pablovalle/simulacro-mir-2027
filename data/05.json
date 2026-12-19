@@ -35,15 +35,15 @@
     "id": 87,
     "area": "Infecciosas y microbiología",
     "tema": "Sífilis en la gestación",
-    "enunciado": "Mujer de 28 años, embarazada de 15 semanas, consulta por úlcera genital indolora de dos semanas y adenopatía inguinal. La serología treponémica y el RPR son positivos, con título 1:16. Alergología ha confirmado una alergia inmediata a la penicilina mediada por IgE. ¿Cuál es el tratamiento indicado?",
+    "enunciado": "Mujer de 28 años, embarazada de 15 semanas, consulta por úlcera genital indolora de dos semanas y adenopatía inguinal. La serología treponémica y el RPR son positivos, con título 1:16. Alergología ha confirmado una alergia inmediata a la penicilina mediada por IgE. ¿Qué tratamiento debe iniciarse?",
     "opciones": [
       "Doxiciclina 100 mg cada 12 horas por vía oral durante 14 días.",
       "Ceftriaxona 500 mg intramuscular en dosis única.",
       "Azitromicina 1 g por vía oral en dosis única.",
-      "Penicilina G benzatina 2,4 millones UI IM en dosis única, tras desensibilizar."
+      "Desensibilización y penicilina G benzatina, 2,4 millones de UI intramusculares."
     ],
     "correcta": 3,
-    "explicacion": "La sífilis precoz se trata con penicilina G benzatina 2,4 millones de UI intramuscular en dosis única. En la gestación la penicilina es el único tratamiento de elección incluso en pacientes alérgicas, por lo que debe realizarse desensibilización previa. Doxiciclina está contraindicada en el embarazo, azitromicina no es fiable por resistencias y ceftriaxona no es la pauta de elección de la sífilis precoz ni de la gestación.",
+    "explicacion": "El chancro indoloro y la serología son compatibles con sífilis primaria. En el embarazo el tratamiento de elección es la penicilina, incluso si hay alergia confirmada, por lo que se requiere desensibilización. La dosis inicial es de 2,4 millones de UI de penicilina G benzatina intramuscular. El consenso español indica que en gestantes con sífilis precoz puede ser beneficiosa otra dosis igual una semana después. Los esquemas propuestos con otros antibióticos no son de elección en esta situación.",
     "fuente": "Documento de consenso sobre diagnóstico y tratamiento de las infecciones de transmisión sexual en adultos, niños y adolescentes (SEIMC/Ministerio de Sanidad, 2026), apartados 4.6 Tratamiento y 4.7 Situaciones especiales",
     "url": "https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/DC_manejo_ITS_20260415.pdf"
   },
@@ -213,13 +213,13 @@
     "tema": "Inmunodeficiencia variable común",
     "enunciado": "Mujer de 35 años con neumonías de repetición (tres en dos años), bronquiectasias y diarrea crónica. Analítica: IgG 2,8 g/l, IgA 0,2 g/l, IgM 0,15 g/l; la respuesta de anticuerpos frente a polisacáridos neumocócicos tras vacunación es muy deficiente. Serología VIH negativa y proteinograma sin paraproteína. ¿Qué tratamiento de mantenimiento está indicado?",
     "opciones": [
-      "Inmunoglobulina humana intravenosa o subcutánea de forma regular.",
+      "Tratamiento sustitutivo regular con inmunoglobulina humana intravenosa.",
       "Corticoides sistémicos a dosis bajas de mantenimiento.",
       "Profilaxis antibiótica indefinida con azitromicina, sin inmunoglobulinas.",
       "Trasplante de progenitores hematopoyéticos como primera opción."
     ],
     "correcta": 0,
-    "explicacion": "El cuadro es compatible con una inmunodeficiencia variable común: hipogammaglobulinemia con IgG, IgA e IgM bajas, infecciones sinopulmonares recurrentes, bronquiectasias y respuesta específica alterada, tras excluir causas secundarias. El tratamiento restitutivo con inmunoglobulinas por vía intravenosa o subcutánea está indicado en inmunodeficiencias primarias con alteración de la producción de anticuerpos y reduce las infecciones. Los corticoides no son tratamiento de mantenimiento, la profilaxis antibiótica puede ser de apoyo pero no sustituye la reposición y el trasplante se reserva a casos seleccionados.",
+    "explicacion": "El cuadro es compatible con una inmunodeficiencia variable común: hipogammaglobulinemia con IgG, IgA e IgM bajas, infecciones sinopulmonares recurrentes, bronquiectasias y respuesta específica alterada, tras excluir causas secundarias. El tratamiento restitutivo con inmunoglobulinas por vía intravenosa está indicado en inmunodeficiencias primarias con alteración de la producción de anticuerpos y reduce las infecciones. Los corticoides no son tratamiento de mantenimiento, la profilaxis antibiótica puede ser de apoyo pero no sustituye la reposición y el trasplante se reserva a casos seleccionados.",
     "fuente": "Ficha técnica PRIVIGEN 100 mg/ml solución para perfusión (AEMPS-CIMA), sección 4.1",
     "url": "https://cima.aemps.es/cima/dochtml/ft/08446001/FT_08446001.html"
   },
