@@ -1,0 +1,338 @@
+[
+  {
+    "id": 127,
+    "area": "Endocrinología y nutrición",
+    "tema": "Diabetes mellitus tipo 2: diagnóstico",
+    "enunciado": "Varón de 48 años con obesidad abdominal, sin sed, poliuria ni pérdida de peso, acude con una analítica de empresa en la que destaca una glucemia plasmática al azar de 206 mg/dL. ¿Cuál es la conducta más adecuada para establecer el diagnóstico?",
+    "opciones": [
+      "Iniciar tratamiento farmacológico y controlar la HbA1c a los 3 meses",
+      "Repetir una glucemia capilar en ayunas y descartar diabetes si es inferior a 126 mg/dL",
+      "Repetir la glucemia plasmática en ayunas otro día para confirmar el diagnóstico",
+      "Diagnosticar diabetes directamente, ya que toda glucemia al azar ≥200 mg/dL es diagnóstica"
+    ],
+    "correcta": 2,
+    "explicacion": "El diagnóstico de diabetes requiere confirmación en una segunda determinación realizada en un día distinto, salvo la glucemia al azar ≥200 mg/dL acompañada de síntomas cardinales de hiperglucemia; este paciente no presenta esos síntomas. La glucemia capilar no se recomienda para el diagnóstico y no debe iniciarse tratamiento ni etiquetarse de forma definitiva con una única determinación aislada.",
+    "fuente": "Estrategia en Diabetes del Sistema Nacional de Salud. Actualización 2012. Ministerio de Sanidad, Servicios Sociales e Igualdad. Línea Estratégica 2: Diagnóstico precoz, Tabla 9",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/diabetes/docs/Estrategia_en_diabetes_del_SNS_Accesible.pdf"
+  },
+  {
+    "id": 128,
+    "area": "Endocrinología y nutrición",
+    "tema": "Diabetes tipo 2 y función renal",
+    "enunciado": "Una mujer de 74 años con diabetes tipo 2 toma metformina de 850 mg cada 12 horas. En las dos últimas revisiones, separadas por cuatro meses, su tasa de filtración glomerular ha sido de 27 y 26 ml/min. Según la ficha técnica española, ¿qué debe hacerse con la metformina?",
+    "opciones": [
+      "Reducirla a 850 mg en una única toma diaria.",
+      "Suspenderla y revisar el tratamiento antidiabético.",
+      "Mantenerla mientras no se detecte hiperlactacidemia.",
+      "Espaciar las tomas de 850 mg a una cada 48 horas."
+    ],
+    "correcta": 1,
+    "explicacion": "Con un filtrado inferior a 30 ml/min la metformina está contraindicada. Su acumulación en la insuficiencia renal grave aumenta el riesgo de acidosis láctica. La reducción a un máximo de 1.000 mg diarios corresponde al intervalo de 30 a 44 ml/min. Por debajo de ese intervalo, ni espaciando las tomas ni vigilando el lactato se elimina la contraindicación.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Metformina cinfa 850 mg, apartados 4.2, 4.3 y 4.4.",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html"
+  },
+  {
+    "id": 129,
+    "area": "Endocrinología y nutrición",
+    "tema": "Diabetes mellitus tipo 1: monitorización de la glucosa",
+    "enunciado": "Mujer de 32 años con diabetes mellitus tipo 1 de 12 años de evolución, en múltiples dosis de insulina, presenta dos episodios de hipoglucemia grave y pérdida de percepción de la hipoglucemia. ¿Qué estrategia de monitorización se recomienda de forma preferente?",
+    "opciones": [
+      "Automonitorización de la glucemia capilar cuatro veces al día",
+      "Determinaciones trimestrales de HbA1c sin monitorización domiciliaria",
+      "Monitorización intermitente de glucosa tipo Flash como única estrategia",
+      "Monitorización continua de glucosa en tiempo real"
+    ],
+    "correcta": 3,
+    "explicacion": "En personas con diabetes mellitus tipo 1 y riesgo de hipoglucemia grave, la Guía de Práctica Clínica del SNS recomienda de forma fuerte la monitorización continua de glucosa en tiempo real frente a la automonitorización capilar. La monitorización Flash se plantea como alternativa débil cuando no existe ese riesgo y la HbA1c trimestral no detecta episodios hipoglucémicos.",
+    "fuente": "Guía de Práctica Clínica sobre Diabetes Mellitus Tipo 1. Programa de Guías de Práctica Clínica en el SNS. Manejo glucémico: Monitorización de la glucosa",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_659_diabetes_mellitus_tipo_1_sescs_compl-1.pdf"
+  },
+  {
+    "id": 130,
+    "area": "Endocrinología y nutrición",
+    "tema": "Rescate de la hipoglucemia grave",
+    "enunciado": "Un adulto tratado con insulina pierde el conocimiento en casa. Respira con normalidad y la glucemia capilar es de 34 mg/dl. Su pareja ha avisado al 112 y dispone de glucagón en polvo nasal de 3 mg en envase unidosis. ¿Cómo debe administrarlo?",
+    "opciones": [
+      "Aplicar la dosis completa en una sola fosa nasal, sin que precise inhalar.",
+      "Dividir el contenido del dispositivo entre ambas fosas nasales.",
+      "Esperar a que recobre la consciencia para que inspire al recibir la dosis.",
+      "Disolver el polvo en agua y aplicarlo sobre la mucosa de la mejilla."
+    ],
+    "correcta": 0,
+    "explicacion": "La hipoglucemia grave requiere tratamiento inmediato. El dispositivo libera 3 mg de glucagón en una fosa nasal y la absorción pasiva no exige inspiración voluntaria. El envase es de un solo uso. Mientras esté inconsciente debe colocarse de lado y evitarse la vía oral por riesgo de aspiración. Al recuperarse y poder tragar, debe recibir hidratos de carbono para prevenir una recaída.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Baqsimi 3 mg polvo nasal en envase unidosis, apartados 4.1 y 4.2.",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1191406001/FT_1191406001.html"
+  },
+  {
+    "id": 131,
+    "area": "Endocrinología y nutrición",
+    "tema": "Farmacovigilancia de semaglutida",
+    "enunciado": "Una mujer en tratamiento con semaglutida por obesidad consulta por pérdida brusca e indolora de visión en un ojo. De acuerdo con la alerta de la AEMPS sobre neuropatía óptica isquémica anterior no arterítica (NOIANA), ¿qué conducta procede?",
+    "opciones": [
+      "Reducir la dosis y comprobar la agudeza visual en la siguiente revisión ordinaria.",
+      "Mantener la pauta si se confirma la neuropatía y no hay retinopatía diabética.",
+      "Solicitar valoración oftalmológica urgente e interrumpir la semaglutida si se confirma la NOIANA.",
+      "Aplazar la exploración ocular hasta comprobar si la visión mejora al omitir una dosis."
+    ],
+    "correcta": 2,
+    "explicacion": "La pérdida repentina de visión exige evaluación oftalmológica inmediata para determinar la causa. La AEMPS identifica la NOIANA como una reacción adversa muy infrecuente de la semaglutida e indica interrumpir el tratamiento si se confirma. La ausencia de dolor o de retinopatía diabética no permite descartar el cuadro ni demorar la exploración.",
+    "fuente": "AEMPS. La AEMPS informa de una reacción adversa ocular muy infrecuente en pacientes tratados con semaglutida. Información para profesionales sanitarios.",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-una-reaccion-adversa-ocular-muy-infrecuente-en-pacientes-tratados-con-semaglutida/"
+  },
+  {
+    "id": 132,
+    "area": "Endocrinología y nutrición",
+    "tema": "Obesidad: novedades GLP-1",
+    "enunciado": "Varón de 58 años con IMC 34 kg/m² y apnea obstructiva del sueño moderada-grave que no tolera adecuadamente la CPAP. Se plantea añadir a la dieta y al ejercicio un agonista de los receptores GIP y GLP-1 para el control del peso. ¿Qué pauta de mantenimiento se estudió, tras el escalado de dosis, en los ensayos SURMOUNT-OSA?",
+    "opciones": [
+      "Liraglutida 3 mg al día",
+      "Orlistat 120 mg con las comidas",
+      "Semaglutida 2,4 mg semanal",
+      "Tirzepatida 10 o 15 mg una vez a la semana"
+    ],
+    "correcta": 3,
+    "explicacion": "La tirzepatida actúa sobre los receptores de GIP y de GLP-1. En SURMOUNT-OSA se alcanzó la dosis máxima tolerada de 10 o 15 mg semanales tras un escalado progresivo y se observó una reducción del índice de apnea-hipopnea frente a placebo. Liraglutida y semaglutida son agonistas de GLP-1 sin acción agonista sobre GIP. Orlistat inhibe las lipasas digestivas.",
+    "fuente": "MOUNJARO 10 mg solución inyectable en pluma precargada. Ficha técnica. AEMPS-CIMA. Apartados 4.1 y 5.1",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1221685011/FT_1221685011.html"
+  },
+  {
+    "id": 133,
+    "area": "Endocrinología y nutrición",
+    "tema": "Tiroides: estudio inicial de disfunción tiroidea",
+    "enunciado": "Mujer de 42 años con palpitaciones, pérdida de peso, temblor y bocio difuso. En Atención Primaria, según el Proceso disfunción tiroidea del Servicio Andaluz de Salud, ¿cuál es la actuación inicial más adecuada?",
+    "opciones": [
+      "Solicitar TSH y, si está alterada respecto al rango de referencia, completar con T4 libre",
+      "Solicitar T4 libre aislada y, solo si está elevada, TSH",
+      "Solicitar tiroglobulina y anticuerpos anti-TPO como primera prueba",
+      "Realizar ecografía tiroidea y punción-aspiración como primera prueba"
+    ],
+    "correcta": 0,
+    "explicacion": "El proceso asistencial indica que ante la sospecha de disfunción tiroidea se solicita TSH; si sus valores quedan fuera del rango de referencia, se realiza sistemáticamente T4 libre. La ecografía o la punción no constituyen el primer paso y la T4 libre aislada es menos sensible para detectar una disfunción tiroidea.",
+    "fuente": "Proceso disfunción tiroidea. Servicio Andaluz de Salud. Criterios de oferta en Atención Primaria",
+    "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/profesionales/cartera-de-servicios/atencion-primaria/i-area-de-atencion-la-persona/2-atencion-especifica/22-atencion-problemas-cronicos/226-disfuncion-tiroidea"
+  },
+  {
+    "id": 134,
+    "area": "Endocrinología y nutrición",
+    "tema": "Hipotiroidismo: inicio de levotiroxina",
+    "enunciado": "Mujer de 78 años con hipotiroidismo primario, cardiopatía isquémica estable y TSH de 28 μU/mL. ¿Cuál es la forma más adecuada de iniciar levotiroxina según su ficha técnica?",
+    "opciones": [
+      "Iniciar 100 microgramos al día para normalizar la TSH en semanas",
+      "Iniciar una dosis baja, por ejemplo 12,5 microgramos al día, e incrementar lentamente con controles",
+      "Iniciar 50 microgramos al día y duplicar cada 48 horas hasta alcanzar 200 microgramos",
+      "No tratar hasta que la TSH supere 50 μU/mL"
+    ],
+    "correcta": 1,
+    "explicacion": "En pacientes de avanzada edad, con enfermedad coronaria o hipotiroidismo severo de larga evolución, la ficha técnica recomienda precaución inicial: dosis baja (por ejemplo 12,5 microgramos al día) con aumentos graduales y lentos (por ejemplo 12,5 microgramos al día cada dos semanas) y monitorización frecuente de hormonas tiroideas. La sustitución completa inmediata puede desencadenar angina o arritmias, y la TSH es el parámetro más fiable para monitorizar el tratamiento.",
+    "fuente": "EUTIROX 100 microgramos COMPRIMIDOS. Ficha técnica. AEMPS-CIMA. Apartado 4.2 Posología y forma de administración",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html"
+  },
+  {
+    "id": 135,
+    "area": "Endocrinología y nutrición",
+    "tema": "Insuficiencia suprarrenal: crisis adrenal",
+    "enunciado": "Mujer de 45 años con enfermedad de Addison que suspende su tratamiento por una gastroenteritis. Llega somnolienta, con presión arterial 78/45 mmHg, sodio 126 mEq/L, potasio 5,8 mEq/L y glucemia 52 mg/dL. Además de suero salino y glucosa, ¿cuál es el tratamiento inicial prioritario?",
+    "opciones": [
+      "Fludrocortisona oral 0,1 mg y observación clínica",
+      "Hidrocortisona oral 20 mg y revaloración en 24 horas",
+      "Hidrocortisona 100 mg por vía intravenosa, pudiendo repetir la dosis según respuesta",
+      "Suspender corticoides hasta disponer de cortisol y ACTH"
+    ],
+    "correcta": 2,
+    "explicacion": "La crisis adrenal requiere hidrocortisona parenteral inmediata. La ficha técnica autoriza hidrocortisona intravenosa en el shock secundario a insuficiencia adrenocortical, con dosis habitual de 100-500 mg repetible según la respuesta clínica. No debe retrasarse el tratamiento esperando pruebas; la fludrocortisona es un mineralocorticoide de mantenimiento y no sustituye al glucocorticoide urgente.",
+    "fuente": "HIDROCORTISONA NORMON 100 mg polvo y disolvente para solución inyectable y para perfusión EFG. Ficha técnica. AEMPS-CIMA. Apartados 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/90505/FT_90505.html"
+  },
+  {
+    "id": 136,
+    "area": "Nefrología",
+    "tema": "Enfermedad renal crónica: clasificación",
+    "enunciado": "Mujer de 62 años con diabetes mellitus tipo 2, TFGe de 52 mL/min/1,73 m² y cociente albúmina/creatinina urinaria de 350 mg/g confirmado en dos ocasiones separadas por más de 3 meses. ¿Cómo se clasifica su enfermedad renal crónica?",
+    "opciones": [
+      "Estadio G3b con albuminuria A2",
+      "Estadio G3a con albuminuria A3",
+      "Estadio G2 con albuminuria A3",
+      "Estadio G3a con albuminuria A2"
+    ],
+    "correcta": 1,
+    "explicacion": "La enfermedad renal crónica se define por TFGe <60 mL/min/1,73 m² o daño renal persistente durante más de 3 meses. Una TFGe de 52 corresponde al estadio G3a (45-59) y un cociente albúmina/creatinina de 350 mg/g a albuminuria A3 (>300 mg/g). No es G3b (30-44), G2 (60-89) ni A2 (30-300 mg/g).",
+    "fuente": "Guía de Práctica Clínica sobre la Detección y el Manejo de la Enfermedad Renal Crónica. Programa de GPC en el SNS. Apartado 1.1 Criterios diagnósticos de la ERC, tablas 2-4",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_559_ERC_IACS_compl.pdf"
+  },
+  {
+    "id": 137,
+    "area": "Nefrología",
+    "tema": "Enfermedad renal crónica: tratamiento farmacológico",
+    "enunciado": "Varón de 58 años con enfermedad renal crónica proteinúrica (albuminuria 850 mg/g) e hipertensión. Recibe simultáneamente un IECA y un ARA II por indicación previa. Según la Guía de Práctica Clínica del SNS, ¿cuál es la conducta más adecuada?",
+    "opciones": [
+      "Mantener la combinación, ya que mejora la proteinuria a largo plazo",
+      "Añadir aliskirén a la combinación de IECA y ARA II",
+      "Sustituir ambos por un antagonista de la aldosterona",
+      "Evitar la asociación de IECA y ARA II y mantener la inhibición del eje renina-angiotensina con un solo fármaco"
+    ],
+    "correcta": 3,
+    "explicacion": "La Guía de Práctica Clínica del SNS recomienda no asociar IECA y ARA II en pacientes con enfermedad renal crónica. En la ERC con proteinuria >300 mg/24 horas se sugiere inhibir el eje renina-angiotensina, iniciando preferentemente con un IECA y utilizando un ARA II si aparece tos intolerable; no se recomienda el doble bloqueo ni añadir aliskirén.",
+    "fuente": "Guía de Práctica Clínica sobre la Detección y el Manejo de la Enfermedad Renal Crónica. Programa de GPC en el SNS. Recomendaciones: Tratamiento con IECA y ARA II",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_559_ERC_IACS_compl.pdf"
+  },
+  {
+    "id": 138,
+    "area": "Nefrología",
+    "tema": "Enfermedad renal crónica: iSGLT2",
+    "enunciado": "Varón de 64 años con enfermedad renal crónica no diabética, TFGe 38 mL/min/1,73 m² y albuminuria 600 mg/g, en tratamiento optimizado con IECA y control tensional. ¿Qué tratamiento añadido está autorizado en España para la enfermedad renal crónica y ha demostrado beneficio renal?",
+    "opciones": [
+      "Dapagliflozina 10 mg una vez al día",
+      "Añadir un segundo bloqueador del eje renina-angiotensina",
+      "Iniciar un antagonista de la aldosterona a dosis altas",
+      "Restringir proteínas y no añadir fármacos"
+    ],
+    "correcta": 0,
+    "explicacion": "Dapagliflozina está autorizada en adultos para el tratamiento de la enfermedad renal crónica, a dosis de 10 mg una vez al día; no se recomienda iniciar el tratamiento si la TFG es inferior a 25 mL/min, por lo que este paciente con TFGe 38 es candidato. La asociación de dos bloqueadores del eje renina-angiotensina no está recomendada y las otras opciones no constituyen el tratamiento farmacológico indicado para la ERC proteinúrica.",
+    "fuente": "FORXIGA 10 mg comprimidos recubiertos con película. Ficha técnica. AEMPS-CIMA. Apartados 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html"
+  },
+  {
+    "id": 139,
+    "area": "Nefrología",
+    "tema": "Hiponatremia: síndrome de secreción inadecuada de ADH",
+    "enunciado": "Mujer de 68 años con neumonía en resolución presenta hiponatremia de 122 mEq/L, euvolemia, osmolaridad plasmática 252 mOsm/kg, osmolaridad urinaria 590 mOsm/kg, sodio urinario 70 mEq/L y función tiroidea y suprarrenal normales. No mejora con restricción hídrica. ¿Cuál de las siguientes opciones está autorizada en España para esta indicación?",
+    "opciones": [
+      "Suero salino hipertónico de forma ambulatoria",
+      "Fludrocortisona oral 0,1 mg al día",
+      "Tolvaptán oral iniciado en el hospital con monitorización estricta del sodio",
+      "Restricción hídrica indefinida sin asociar tratamiento farmacológico"
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro es compatible con un síndrome de secreción inadecuada de hormona antidiurética: hiponatremia euvolemica, orina concentrada y natriuresis elevada con función tiroidea y suprarrenal normales. Tolvaptán está autorizado en adultos para la hiponatremia secundaria a este síndrome y debe iniciarse en el hospital a 15 mg al día, con monitorización del sodio y del estado volémico por el riesgo de corrección demasiado rápida. La fludrocortisona no está indicada y el suero hipertónico no es un tratamiento ambulatorio de mantenimiento.",
+    "fuente": "SAMSCA 15 mg COMPRIMIDOS. Ficha técnica. AEMPS-CIMA. Apartados 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/09539002/FT_09539002.html"
+  },
+  {
+    "id": 140,
+    "area": "Nefrología",
+    "tema": "Hiperpotasemia: captores de potasio",
+    "enunciado": "Varón de 72 años con enfermedad renal crónica estadio 4 e insuficiencia cardiaca, en tratamiento con IECA y espironolactona, presenta potasio sérico de 5,8 mEq/L sin alteraciones electrocardiográficas. Se decide iniciar patirómero. ¿Qué recomendación es correcta?",
+    "opciones": [
+      "Puede administrarse junto con el resto de fármacos orales para mejorar la adherencia",
+      "Debe separarse unas 3 horas de otros medicamentos orales y no sustituye al tratamiento de emergencia de una hiperpotasemia grave",
+      "Es el tratamiento de primera elección si aparecen cambios electrocardiográficos agudos",
+      "La dosis debe ajustarse cada 24 horas según el potasio sérico"
+    ],
+    "correcta": 1,
+    "explicacion": "Patirómero actúa en el intestino y su inicio de efecto es de 4-7 horas. La ficha técnica indica que debe dejarse un intervalo de unas 3 horas entre su administración y la de otros medicamentos orales, y que no reemplaza el tratamiento de emergencia de la hiperpotasemia potencialmente mortal. Los ajustes de dosis se realizan en intervalos de una semana o más, no cada 24 horas.",
+    "fuente": "VELTASSA 1 g POLVO PARA SUSPENSIÓN ORAL. Ficha técnica. AEMPS-CIMA. Apartados 4.1, 4.2 y 4.5",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1171179011/FT_1171179011.html"
+  },
+  {
+    "id": 141,
+    "area": "Nefrología",
+    "tema": "Ácido-base: acidosis metabólica grave",
+    "enunciado": "Mujer de 34 años con diarrea secretora grave, pH arterial 7,10, bicarbonato 5 mmol/L, sodio 140 mEq/L, cloro 123 mEq/L y potasio 3,0 mEq/L. Tras fluidoterapia y reposición de potasio persiste la acidosis grave. ¿Cuál es la actitud más correcta respecto al bicarbonato sódico intravenoso?",
+    "opciones": [
+      "Administrarlo hasta normalizar el pH a 7,40 y el bicarbonato a 24 mmol/L",
+      "Administrarlo solo si existe acidosis respiratoria con hipercapnia",
+      "No administrarlo nunca en la acidosis metabólica por diarrea",
+      "Administrarlo con corrección parcial y monitorización, sin superar inicialmente el 50 % del déficit calculado"
+    ],
+    "correcta": 3,
+    "explicacion": "Se trata de una acidosis metabólica aguda grave con anión gap normal (140 − [123 + 5] = 12) por pérdida de bicarbonato. La ficha técnica indica bicarbonato intravenoso en acidosis metabólicas agudas graves y recomienda que la dosis inicial no supere el 50 % del déficit calculado, con monitorización frecuente del estado ácido-base y corrección parcial hacia un pH aproximado de 7,20-7,30, sin normalizarlo rápidamente. Está contraindicado en acidosis respiratoria, alcalosis e hipocalcemia.",
+    "fuente": "BICARBONATO SÓDICO 1M GRIFOLS solución inyectable. Ficha técnica. AEMPS-CIMA. Apartados 4.1, 4.2 y 4.4",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/60324/FT_60324.html"
+  },
+  {
+    "id": 142,
+    "area": "Nefrología",
+    "tema": "Glomerulopatía: nefropatía por IgA",
+    "enunciado": "Varón de 32 años con biopsia renal que confirma nefropatía por IgA primaria, proteinuria de 1,4 g/día pese a IECA/ARA II a dosis máxima tolerada y buen control tensional, TFGe 68 mL/min/1,73 m². ¿Qué tratamiento específico está autorizado en España para reducir la proteinuria?",
+    "opciones": [
+      "Budesonida de liberación modificada dirigida al íleon terminal, 16 mg al día",
+      "Rituximab intravenoso",
+      "Glucocorticoides sistémicos a dosis altas durante 6 meses",
+      "Dieta hipoproteica y control tensional sin añadir fármacos"
+    ],
+    "correcta": 0,
+    "explicacion": "La budesonida de liberación modificada (Kinpeygo) está autorizada en adultos con nefropatía por IgA primaria y proteinuria ≥1,0 g/día (o cociente proteínas/creatinina ≥0,8 g/g), a dosis de 16 mg al día por la mañana al menos 1 hora antes de comer durante 9 meses inicialmente, con pauta de reducción si se suspende. Rituximab no está indicado en la nefropatía por IgA y el tratamiento sistémico con glucocorticoides a dosis altas no es la opción dirigida autorizada; la dieta y el control tensional no sustituyen la terapia específica cuando la proteinuria persiste.",
+    "fuente": "KINPEYGO 4 mg CÁPSULAS DURAS DE LIBERACIÓN MODIFICADA. Ficha técnica. AEMPS-CIMA. Apartados 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1221657001/FT_1221657001.html"
+  },
+  {
+    "id": 143,
+    "area": "Nefrología",
+    "tema": "Glomerulopatía: vasculitis asociada a ANCA",
+    "enunciado": "Mujer de 56 años con hemoptisis, sinusitis, hematuria y cilindros eritrocitarios; anticuerpos anti-proteinasa 3 positivos y diagnóstico de granulomatosis con poliangeítis activa grave. ¿Qué tratamiento de inducción a la remisión está autorizado en España en combinación con glucocorticoides?",
+    "opciones": [
+      "Glucocorticoides a dosis altas en monoterapia",
+      "Plasmaféresis aislada",
+      "Rituximab",
+      "Inmunoglobulina intravenosa aislada"
+    ],
+    "correcta": 2,
+    "explicacion": "La ficha técnica de rituximab está indicada, en combinación con glucocorticoides, para el tratamiento de adultos con granulomatosis con poliangeítis (Wegener) y poliangeítis microscópica activas y graves, incluyendo la inducción de la remisión. Los glucocorticoides aislados, la plasmaféresis aislada o las inmunoglobulinas no constituyen la inducción estándar autorizada.",
+    "fuente": "MABTHERA 100 mg CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN. Ficha técnica. AEMPS-CIMA. Apartado 4.1, sección de granulomatosis con poliangeítis y poliangeítis microscópica",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html"
+  },
+  {
+    "id": 144,
+    "area": "Urología",
+    "tema": "Urolitiasis: cólico renal en el embarazo",
+    "enunciado": "Gestante de 28 semanas con dolor agudo en fosa renal derecha irradiado a región inguinal, náuseas y hematuria microscópica; la ecografía muestra una litiasis ureteral de 8 mm. ¿Cuál es la conducta inicial más adecuada según el proceso asistencial de urolitiasis?",
+    "opciones": [
+      "Administrar un AINE intramuscular y dar de alta si cede el dolor",
+      "Pautar un AINE oral y control ambulatorio estrecho",
+      "Administrar metamizol oral y no derivar salvo fiebre",
+      "Administrar paracetamol intravenoso, asociar morfina en perfusión si el dolor es intenso y derivar al hospital"
+    ],
+    "correcta": 3,
+    "explicacion": "En la gestante con cólico renal los AINE están contraindicados, especialmente en el tercer trimestre, y el embarazo es criterio de derivación urgente a urgencias hospitalarias. El proceso propone paracetamol 1 g oral o intravenoso, pudiendo asociar morfina 10 mg en perfusión intravenosa si es preciso. El metamizol aislado no sustituye la analgesia recomendada ni la derivación.",
+    "fuente": "Proceso urolitiasis. Servicio Andaluz de Salud. Criterios de oferta en Atención Primaria",
+    "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/profesionales/cartera-de-servicios/atencion-primaria/i-area-de-atencion-la-persona/2-atencion-especifica/27-atencion-otros-procesos-prevalentes/2711-urolitiasis"
+  },
+  {
+    "id": 145,
+    "area": "Urología",
+    "tema": "Hiperplasia benigna de próstata",
+    "enunciado": "Varón de 70 años con síntomas del tracto urinario inferior de moderados a graves (IPSS 19), próstata de 50 cc y función renal normal, sin retención aguda de orina. ¿Qué fármaco está autorizado para la hiperplasia benigna de próstata y reduce el riesgo de retención aguda de orina y de cirugía?",
+    "opciones": [
+      "Tamsulosina 0,4 mg al día",
+      "Dutasterida 0,5 mg al día",
+      "Finasterida 1 mg al día",
+      "Observación y revisión anual sin tratamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "Dutasterida está indicada en la hiperplasia benigna de próstata moderada-grave y reduce el riesgo de retención aguda de orina y de cirugía; su efecto puede tardar hasta 6 meses. Tamsulosina mejora los síntomas mediante bloqueo alfa, pero no reduce de forma demostrada ese riesgo. Finasterida a 1 mg al día está indicada para alopecia androgenética, mientras que la dosis para hiperplasia benigna de próstata es 5 mg al día. Con un IPSS de 19 no procede únicamente la observación.",
+    "fuente": "DUTASTERIDA CINFA 0,5 mg CÁPSULAS BLANDAS EFG. Ficha técnica. AEMPS-CIMA. Apartados 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/80595/FT_80595.html"
+  },
+  {
+    "id": 146,
+    "area": "Urología",
+    "tema": "Infección urinaria en el embarazo",
+    "enunciado": "Mujer gestante de 18 semanas con disuria, polaquiuria y urgencia miccional sin fiebre. El urocultivo confirma Escherichia coli sensible. ¿Cuál es el tratamiento empírico de elección según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
+    "opciones": [
+      "Fosfomicina trometamol 3 g por vía oral en dosis única",
+      "Ciprofloxacino 500 mg cada 12 horas durante 7 días",
+      "Ceftriaxona 1 g intravenosa al día durante 7 días",
+      "Cefuroxima 500 mg cada 12 horas durante 7 días"
+    ],
+    "correcta": 0,
+    "explicacion": "En la gestante, la bacteriuria asintomática y la cistitis se tratan según el urocultivo, con fosfomicina trometamol 3 g en dosis única como primera elección. La cefuroxima es una alternativa en ámbito hospitalario y la ceftriaxona intravenosa se emplea en la pielonefritis; la ciprofloxacino se reserva. Debe realizarse un urocultivo de control a los 7-14 días de finalizar el tratamiento y mensualmente hasta el parto.",
+    "fuente": "Guia d'infeccions del tracte urinari en adults. Programa d'optimització de l'ús dels antibiòtics (PROA-ITU-A), Institut Català de la Salut. Apartado 'Infeccions en l'embaràs'",
+    "url": "https://ics.gencat.cat/web/.content/Assistencia/guies-de-practica-clinica/32AD-20Programa-20antibiotics-20adults.pdf"
+  },
+  {
+    "id": 147,
+    "area": "Urología",
+    "tema": "Prostatitis aguda",
+    "enunciado": "Varón de 55 años con fiebre de 38,8 ºC, disuria, dolor perineal y lumbar, sin afectación del estado general ni retención urinaria. ¿Qué conducta inicial es correcta según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
+    "opciones": [
+      "Realizar tacto rectal para valorar la próstata e iniciar quinolona empírica",
+      "Pautar fosfomicina trometamol 3 g en dosis única y alta",
+      "Cursar urocultivo e iniciar cefuroxima oral o cefotaxima intravenosa, ajustando según antibiograma, con 2 semanas de tratamiento",
+      "Ingresar a todos los pacientes para meropenem intravenoso desde el inicio"
+    ],
+    "correcta": 2,
+    "explicacion": "En la prostatitis aguda no debe realizarse tacto rectal por riesgo de bacteriemia. Se recomienda urocultivo previo e inicio de cefuroxima 500 mg/12 horas oral o cefotaxima 1 g/8 horas intravenosa; según el antibiograma se cambia a cotrimoxazol o ciprofloxacino si es sensible, con una duración de 2 semanas. La fosfomicina en dosis única no es el esquema indicado y el ingreso se reserva para la afectación del estado general o la sepsis.",
+    "fuente": "Guia d'infeccions del tracte urinari en adults. Programa d'optimització de l'ús dels antibiòtics (PROA-ITU-A), Institut Català de la Salut. Apartado 'Prostatitis aguda'",
+    "url": "https://ics.gencat.cat/web/.content/Assistencia/guies-de-practica-clinica/32AD-20Programa-20antibiotics-20adults.pdf"
+  }
+]

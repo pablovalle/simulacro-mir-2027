@@ -12,7 +12,7 @@
     ],
     "correcta": 1,
     "explicacion": "El recién nacido nació durante la temporada de VRS (octubre-marzo) y pertenece a la población diana: todos los nacidos entre el 1 de abril y el 31 de marzo, con independencia del antecedente de vacunación materna. Debe recibir el anticuerpo monoclonal lo antes posible, preferiblemente en las primeras 24-48 horas, porque la enfermedad grave es más frecuente en los primeros días de vida. Con peso inferior a 5 kg la dosis única es de 50 mg intramusculares; los 100 mg corresponden a lactantes de 5 kg o más y no deben administrarse en esta situación. Vacunar a la madre no permite omitir ni demorar la inmunización del lactante, y retrasarla hasta los 6 meses dejaría sin protección el periodo de mayor riesgo.",
-    "fuente": "Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 (Ministerio de Sanidad, 2024), apartado 9.B (población menor de 6 meses), aspecto ii y anexo 4",
+    "fuente": "Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 (Ministerio de Sanidad, 2024), apartado 9.B.3 (población menor de 6 meses), aspectos ii y iii y anexo 4",
     "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/VRS/poblacionInfantil/docs/VRS_infantil.pdf"
   },
   {
@@ -99,9 +99,9 @@
     "id": 70,
     "area": "Pediatría",
     "tema": "Diabetes mellitus tipo 1",
-    "enunciado": "Niño de 9 años con diabetes mellitus tipo 1 en tratamiento basal-bolo. Desde hace 12 horas presenta gastroenteritis con vómitos y apenas tolera alimentos. ¿Cuál es la actitud correcta?",
+    "enunciado": "Niño de 9 años con diabetes mellitus tipo 1 en tratamiento basal-bolo. Desde hace 12 horas presenta gastroenteritis con vómitos y escasa ingesta de sólidos. Está alerta, tolera líquidos y no presenta deshidratación ni cetosis. ¿Cuál es la actitud correcta?",
     "opciones": [
-      "Mantener la insulina basal, medir glucemia y cetonemia cada 3-4 horas, hidratar con suero oral y consultar si empeora.",
+      "Mantener la insulina basal, controlar la glucemia cada 3-4 horas, vigilar la cetonemia y asegurar la hidratación oral.",
       "Suspender la insulina basal hasta que desaparezcan los vómitos.",
       "Administrar únicamente insulina rápida si la glucosa supera 300 mg/dL.",
       "Ingresar siempre para insulinoterapia intravenosa."
@@ -135,11 +135,11 @@
     "opciones": [
       "Contraindicado mientras precise CPAP o catéter venoso central, por riesgo de extubación o retirada accidental.",
       "Solo puede iniciarse a partir de las 36 semanas de edad corregida y sin soporte respiratorio.",
-      "Es seguro y beneficioso: puede iniciarse cuanto antes y mantenerse al menos 6-8 horas al día, con protección térmica y ambiente tranquilo.",
+      "Iniciarlo cuanto antes con vigilancia clínica, protección térmica y duración individualizada.",
       "Debe limitarse a 30 minutos al día para evitar sobreestimulación y displasia broncopulmonar."
     ],
     "correcta": 2,
-    "explicacion": "El método madre canguro está recomendado en el prematuro estable, incluso con soporte respiratorio invasivo o no invasivo y con catéter venoso central; no ha mostrado aumento de extubaciones accidentales ni retiradas de catéteres. Se recomienda iniciarlo lo antes posible y mantenerlo al menos 6-8 horas al día, con exposición a luz y ruido controlados y protección térmica (gorro, cobertor o bolsa de polietileno en prematuros extremos). Mejora la termorregulación, la estabilidad cardiorrespiratoria, la lactancia, el neurodesarrollo y reduce la estancia hospitalaria y las infecciones. No es necesario esperar a las 36 semanas ni a la retirada del soporte respiratorio.",
+    "explicacion": "El método madre canguro está recomendado en el prematuro estable, incluso con soporte respiratorio invasivo o no invasivo y con catéter venoso central; no ha mostrado aumento de extubaciones accidentales ni retiradas de catéteres. Se recomienda iniciarlo lo antes posible y procurar mantenerlo al menos 6-8 horas al día si se tolera, bajo monitorización y adaptando la duración a la estabilidad del recién nacido, con exposición a luz y ruido controlados y protección térmica (gorro, cobertor o bolsa de polietileno en prematuros extremos). Mejora la termorregulación, la estabilidad cardiorrespiratoria, la lactancia, el neurodesarrollo y reduce la estancia hospitalaria y las infecciones. No es necesario esperar a las 36 semanas ni a la retirada del soporte respiratorio.",
     "fuente": "Guía de Práctica Clínica Método Madre Canguro (Sociedad Española de Enfermería Neonatal, 2024), bloques 1, 2, 4 y 6",
     "url": "https://portal.guiasalud.es/wp-content/uploads/2025/09/gpc_633_madre_metodo_canguro_compl.pdf"
   },
@@ -323,7 +323,7 @@
     "id": 84,
     "area": "Obstetricia y ginecología",
     "tema": "Cistitis recurrente en la mujer posmenopáusica",
-    "enunciado": "Mujer de 68 años, posmenopáusica, con incontinencia urinaria de esfuerzo y prolapso genital leve. Ha presentado cuatro episodios de cistitis aguda en los últimos 12 meses. Prefiere evitar antibióticos prolongados y presenta atrofia vaginal. ¿Cuál es la medida preventiva de primera elección?",
+    "enunciado": "Mujer de 68 años, posmenopáusica, con incontinencia urinaria de esfuerzo y prolapso genital leve. Ha presentado cuatro episodios de cistitis aguda en los últimos 12 meses. Prefiere evitar antibióticos prolongados y presenta atrofia vaginal. ¿Qué opción preventiva actúa sobre la atrofia y reduce las recurrencias?",
     "opciones": [
       "Estrógenos por vía oral de forma continua.",
       "Profilaxis antibiótica continua durante 12 meses.",
@@ -331,7 +331,7 @@
       "Extracto de arándano como monoterapia exclusiva."
     ],
     "correcta": 2,
-    "explicacion": "En la mujer posmenopáusica con cistitis recurrente y atrofia vaginal, los estrógenos vaginales son la medida preventiva de primera elección porque restauran la flora de lactobacilos, disminuyen el pH vaginal y reducen las recurrencias; están especialmente indicados si se desea evitar antibióticos prolongados. Los estrógenos por vía oral no reducen las infecciones urinarias recurrentes. La profilaxis antibiótica continua es eficaz, pero se reserva para casos seleccionados por el riesgo de resistencias y efectos adversos, y el extracto de arándano puede ser una alternativa preventiva eficaz, aunque en presencia de atrofia vaginal los estrógenos tópicos son la medida preferente.",
+    "explicacion": "En la mujer posmenopáusica con cistitis recurrente y atrofia vaginal, los estrógenos vaginales son una opción preventiva de primera elección porque restauran la flora de lactobacilos, disminuyen el pH vaginal y reducen las recurrencias; están especialmente indicados si se desea evitar antibióticos prolongados. Los estrógenos por vía oral no reducen las infecciones urinarias recurrentes. La profilaxis antibiótica continua es eficaz, pero se reserva para casos seleccionados por el riesgo de resistencias y efectos adversos, y el extracto de arándano puede ser una alternativa preventiva eficaz, aunque en presencia de atrofia vaginal los estrógenos tópicos son la medida preferente.",
     "fuente": "Guía de práctica clínica. Diagnóstico y tratamiento de la infección urinaria en la mujer con patología del suelo pélvico (incontinencia urinaria y prolapso genital) (SEGO/Guías de Práctica Clínica en el SNS), apartados 5.1.2 y 6.1.2",
     "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_457_ITU_Suelo_Pelvico.pdf"
   }

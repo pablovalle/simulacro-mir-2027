@@ -1,0 +1,338 @@
+[
+  {
+    "id": 190,
+    "area": "Urgencias",
+    "tema": "Anafilaxia",
+    "enunciado": "Mujer de 28 años con alergia conocida al cacahuete acude a urgencias 10 minutos después de ingerir un postre contaminado. Presenta disnea, sibilancias difusas, urticaria generalizada, hipotensión arterial de 82/45 mmHg y taquicardia de 120 lpm. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Antihistamínico y corticoide, aplazando la adrenalina hasta valorar la respuesta.",
+      "Adrenalina intramuscular inmediata, 0,3–0,5 mg en el muslo.",
+      "Adrenalina 1 mg por vía intravenosa en bolo directo sin diluir.",
+      "Salbutamol nebulizado aislado y sueroterapia intravenosa."
+    ],
+    "correcta": 1,
+    "explicacion": "La aparición rápida de urticaria, broncoespasmo e hipotensión tras la exposición al alérgeno indica anafilaxia. La primera medida farmacológica es la adrenalina intramuscular en la cara anterolateral del muslo. Los broncodilatadores y el tratamiento de los síntomas cutáneos no sustituyen a la adrenalina. No debe emplearse un bolo intravenoso de 1 mg sin diluir en esta paciente con pulso.",
+    "fuente": "Ficha técnica de Adrenalina B. Braun 1 mg/ml solución inyectable (CIMA AEMPS), sección 4.2 Posología y forma de administración",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/68552/FT_68552.html"
+  },
+  {
+    "id": 191,
+    "area": "Medicina intensiva",
+    "tema": "Shock séptico",
+    "enunciado": "Varón de 72 años con neumonía comunitaria presenta presión arterial de 76/40 mmHg, taquicardia de 118 lpm, lactato de 4,8 mmol/L y oliguria tras recibir 30 ml/kg de cristaloides. ¿Cuál de las siguientes opciones describe el tratamiento vasopresor inicial más adecuado?",
+    "opciones": [
+      "Dobutamina en perfusión intravenosa.",
+      "Dopamina en perfusión intravenosa.",
+      "Adrenalina en perfusión intravenosa.",
+      "Noradrenalina en perfusión intravenosa titulada según la respuesta hemodinámica."
+    ],
+    "correcta": 3,
+    "explicacion": "En el shock séptico refractario a líquidos el vasopresor de primera elección es la noradrenalina, que se administra en perfusión intravenosa continua titulando la velocidad para alcanzar la presión arterial media deseada; su ficha técnica autoriza su empleo como vasopresor en el shock séptico. La dobutamina es un inotrópico útil en la disfunción miocárdica y no el vasopresor inicial, la dopamina se asocia a más arritmias y no es de primera elección, y la adrenalina se suele limitar al shock refractario o al contexto de la anafilaxia.",
+    "fuente": "Ficha técnica de Noradrenalina B. Braun 0,5 mg/ml concentrado para solución para perfusión (CIMA AEMPS), secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/62002/FT_62002.html"
+  },
+  {
+    "id": 192,
+    "area": "Anestesia",
+    "tema": "Reversión del bloqueo neuromuscular",
+    "enunciado": "En una cirugía abdominal bajo anestesia general con cisatracurio se decide revertir el bloqueo neuromuscular al final del procedimiento. La monitorización muestra una relación T4/T1 de 0,7, compatible con bloqueo residual. ¿Cuál es la actitud correcta respecto a sugammadex?",
+    "opciones": [
+      "No está indicado: sugammadex solo revierte el bloqueo inducido por rocuronio o vecuronio.",
+      "Administrar sugammadex 2 mg/kg por vía intravenosa.",
+      "Administrar sugammadex 4 mg/kg por vía intravenosa.",
+      "Administrar sugammadex 16 mg/kg por vía intravenosa."
+    ],
+    "correcta": 0,
+    "explicacion": "Sugammadex encapsula de forma selectiva los bloqueantes neuromusculares aminosteroides rocuronio y vecuronio, por lo que su indicación autorizada es la reversión del bloqueo inducido por estos fármacos; no revierte el bloqueo producido por cisatracurio, un benzilisoquinolínico. Administrar cualquier dosis de sugammadex en este contexto no tendría efecto útil. En caso de bloqueo por rocuronio o vecuronio, la dosis depende del grado de bloqueo: 2 mg/kg si reaparece T2, 4 mg/kg si quedan una o dos respuestas postetánicas y 16 mg/kg para la reversión inmediata tras rocuronio.",
+    "fuente": "Ficha técnica de Sugammadex Aspen 100 mg/ml solución inyectable EFG (CIMA AEMPS), secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/88555/FT_88555.html"
+  },
+  {
+    "id": 193,
+    "area": "Toxicología",
+    "tema": "Intoxicación por paracetamol",
+    "enunciado": "Varón de 20 años acude a urgencias 10 horas después de ingerir voluntariamente unos 20 g de paracetamol. Refiere náuseas leves, no presenta dolor abdominal ni encefalopatía y la función hepática inicial es normal. ¿Cuál es la conducta más adecuada?",
+    "opciones": [
+      "Observar sin tratamiento y repetir la función hepática a las 24 horas.",
+      "Iniciar hemodiálisis urgente por la elevada ingesta.",
+      "Iniciar acetilcisteína intravenosa sin demorar el tratamiento por el tiempo transcurrido.",
+      "Administrar vitamina K intravenosa y alta con control ambulatorio."
+    ],
+    "correcta": 2,
+    "explicacion": "La ingesta de 20 g de paracetamol es potencialmente hepatotóxica y el tratamiento con acetilcisteína intravenosa debe iniciarse lo antes posible; aunque lo ideal es comenzar dentro de las primeras 8 horas, no debe retrasarse a la espera de las 24 horas, ya que puede mantener beneficio en presentaciones tardías y la evolución clínica inicial no descarta daño hepático. El ciclo habitual con Hidonac antídoto es de tres perfusiones consecutivas: 150 mg/kg en 1 hora, 50 mg/kg en 4 horas y 100 mg/kg en 16 horas. La hemodiálisis no es el tratamiento de elección de la intoxicación por paracetamol no complicada y la vitamina K no neutraliza el metabolito hepatotóxico.",
+    "fuente": "Ficha técnica de Hidonac Antídoto 200 mg/ml concentrado para solución para perfusión (CIMA AEMPS), secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/58931/FT_58931.html"
+  },
+  {
+    "id": 194,
+    "area": "Toxicología",
+    "tema": "Intoxicación mixta por benzodiacepinas y antidepresivos tricíclicos",
+    "enunciado": "Mujer de 24 años es trasladada a urgencias somnolienta tras ingerir amitriptilina y clonazepam. Presenta taquicardia de 115 lpm, presión arterial de 95/60 mmHg y QRS de 120 ms en el electrocardiograma. ¿Cuál de las siguientes medidas está contraindicada?",
+    "opciones": [
+      "Flumazenilo intravenoso para revertir la somnolencia.",
+      "Bicarbonato sódico intravenoso si el QRS se mantiene por encima de 100 ms.",
+      "Intubación orotraqueal y ventilación mecánica si el nivel de conciencia es bajo.",
+      "Monitorización cardíaca continua y soporte hemodinámico."
+    ],
+    "correcta": 0,
+    "explicacion": "El flumazenilo está contraindicado en las intoxicaciones mixtas con benzodiacepinas y antidepresivos tricíclicos o tetracíclicos, porque al antagonizar las benzodiacepinas puede desenmascarar la toxicidad proconvulsivante y autonómica de los antidepresivos. El QRS de 120 ms orienta a cardiotoxicidad por tricíclicos, contexto en el que el bicarbonato sódico se utiliza si el QRS supera 100 ms. La intubación orotraqueal con soporte ventilatorio y la monitorización hemodinámica son medidas generales apropiadas en un paciente con depresión del nivel de conciencia.",
+    "fuente": "Ficha técnica de Flumazenilo Fresenius Kabi 0,1 mg/ml inyectable EFG (CIMA AEMPS), secciones 4.1, 4.3 y 4.4",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/67260/FT_67260.html"
+  },
+  {
+    "id": 195,
+    "area": "Farmacología clínica",
+    "tema": "Metformina y contraste yodado",
+    "enunciado": "Varón de 64 años con diabetes mellitus tipo 2 en tratamiento con metformina 850 mg cada 12 horas y función renal estable (TFG 52 ml/min/1,73 m²). Se programa una tomografía computarizada con contraste yodado intravenoso. Según la ficha técnica española de Metformina Cinfa, ¿cómo debe manejarse este fármaco en relación con la prueba?",
+    "opciones": [
+      "Mantenerla sin cambios, porque la función renal es superior a 30 ml/min.",
+      "Suspenderla en el momento de la prueba y no reanudarla hasta pasadas al menos 48 horas, con función renal reevaluada y estable.",
+      "Suspenderla cinco días antes del contraste y reanudarla al día siguiente de la prueba.",
+      "Sustituirla únicamente ese día por metformina de liberación prolongada."
+    ],
+    "correcta": 1,
+    "explicacion": "La administración intravascular de contraste yodado puede desencadenar nefropatía por contraste, con acumulación de metformina y riesgo de acidosis láctica. La ficha técnica indica suspender la metformina antes o en el momento de la prueba y no reanudarla hasta al menos 48 horas después, siempre que se haya reevaluado la función renal y comprobado que es estable. Mantenerla, posponer su retirada cinco días o cambiar de formulación no previene el riesgo descrito.",
+    "fuente": "Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (CIMA AEMPS), sección 4.4 Advertencias y precauciones especiales de empleo",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html"
+  },
+  {
+    "id": 196,
+    "area": "Farmacología clínica",
+    "tema": "Anticoagulación con antivitamina K",
+    "enunciado": "Mujer de 56 años portadora de prótesis valvulares mecánicas mitral y aórtica en tratamiento con acenocoumarol. En la última analítica presenta un INR de 2,3. Según la ficha técnica española de Sintrom, ¿qué intervalo de INR corresponde a su doble prótesis mecánica?",
+    "opciones": [
+      "1,5-2,0",
+      "2,0-2,5",
+      "2,0-3,0",
+      "2,5-3,5"
+    ],
+    "correcta": 3,
+    "explicacion": "La ficha técnica de Sintrom establece objetivos de INR según la indicación: las prótesis valvulares cardíacas mecánicas aórticas se manejan con un INR de 2,0-3,0, mientras que las prótesis mitrales o dobles requieren un rango más intenso de 2,5-3,5. Un INR de 2,3 en una paciente con prótesis mitral y aórtica está por debajo del objetivo, por lo que habría que ajustar la dosis y no considerarlo adecuado. Los rangos 1,5-2,0 y 2,0-2,5 son insuficientes para una prótesis mecánica mitral o doble.",
+    "fuente": "Ficha técnica de Sintrom 1 mg comprimidos (CIMA AEMPS), sección 4.2 Posología y forma de administración (tabla de valores de INR recomendados)",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/58994/FT_58994.html"
+  },
+  {
+    "id": 197,
+    "area": "Urgencias",
+    "tema": "Ictus isquémico agudo",
+    "enunciado": "Varón de 68 años con fibrilación auricular en tratamiento con acenocoumarol, acude a urgencias 90 minutos después del inicio de hemiparesia derecha y afasia. La tomografía craneal descarta hemorragia y el INR medido al ingreso es de 2,3. ¿Cuál es la actitud correcta respecto al tratamiento trombolítico intravenoso?",
+    "opciones": [
+      "Administrar alteplasa a dosis de 0,9 mg/kg (máximo 90 mg) sin demora.",
+      "Administrar la mitad de la dosis de alteplasa por el antecedente de anticoagulación oral.",
+      "No administrar alteplasa, porque un INR superior a 1,7 es una contraindicación.",
+      "Revertir el INR con vitamina K y administrar alteplasa inmediatamente después."
+    ],
+    "correcta": 2,
+    "explicacion": "La alteplasa está indicada en el ictus isquémico agudo dentro de las primeras 4,5 horas si se ha excluido hemorragia intracraneal, pero la ficha técnica incluye como contraindicación específica en el ictus el tratamiento anticoagulante eficaz con antagonistas de la vitamina K e INR superior a 1,7. En este paciente el INR de 2,3 impide la trombólisis intravenosa; no debe reducirse la dosis ni administrarla tras revertir de forma inmediata el INR. Si existe oclusión de gran vaso, habría que valorar de forma urgente otras estrategias de reperfusión en un centro especializado.",
+    "fuente": "Ficha técnica de Actilyse polvo y disolvente para solución inyectable y para perfusión (CIMA AEMPS), secciones 4.1, 4.2 y 4.3",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/59494/FT_59494.html"
+  },
+  {
+    "id": 198,
+    "area": "Medicina intensiva",
+    "tema": "Síndrome de perfusión de propofol",
+    "enunciado": "Varón de 45 años con traumatismo craneoencefálico grave, sedado en la unidad de cuidados intensivos con propofol a 5 mg/kg/h durante 72 horas. Presenta acidosis metabólica, elevación de creatina cinasa, hiperpotasemia, hiperlipidemia y arritmia. ¿Cuál es la medida más adecuada?",
+    "opciones": [
+      "Suspender inmediatamente el propofol y mantener tratamiento de soporte.",
+      "Aumentar la dosis de propofol para mejorar la sedación.",
+      "Añadir un corticoide en dosis altas y mantener el propofol.",
+      "Iniciar un betabloqueante y mantener la perfusión de propofol."
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadro es compatible con el síndrome de perfusión de propofol, que combina acidosis metabólica, rabdomiólisis, hiperpotasemia, hepatomegalia, insuficiencia renal, hiperlipidemia, arritmias y fallo cardíaco, y se asocia a dosis superiores a 4 mg/kg/h durante más de 48 horas, especialmente en lesiones neurológicas graves o sepsis. La ficha técnica recomienda interrumpir de inmediato la administración de propofol si aparecen estos signos y aplicar medidas de soporte. Aumentar la dosis, asociar corticoides o mantener la perfusión con un betabloqueante perpetuarían el cuadro.",
+    "fuente": "Ficha técnica de Propofol Lipuro 10 mg/ml emulsión inyectable y para perfusión (CIMA AEMPS), sección 4.4 Advertencias y precauciones especiales de empleo",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/62953/FT_62953.html"
+  },
+  {
+    "id": 199,
+    "area": "Farmacología clínica",
+    "tema": "Agranulocitosis por metamizol",
+    "enunciado": "Mujer de 58 años que toma metamizol desde hace tres semanas por dolor de rodilla acude a urgencias por fiebre, escalofríos, odinofagia y úlceras dolorosas en la mucosa oral. ¿Cuál es la conducta más adecuada?",
+    "opciones": [
+      "Continuar el metamizol y repetir el hemograma al mes, ya que la agranulocitosis depende de la dosis.",
+      "Sustituir el metamizol por propifenazona y añadir un antibiótico de forma ambulatoria.",
+      "Suspender el metamizol de inmediato, realizar un hemograma completo urgente y buscar atención hospitalaria.",
+      "Mantener el metamizol y añadir un antipirético distinto, porque el cuadro sugiere infección viral."
+    ],
+    "correcta": 2,
+    "explicacion": "El metamizol puede causar agranulocitosis en cualquier momento del tratamiento, independientemente de la dosis y aunque se haya tolerado previamente; la fiebre puede pasar desapercibida por su efecto antipirético y los síntomas típicos son fiebre, escalofríos, odinofagia y lesiones dolorosas en mucosas. Ante la sospecha debe suspenderse el fármaco sin esperar resultados y solicitar un hemograma urgente con derivación hospitalaria, además de valorar el estado infeccioso. No debe reintroducirse otro pirazolona como la propifenazona por el riesgo de agranulocitosis.",
+    "fuente": "Nota informativa MUH(FV) 04/2024: Metamizol y riesgo de agranulocitosis: conclusiones de la evaluación europea (AEMPS)",
+    "url": "https://www.aemps.gob.es/informa/metamizol-y-riesgo-de-agranulocitosis-conclusiones-de-la-evaluacion-europea/"
+  },
+  {
+    "id": 200,
+    "area": "Farmacología clínica",
+    "tema": "Interacciones enzimáticas con estatinas",
+    "enunciado": "Varón de 60 años en tratamiento con simvastatina 40 mg por la noche acude por neumonía comunitaria que requiere claritromicina. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Administrar claritromicina y mantener simvastatina, vigilando únicamente la creatina cinasa.",
+      "No administrar claritromicina de forma concomitante con simvastatina; la combinación está contraindicada.",
+      "Reducir simvastatina a 20 mg y administrar claritromicina sin otras medidas.",
+      "Cambiar la claritromicina por eritromicina, que no interacciona con simvastatina."
+    ],
+    "correcta": 1,
+    "explicacion": "La claritromicina es un inhibidor potente del CYP3A4 y la ficha técnica de simvastatina contraindica su administración concomitante, ya que aumenta de forma marcada la exposición al fármaco y el riesgo de miopatía y rabdomiólisis. Reducir la dosis no elimina el riesgo y la eritromicina también es un inhibidor potente del CYP3A4 con la misma contraindicación. En caso de precisar un macrólido o una alternativa antibiótica, debe elegirse una opción sin esta interacción o suspender la estatina según criterio clínico.",
+    "fuente": "Ficha técnica de Simvastatina CinfaMed 10 mg comprimidos recubiertos con película EFG (CIMA AEMPS), secciones 4.3 y 4.4",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/70230/FT_70230.html"
+  },
+  {
+    "id": 201,
+    "area": "Medicina familiar",
+    "tema": "Hipertensión arterial en diabetes con microalbuminuria",
+    "enunciado": "Mujer de 58 años con diabetes mellitus tipo 2, hipertensión confirmada mediante monitorización ambulatoria y cociente albúmina/creatinina persistentemente elevado (110 mg/g), con TFG de 72 ml/min/1,73 m². ¿Cuál es el tratamiento antihipertensivo de primera línea recomendado?",
+    "opciones": [
+      "Betabloqueante",
+      "Diurético tiazídico",
+      "Antagonista del calcio",
+      "Inhibidor del sistema renina-angiotensina (IECA o ARA-II)"
+    ],
+    "correcta": 3,
+    "explicacion": "En adultos con hipertensión arterial y diabetes mellitus con microalbuminuria confirmada, la Guía de Práctica Clínica del SNS recomienda como primera línea un inhibidor del sistema renina-angiotensina (IECA o ARA-II), por su efecto renoprotector, por delante de un antagonista del calcio o de un diurético tiazídico. El betabloqueante no se recomienda como primera opción en la hipertensión sin otra indicación obligada y el antagonista del calcio o la tiazida se plantean en otros contextos o a la combinación posterior.",
+    "fuente": "Guía de Práctica Clínica para el Manejo de la Hipertensión Arterial en Atención Primaria. Ministerio de Sanidad / SESCS; 2026. Recomendaciones de la GPC: tratamiento de primera línea con diabetes y microalbuminuria",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/12/gpc_666_hta_ap_sescs_compl_doi.pdf"
+  },
+  {
+    "id": 202,
+    "area": "Fisiología",
+    "tema": "Potasio y sensibilidad a la digoxina",
+    "enunciado": "Mujer de 79 años con insuficiencia cardíaca en tratamiento con digoxina, furosemida e hidroclorotiazida acude por náuseas, confusión y visión amarillenta. El potasio sérico es de 2,8 mEq/L y el electrocardiograma muestra extrasístoles ventriculares frecuentes. ¿Cuál de las siguientes alteraciones explica mejor la toxicidad digitálica?",
+    "opciones": [
+      "Hipopotasemia",
+      "Hiperpotasemia",
+      "Hiponatremia",
+      "Hipernatremia"
+    ],
+    "correcta": 0,
+    "explicacion": "La hipopotasemia, frecuente con el tratamiento diurético, aumenta la sensibilidad a la digoxina y favorece la aparición de arritmias por toxicidad, tal como advierte la ficha técnica al señalar que los fármacos que provocan hipocaliemia o depleción intracelular de potasio incrementan la sensibilidad a la digoxina. La hiperpotasemia, la hiponatremia y la hipernatremia no se relacionan de esa forma con la potenciación de la toxicidad digitálica. En este contexto deben revisarse la dosis de digoxina, los diuréticos y el equilibrio de potasio y función renal.",
+    "fuente": "Ficha técnica de Digoxina Kern Pharma 0,25 mg comprimidos (CIMA AEMPS), secciones 4.4 y 4.5",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/34566/FT_34566.html"
+  },
+  {
+    "id": 203,
+    "area": "Radiología",
+    "tema": "Prueba de imagen inicial en traumatismo torácico",
+    "enunciado": "Mujer de 68 años que ha sufrido un traumatismo torácico cerrado de baja energía. Está hemodinámicamente estable, sin disnea ni hipoxemia, y presenta dolor localizado a la palpación costal. No hay signos de lesión grave ni se han realizado pruebas de imagen. Según la guía del SNS sobre traumatismo torácico cerrado no grave, ¿qué estudio se recomienda inicialmente?",
+    "opciones": [
+      "TC torácica con contraste intravenoso en todos los casos.",
+      "Radiografía exclusivamente de la parrilla costal dolorosa.",
+      "Radiografía de tórax en proyecciones posteroanterior y lateral.",
+      "No realizar ninguna prueba porque la saturación de oxígeno es normal."
+    ],
+    "correcta": 2,
+    "explicacion": "Tanto la edad superior a 60 años como el dolor a la palpación justifican una radiografía de tórax posteroanterior y lateral. La radiografía aislada de la parrilla costal no sustituye al estudio del tórax. La TC se reserva para hallazgos o circunstancias clínicas que la justifiquen.",
+    "fuente": "Guía de práctica clínica sobre el diagnóstico y tratamiento del traumatismo torácico cerrado no grave. SNS y Gobierno Vasco, 2020. Indicaciones de radiografía de tórax",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2021/05/gpc_604_traumatismo_toracico_osteba_compl.pdf"
+  },
+  {
+    "id": 204,
+    "area": "Medicina laboral",
+    "tema": "Asma laboral por diisocianatos",
+    "enunciado": "Trabajador de 36 años de una cabina de pintura de automóviles acude por disnea y sibilancias de tres meses de evolución que mejoran los fines de semana y empeoran durante la jornada laboral. Manipula pinturas que contienen diisocianatos. ¿Cuál de las siguientes afirmaciones es correcta?",
+    "opciones": [
+      "La sensibilización desaparece cuando ceden los síntomas, por lo que puede reincorporarse sin riesgo una vez asintomático.",
+      "Los diisocianatos son sensibilizantes respiratorios de bajo peso molecular y la sensibilización puede persistir aunque desaparezcan los síntomas.",
+      "El asma laboral por diisocianatos es una reacción irritativa inespecífica que no provoca sensibilización cutánea.",
+      "Solo puede desencadenarse de forma inmediata en los primeros minutos; si los síntomas aparecen horas después no se relaciona con la exposición."
+    ],
+    "correcta": 1,
+    "explicacion": "Los diisocianatos son sustancias de bajo peso molecular que actúan como potentes sensibilizantes respiratorios y cutáneos y son uno de los agentes implicados en el asma laboral. La NTP del INSST explica que se comportan como haptenos que se unen a proteínas transportadoras y que la respuesta de hipersensibilidad puede ser inmediata o tardía; además, aunque los síntomas desaparezcan, la sensibilización permanece, de modo que una nueva exposición puede desencadenar de nuevo asma. No se trata de una simple irritación y una prueba cutánea negativa no descarta el mecanismo.",
+    "fuente": "NTP 1192: Diisocianatos en el ámbito laboral I. Conceptos generales. Efectos sobre la salud (INSST, 2024), apartado 2 Efectos sobre la salud",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/37-serie-ntp-numeros-1191-a-1214-ano-2024/ntp-1192-diisocianatos-en-el-ambito-laboral-i-conceptos-generales-efectos-sobre-la-salud-2024"
+  },
+  {
+    "id": 205,
+    "area": "Salud ambiental",
+    "tema": "Prevención de efectos del exceso de temperatura",
+    "enunciado": "Durante una ola de calor, la familia de una mujer de 84 años que vive sola y toma hidroclorotiazida y haloperidol pregunta por medidas de prevención. ¿Cuál es la recomendación más adecuada?",
+    "opciones": [
+      "Restringir la ingesta de líquidos para evitar edemas y sobrecarga.",
+      "Aumentar la actividad física en las horas centrales del día para favorecer la aclimatación.",
+      "Guardar los medicamentos en la cocina, cerca de la ventana, para no olvidarlos.",
+      "Ofrecerle agua y líquidos con frecuencia aunque no tenga sed, evitar bebidas alcohólicas o muy azucaradas y revisar los fármacos que aumentan la vulnerabilidad."
+    ],
+    "correcta": 3,
+    "explicacion": "El Plan Nacional de actuaciones preventivas frente al exceso de temperatura incluye entre los factores de riesgo personales la edad avanzada, vivir sola, los diuréticos, los neurolépticos y los anticolinérgicos, entre otros tratamientos. Sus recomendaciones generales insisten en beber agua y líquidos con frecuencia aunque no se tenga sed, evitar bebidas alcohólicas, con cafeína o muy azucaradas, reducir la actividad física en las horas centrales del día y conservar los medicamentos en un lugar fresco. Restringir líquidos, hacer ejercicio en las horas de más calor o exponer los medicamentos al sol contradicen estas medidas.",
+    "fuente": "Plan Nacional de actuaciones preventivas de los efectos del exceso de temperatura sobre la salud 2026 (Ministerio de Sanidad), apartado Factores de riesgo y Anexo III",
+    "url": "https://www.sanidad.gob.es/areas/sanidadAmbiental/riesgosAmbientales/calorExtremo/publicaciones/docs/planNacionalExcesoTemperaturas_2026.pdf"
+  },
+  {
+    "id": 206,
+    "area": "Seguridad del paciente",
+    "tema": "Prevención de errores de vía de administración",
+    "enunciado": "En una unidad de hospitalización, una enfermera prepara un jarabe oral con una jeringa Luer y, al conectarla por error a una vía venosa central, administra el fármaco por vía intravenosa. ¿Cuál es la medida de barrera más eficaz para prevenir este tipo de error?",
+    "opciones": [
+      "Disponer y utilizar jeringas orales o enterales con conector ENFit, incompatible con los conectores Luer de las vías intravasculares.",
+      "Etiquetar todas las jeringas con la palabra oral antes de administrar el fármaco.",
+      "Exigir una doble comprobación verbal de la vía antes de cada administración.",
+      "Añadir un colorante al jarabe para diferenciarlo visualmente de las soluciones intravenosas."
+    ],
+    "correcta": 0,
+    "explicacion": "El Boletín ISMP del Ministerio de Sanidad señala que los errores de administración por vía equivocada se deben con frecuencia a la conexión incorrecta de jeringas o dispositivos mediante el conector universal Luer, que permite conectar entre sí sistemas destinados a vías distintas. La barrera física más eficaz es disponer de jeringas orales y enterales con conector ENFit, diseñado para ser incompatible con los sistemas intravenosos con conector Luer. El etiquetado, la doble comprobación verbal o el colorante son medidas organizativas o visuales que no impiden físicamente la conexión errónea y son menos eficaces por sí solas.",
+    "fuente": "Boletín ISMP Número 56 (mayo 2025): Prevención de errores de administración de medicamentos por una vía equivocada. Ministerio de Sanidad / ISMP-España",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2025/docs/Boletin_56_Mayo_2025.pdf"
+  },
+  {
+    "id": 207,
+    "area": "Adicciones",
+    "tema": "Dependencia de cocaína",
+    "enunciado": "Varón de 34 años con dependencia de cocaína, sin depresión ni otra comorbilidad psiquiátrica, solicita inicio de tratamiento. ¿Cuál de las siguientes intervenciones cuenta con una recomendación fuerte a favor en la guía española de práctica clínica?",
+    "opciones": [
+      "Naltrexona para reducir el consumo de cocaína.",
+      "Programas de refuerzo comunitario y manejo de contingencias.",
+      "Un inhibidor selectivo de la recaptación de serotonina como tratamiento de primera línea.",
+      "Estimulantes del sistema nervioso central para reducir el consumo."
+    ],
+    "correcta": 1,
+    "explicacion": "La Guía de Práctica Clínica sobre el tratamiento de la dependencia de la cocaína recomienda con fuerza incluir a los pacientes en programas de refuerzo comunitario y manejo de contingencias, que han mostrado eficacia para reducir el consumo. En cambio, no se recomienda el uso de naltrexona ni de estimulantes del sistema nervioso central para reducir el consumo de cocaína, y los inhibidores selectivos de la recaptación de serotonina no se recomiendan en pacientes sin diagnóstico de depresión. El abordaje psicoterapéutico estructurado es, por tanto, la intervención con recomendación fuerte en este contexto.",
+    "fuente": "Guía de Práctica Clínica sobre el tratamiento de la dependencia de la cocaína. Departament de Salut, Generalitat de Catalunya; 2011. Resumen de recomendaciones",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2019/01/GPC_480_dependencia_cocaina_compl.pdf"
+  },
+  {
+    "id": 208,
+    "area": "Rehabilitación",
+    "tema": "Rehabilitación en la lumbalgia persistente",
+    "enunciado": "Una mujer de 46 años presenta dolor lumbar inespecífico desde hace ocho meses, sin déficit neurológico ni signos de alarma. Ha dejado de caminar y de hacer ejercicio por miedo a dañarse la espalda. ¿Qué intervención se adapta mejor a su limitación funcional y a su miedo al movimiento?",
+    "opciones": [
+      "Reposo hasta que desaparezca por completo el dolor al moverse.",
+      "Masaje y otras técnicas pasivas como única intervención prolongada.",
+      "Educación sobre el dolor y ejercicio progresivo adaptado a sus preferencias y capacidad.",
+      "Ejercicios de una única modalidad estandarizada, sin adaptar las cargas."
+    ],
+    "correcta": 2,
+    "explicacion": "En la lumbalgia persistente, combinar educación sobre el dolor y ejercicio terapéutico ayuda a reducir discapacidad y miedo al movimiento. No se ha demostrado una modalidad de ejercicio superior para todas las personas. La adaptación y la participación activa favorecen la continuidad.",
+    "fuente": "Osakidetza, INFAC, volumen 32, número 8 (2024). Lumbalgia, intervenciones no farmacológicas en el dolor persistente, p. 90",
+    "url": "https://www.euskadi.eus/contenidos/informacion/cevime_infac_2024/es_def/adjuntos/INFAC_Vol_32_8_lumbalgia.pdf"
+  },
+  {
+    "id": 209,
+    "area": "Farmacología clínica",
+    "tema": "Interacción brivudina-fluoropirimidinas",
+    "enunciado": "Mujer de 67 años con cáncer colorrectal metastásico en tratamiento con capecitabina presenta un herpes zóster. ¿Cuál de las siguientes actitudes es correcta?",
+    "opciones": [
+      "Administrar brivudina y reiniciar capecitabina a las 24 horas de finalizarla.",
+      "Administrar brivudina y reducir a la mitad la dosis de capecitabina durante el tratamiento antiviral.",
+      "La interacción solo ocurre con 5-fluorouracilo intravenoso, no con capecitabina oral.",
+      "Evitar brivudina: la combinación con capecitabina está contraindicada y debe esperarse al menos cuatro semanas tras finalizar brivudina antes de administrar una fluoropirimidina."
+    ],
+    "correcta": 3,
+    "explicacion": "La brivudina inhibe de forma irreversible la dihidropirimidina deshidrogenasa, enzima que metaboliza las fluoropirimidinas como la capecitabina y el 5-fluorouracilo, lo que produce una sobreexposición potencialmente mortal. La AEMPS recuerda que nunca deben administrarse simultáneamente y que debe respetarse un periodo mínimo de cuatro semanas desde la finalización de la brivudina antes de iniciar una fluoropirimidina. La contraindicación también alcanza a las preparaciones tópicas de fluoropirimidinas. Reducir la dosis de capecitabina no evita el riesgo. Debe elegirse un antiviral sin esta interacción en coordinación con oncología.",
+    "fuente": "Nota informativa MUH(FV) 03/2023: Brivudina y fluoropirimidinas: interacción potencialmente mortal (AEMPS)",
+    "url": "https://www.aemps.gob.es/informa/brivudina-nervinex-y-brivudina-aristo-recordatorio-de-interaccion-potencialmente-mortal-con-antineoplasicos-que-contienen-5-fluoropirimidinas-capecitabina-5-fluorouracilo-tegafur-floxuridina-y/"
+  },
+  {
+    "id": 210,
+    "area": "Farmacología clínica",
+    "tema": "Errores de medicación con vitamina D",
+    "enunciado": "Una mujer de 74 años con osteoporosis recibe calcifediol prescrito inicialmente una vez al mes. En la revisión presenta náuseas, confusión, poliuria y deshidratación; el calcio sérico está elevado y la función renal ha empeorado. Al revisar la historia clínica electrónica se descubre que la pauta quedó registrada como «cada 24 horas». ¿Qué tipo de error de medicación es más probable y cómo debe prevenirse?",
+    "opciones": [
+      "Error en la frecuencia de administración al prescribir; revisar los campos de frecuencia y la pauta de la presentación concreta en la prescripción electrónica y explicar la frecuencia al paciente.",
+      "Error de administración por utilizar una cuchara doméstica en lugar del medidor del envase, exclusivo del colecalciferol.",
+      "Infradosificación por prescribir una presentación de baja concentración; debe cambiarse a una dosis semanal.",
+      "Reacción adversa no relacionada con la pauta, por lo que no requiere medidas de prevención."
+    ],
+    "correcta": 0,
+    "explicacion": "La AEMPS ha notificado casos graves de hipercalcemia con calcifediol y colecalciferol. Con calcifediol, los errores se producen sobre todo al prescribir y seleccionar incorrectamente la frecuencia de administración, por ejemplo registrando la posología por horas en lugar de por días, semanas o meses; con colecalciferol predominan los errores de administración con dosis diarias superiores a la prescrita. La prevención incluye comprobar la pauta y la frecuencia en la prescripción electrónica, confirmar en las visitas de seguimiento que la administración es correcta y, en su caso, explicar al paciente la frecuencia y el uso de los medidores incluidos en el envase.",
+    "fuente": "Nota informativa MUH(FV) 03/2026: La AEMPS recuerda cómo evitar errores de medicación por sobredosificación con vitamina D",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-recuerda-como-evitar-errores-de-medicacion-por-sobredosificacion-con-vitamina-d/"
+  }
+]

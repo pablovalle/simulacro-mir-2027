@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "area": "Cardiología y vascular",
+    "tema": "Arritmias: fibrilación auricular (ECG y manejo inicial)",
+    "enunciado": "Mujer de 76 años con hipertensión arterial consulta por palpitaciones y disnea de varias horas. TA 138/84 mmHg, FC 128 lpm irregular, SatO2 95%. En el ECG se observa ritmo irregular de QRS estrecho, sin ondas P identificables y sin elevación del segmento ST. No se puede precisar el inicio de los síntomas. ¿Cuál es la actitud inicial más adecuada?",
+    "opciones": [
+      "Cardioversión eléctrica urgente bajo sedación",
+      "Administrar adenosina 6 mg por vía intravenosa en bolo rápido",
+      "Control de la frecuencia con betabloqueante o calcioantagonista no dihidropiridínico y valorar anticoagulación",
+      "Iniciar amiodarona oral y remitir a consulta de Cardiología"
+    ],
+    "correcta": 2,
+    "explicacion": "El ECG es compatible con fibrilación auricular de respuesta ventricular rápida. Al desconocerse el tiempo de evolución y no existir compromiso hemodinámico, no debe intentarse la reversión eléctrica o farmacológica sin anticoagulación; inicialmente se controla la frecuencia con un betabloqueante o un calcioantagonista no dihidropiridínico y se valora el riesgo tromboembólico para decidir la anticoagulación. La adenosina no es eficaz en la fibrilación auricular y la cardioversión urgente se reserva para la inestabilidad hemodinámica.",
+    "fuente": "Subproceso Fibrilación y Flutter Auriculares. Proceso Asistencial Integrado Arritmias (Servicio Andaluz de Salud), apartado «Actuación terapéutica inmediata y ubicación inicial del paciente»",
+    "url": "https://www.juntadeandalucia.es/export/drupaljda/salud_5af1956d28f03_10_subproceso_fibrilacion_flutter_auriculares.pdf"
+  },
+  {
+    "id": 2,
+    "area": "Cardiología y vascular",
+    "tema": "Bloqueo auriculoventricular completo (ECG y manejo)",
+    "enunciado": "Varón de 80 años acude por mareo y síncope. TA 78/45 mmHg, FC 36 lpm. El ECG muestra ondas P regulares a 80 lpm que no guardan relación con complejos QRS anchos a 36 lpm, sin captura auriculoventricular. ¿Cuál es el diagnóstico y la actitud inicial más adecuada?",
+    "opciones": [
+      "Bloqueo auriculoventricular completo; atropina intravenosa y preparar marcapasos transitorio",
+      "Bloqueo auriculoventricular de segundo grado Mobitz I; observación y ECG seriado",
+      "Bradicardia sinusal; suspender betabloqueantes y alta domiciliaria",
+      "Fibrilación auricular con respuesta ventricular lenta; control de frecuencia con digoxina"
+    ],
+    "correcta": 0,
+    "explicacion": "La disociación completa entre ondas P y complejos QRS, con frecuencia auricular mayor que la ventricular y ritmo de escape de QRS ancho, define un bloqueo auriculoventricular completo. Al ser sintomático e hipotenso, el tratamiento inicial incluye atropina intravenosa y preparación de marcapasos transitorio, con marcapasos definitivo posterior. El Mobitz I muestra alargamiento progresivo del PR con ondas P conducidas; la bradicardia sinusal conserva relación 1:1 y la fibrilación auricular carece de ondas P regulares.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 24 «Atención de las arritmias en Urgencias» (bradiarritmias y bloqueo auriculoventricular)",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 3,
+    "area": "Cardiología y vascular",
+    "tema": "Valvulopatía aórtica: estenosis aórtica grave",
+    "enunciado": "Mujer de 79 años con disnea de esfuerzo progresiva y un síncope al subir escaleras. Auscultación: soplo sistólico eyectivo en foco aórtico irradiado a carótidas, con pulso parvus et tardus. Ecocardiograma: estenosis aórtica grave (gradiente medio 55 mmHg, área 0,7 cm²), FEVI 55%. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Tratamiento médico con diuréticos y seguimiento anual",
+      "Recambio valvular aórtico",
+      "Betabloqueante a dosis altas como tratamiento de elección",
+      "Balón de contrapulsación aórtico y observación"
+    ],
+    "correcta": 1,
+    "explicacion": "La estenosis aórtica grave sintomática (angina, síncope o disnea) tiene indicación de recambio valvular aórtico, quirúrgico o transcatéter según el riesgo del paciente. El tratamiento médico solo alivia síntomas y no modifica el pronóstico; los vasodilatadores y nitratos deben evitarse porque aumentan el gradiente transaórtico, y el balón de contrapulsación no es un tratamiento de la valvulopatía.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 28 «Valvulopatías agudas», apartado de estenosis aórtica",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 4,
+    "area": "Cardiología y vascular",
+    "tema": "Valvulopatía mitral: estenosis mitral y anticoagulación",
+    "enunciado": "Mujer de 58 años con estenosis mitral reumática moderada y fibrilación auricular permanente. Ecocardiograma: aurícula izquierda dilatada, sin trombo. ¿Cuál es el tratamiento antitrombótico más adecuado?",
+    "opciones": [
+      "Ácido acetilsalicílico 100 mg al día",
+      "Apixabán 5 mg cada 12 horas",
+      "Clopidogrel 75 mg al día",
+      "Acenocumarol ajustado para mantener INR 2-3"
+    ],
+    "correcta": 3,
+    "explicacion": "La fibrilación auricular asociada a estenosis mitral reumática tiene un riesgo embólico elevado y precisa anticoagulación crónica con antagonistas de la vitamina K, con objetivo de INR 2-3. Los anticoagulantes orales directos no están indicados en la estenosis mitral moderada-grave ni en las prótesis valvulares mecánicas, y la antiagregación plaquetaria no sustituye a la anticoagulación.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 25 «Fibrilación auricular. Intoxicación digitálica», apartado «Profilaxis en FA con valvulopatía mitral o prótesis valvular»",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 5,
+    "area": "Cardiología y vascular",
+    "tema": "Cardiopatía isquémica: SCACEST y reperfusión",
+    "enunciado": "Varón de 58 años, fumador, con dolor retroesternal opresivo de 90 minutos que no cede. ECG: supradesnivelación del ST de 3 mm en II, III y aVF. TA 112/70 mmHg. El centro no dispone de hemodinámica y el traslado para ICP primaria se estima en 150 minutos. No existen contraindicaciones para fibrinolisis. ¿Cuál es la estrategia de reperfusión más adecuada?",
+    "opciones": [
+      "Esperar a ICP primaria aunque el traslado supere las 2 horas",
+      "Solo ácido acetilsalicílico y traslado diferido a consulta",
+      "Fibrinolisis inmediata con tenecteplasa y doble antiagregación",
+      "Angio-TC coronaria urgente antes de cualquier tratamiento"
+    ],
+    "correcta": 2,
+    "explicacion": "Se trata de un SCACEST de menos de 12 horas de evolución. Si la ICP primaria no puede realizarse en menos de 120 minutos (y en las 2 primeras horas no se estima por debajo de 90 minutos), está indicada la fibrinolisis inmediata con un fibrinolítico fibrinoespecífico como tenecteplasa, asociada a doble antiagregación con ácido acetilsalicílico y clopidogrel y traslado posterior a centro con hemodinámica. Retrasar la reperfusión o administrar solo aspirina empeora el pronóstico.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 22 «Síndrome coronario agudo», Figura 22.3 y Tabla 22.8 (manejo del SCACEST y fibrinolisis)",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 6,
+    "area": "Cardiología y vascular",
+    "tema": "Cardiopatía isquémica: SCASEST de alto riesgo",
+    "enunciado": "Hombre de 72 años, diabético e hipertenso, acude por dolor torácico de 30 minutos. ECG: descenso de ST de 2 mm en V4-V6. Troponina ultrasensible elevada a las 3 horas. GRACE 150. TA 130/75 mmHg, sin insuficiencia cardiaca ni arritmias. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Alta con ácido acetilsalicílico y control ambulatorio",
+      "Coronariografía precoz en las primeras 24 horas",
+      "Fibrinolisis intravenosa inmediata",
+      "Ecocardiograma transtorácico ambulatorio en 4 semanas"
+    ],
+    "correcta": 1,
+    "explicacion": "El paciente presenta un síndrome coronario agudo sin elevación del ST de alto riesgo isquémico: cambios dinámicos del ST, elevación de troponina y GRACE mayor de 140. La estrategia recomendada es el ingreso en unidad coronaria y la coronariografía precoz en las primeras 24 horas. La fibrinolisis no está indicada en el SCASEST, y el alta o el estudio diferido no son adecuados en un paciente de alto riesgo.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 22 «Síndrome coronario agudo», Tabla 22.5 y Figura 22.2 (estratificación de riesgo del SCASEST)",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 7,
+    "area": "Cardiología y vascular",
+    "tema": "Valvulopatía mitral aguda: insuficiencia mitral por rotura de músculo papilar",
+    "enunciado": "Varón de 68 años con infarto inferior en evolución presenta disnea súbita y edema agudo de pulmón. Auscultación: soplo sistólico nuevo en foco mitral, irradiado a axila. TA 85/50 mmHg. Ecocardiograma urgente: insuficiencia mitral grave por rotura de músculo papilar con velo flail. ¿Cuál es el tratamiento más adecuado?",
+    "opciones": [
+      "Cirugía mitral urgente (reparación o sustitución valvular) con soporte hemodinámico",
+      "Tratamiento médico con vasodilatadores y observación",
+      "Fibrinolisis sistémica",
+      "Betabloqueante intravenoso"
+    ],
+    "correcta": 0,
+    "explicacion": "La insuficiencia mitral aguda grave por rotura de músculo papilar es una complicación mecánica del infarto y constituye una indicación de cirugía mitral urgente. El tratamiento médico con vasodilatadores, inotropos o balón de contrapulsación puede utilizarse como puente para estabilizar al paciente, pero no sustituye a la cirugía. La fibrinolisis y el betabloqueante intravenoso no tratan el defecto valvular y pueden empeorar la situación hemodinámica.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 28 «Valvulopatías agudas», apartado «Insuficiencia mitral aguda»",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 8,
+    "area": "Cardiología y vascular",
+    "tema": "Insuficiencia cardiaca con fracción de eyección reducida",
+    "enunciado": "Mujer de 62 años con insuficiencia cardiaca crónica sintomática, FEVI 30%, NYHA II, en tratamiento con sacubitrilo/valsartán, bisoprolol y espironolactona. TA 116/70 mmHg, FC 68 lpm, potasio 4,4 mEq/L, TFG 45 ml/min/1,73 m². ¿Qué fármaco añadirías para mejorar el pronóstico?",
+    "opciones": [
+      "Digoxina",
+      "Ivabradina",
+      "Amiodarona",
+      "Dapagliflozina 10 mg al día"
+    ],
+    "correcta": 3,
+    "explicacion": "En la insuficiencia cardiaca con fracción de eyección reducida, un inhibidor de SGLT2 como dapagliflozina 10 mg al día reduce la variable combinada de hospitalización por insuficiencia cardiaca y muerte cardiovascular, incluso en pacientes sin diabetes, y está autorizado para la insuficiencia cardiaca crónica sintomática. La digoxina solo aporta alivio sintomático en pacientes seleccionados; la ivabradina requiere ritmo sinusal con frecuencia cardiaca de al menos 75 lpm (aquí es 68) y la amiodarona no mejora el pronóstico.",
+    "fuente": "Ficha técnica FORXIGA 10 mg comprimidos recubiertos con película (dapagliflozina), AEMPS-CIMA, secciones 4.1 «Indicaciones terapéuticas», 4.2 «Posología» y 5.1 «Propiedades farmacodinámicas»",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html"
+  },
+  {
+    "id": 9,
+    "area": "Cardiología y vascular",
+    "tema": "Insuficiencia cardiaca aguda: edema agudo de pulmón",
+    "enunciado": "Mujer de 75 años con insuficiencia cardiaca hipertensiva acude por disnea súbita, ortopnea y crepitantes bilaterales. TA 190/110 mmHg, FC 115 lpm, SpO2 86% con mascarilla. Radiografía de tórax: congestión pulmonar y edema intersticial bilateral. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Betabloqueante intravenoso en bolo y circulación",
+      "Oxígeno, ventilación no invasiva si procede, nitrato intravenoso y furosemida intravenosa",
+      "Furosemida oral y observación domiciliaria",
+      "Morfina intravenosa como único tratamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "El edema agudo de pulmón cardiogénico con hipertensión arterial requiere medidas generales, oxigenoterapia, valorar ventilación no invasiva si existe trabajo respiratorio importante, diurético de asa intravenoso (furosemida) y vasodilatador intravenoso como nitroglicerina para reducir la congestión pulmonar. El betabloqueante intravenoso en bolo no está indicado en la fase aguda congestiva y la morfina no debe ser el tratamiento único; la observación domiciliaria no procede en una paciente hipoxémica.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 23 «Insuficiencia cardiaca. Edema agudo de pulmón», Figura 23.3 y apartado de tratamiento farmacológico",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 10,
+    "area": "Cardiología y vascular",
+    "tema": "Fibrilación auricular: anticoagulación oral",
+    "enunciado": "Varón de 78 años con fibrilación auricular no valvular paroxística, hipertensión arterial y diabetes mellitus. CHA2DS2-VASc 4, HAS-BLED 2. Función renal normal, peso 72 kg, sin contraindicación para anticoagulación. ¿Cuál es la opción antitrombótica más adecuada?",
+    "opciones": [
+      "Ácido acetilsalicílico 100 mg al día",
+      "Clopidogrel 75 mg al día",
+      "Apixabán 5 mg cada 12 horas",
+      "Enoxaparina 40 mg subcutáneos al día de forma indefinida"
+    ],
+    "correcta": 2,
+    "explicacion": "Con fibrilación auricular no valvular y CHA2DS2-VASc 4 está indicada la anticoagulación oral; los anticoagulantes orales directos son de elección frente a antiagregantes. Apixabán está autorizado a dosis de 5 mg cada 12 horas en la fibrilación auricular no valvular y solo debe reducirse a 2,5 mg cada 12 horas si concurren al menos dos de estos criterios: edad ≥80 años, peso ≤60 kg o creatinina ≥1,5 mg/dl. Este paciente no cumple criterios de reducción. El ácido acetilsalicílico y el clopidogrel no son anticoagulantes, y la enoxaparina indefinida no es una pauta estándar.",
+    "fuente": "Ficha técnica ELIQUIS 5 mg comprimidos recubiertos con película (apixabán), AEMPS-CIMA, secciones 4.1 «Indicaciones terapéuticas» y 4.2 «Posología»",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html"
+  },
+  {
+    "id": 11,
+    "area": "Cardiología y vascular",
+    "tema": "Hipertensión arterial: crisis hipertensiva",
+    "enunciado": "Mujer de 55 años con hipertensión arterial esencial mal controlada acude a consulta con TA 195/115 mmHg en dos determinaciones. No presenta cefalea intensa, alteración visual, dolor torácico, disnea ni focalidad neurológica; el ECG y la función renal no muestran alteraciones agudas. ¿Cuál es la conducta más adecuada?",
+    "opciones": [
+      "Derivación urgente a Urgencias para tratamiento con labetalol intravenoso",
+      "Administrar captopril sublingual y mantener en observación hospitalaria",
+      "Ingreso en unidad de cuidados intensivos para monitorización continua",
+      "Manejo ambulatorio, revisando adherencia, ajustando el tratamiento oral basal y control precoz de la TA"
+    ],
+    "correcta": 3,
+    "explicacion": "Se trata de una urgencia hipertensiva: cifras superiores a 180/120 mmHg sin evidencia de daño agudo en órganos diana. La conducta recomendada es el manejo ambulatorio, revisando la adherencia y ajustando o intensificando el tratamiento antihipertensivo oral, con control precoz. La derivación hospitalaria urgente o el ingreso en cuidados intensivos se reservan para las emergencias hipertensivas con daño de órgano diana; el tratamiento intravenoso (como labetalol) y el captopril sublingual no son la opción inicial en este contexto.",
+    "fuente": "Guía de Práctica Clínica para el Manejo de la Hipertensión Arterial en Atención Primaria (Ministerio de Sanidad, 2026), Guías de Práctica Clínica en el SNS, apartado 9 «Tratamiento de las crisis hipertensivas», recomendaciones 9.1 y 9.2",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/12/gpc_666_hta_ap_sescs_compl_doi.pdf"
+  },
+  {
+    "id": 12,
+    "area": "Cardiología y vascular",
+    "tema": "Síndrome aórtico agudo: disección aórtica",
+    "enunciado": "Varón de 64 años con hipertensión arterial acude por dolor torácico brusco desgarrador irradiado a región interescapular. TA 170/95 mmHg, asimetría de pulsos braquiales (derecho 110/70, izquierdo 150/90 mmHg). Radiografía de tórax: ensanchamiento mediastínico. ¿Cuál es la prueba diagnóstica de elección?",
+    "opciones": [
+      "Angio-TC de aorta",
+      "Ecocardiograma transtorácico",
+      "Radiografía de tórax en decúbito lateral",
+      "Gammagrafía de perfusión miocárdica"
+    ],
+    "correcta": 0,
+    "explicacion": "La clínica y la asimetría de pulsos sugieren un síndrome aórtico agudo. La angio-TC es la técnica de elección porque permite una adquisición rápida de toda la aorta, diferencia la disección del hematoma intramural y de la úlcera penetrante y valora la extensión y las complicaciones. El ecocardiograma transtorácico tiene limitaciones para explorar toda la aorta, la radiografía solo es sugestiva y la gammagrafía de perfusión miocárdica no estudia la aorta.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 30 «Síndrome aórtico agudo», apartado de pruebas complementarias",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 13,
+    "area": "Neumología",
+    "tema": "Función pulmonar: espirometría en EPOC",
+    "enunciado": "Varón de 62 años, fumador de 40 paquetes-año, con disnea de esfuerzo. Espirometría forzada en fase estable: FEV1/FVC 0,60 tras broncodilatador; FEV1 54% del predicho; prueba broncodilatadora negativa. ¿Cuál es la interpretación más adecuada?",
+    "opciones": [
+      "Patrón restrictivo, sugestivo de enfermedad intersticial",
+      "Espirometría normal, por lo que se descarta enfermedad pulmonar",
+      "Patrón obstructivo no reversible compatible con EPOC",
+      "Patrón mixto, sugestivo de insuficiencia cardiaca"
+    ],
+    "correcta": 2,
+    "explicacion": "La relación FEV1/FVC inferior a 0,70 tras broncodilatador, en un paciente sintomático y con tabaquismo, establece la obstrucción al flujo aéreo y confirma el diagnóstico de EPOC en fase estable. La prueba broncodilatadora negativa no excluye la EPOC y es frecuente en ella; no hay datos de restricción ni de patrón mixto. Una espirometría normal sería necesaria para descartar obstrucción, pero aquí ya está alterada.",
+    "fuente": "Enfermedad Pulmonar Obstructiva Crónica: Proceso Asistencial Integrado, 4.ª ed. (Servicio Andaluz de Salud, 2019), criterios 2.5 y 2.6 («Diagnóstico de EPOC mediante espirometría forzada con prueba broncodilatadora»)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/07/pa_1_pai_epoc_2019.pdf"
+  },
+  {
+    "id": 14,
+    "area": "Neumología",
+    "tema": "EPOC estable: tratamiento broncodilatador",
+    "enunciado": "Varón de 68 años con EPOC confirmado, disnea mMRC 3 y dos agudizaciones moderadas en el último año, ninguna con ingreso. Eosinófilos en sangre 180/µL; sin antecedentes de asma. ¿Cuál es el tratamiento inhalado inicial más adecuado?",
+    "opciones": [
+      "LABA más corticoide inhalado",
+      "LAMA más LABA",
+      "LAMA en monoterapia",
+      "SABA a demanda en monoterapia"
+    ],
+    "correcta": 1,
+    "explicacion": "El paciente pertenece al grupo de alto riesgo por exacerbaciones y presenta disnea importante (mMRC 3). En la EPOC estable, la doble broncodilatación con LAMA más LABA es el tratamiento inicial recomendado en este perfil porque reduce las exacerbaciones y mejora la disnea; la combinación con corticoide inhalado se reserva para exacerbaciones persistentes o para pacientes con asma o eosinofilia marcada. El SABA solo es de rescate y el LAMA en monoterapia es insuficiente con esta carga sintomática.",
+    "fuente": "Enfermedad Pulmonar Obstructiva Crónica: Proceso Asistencial Integrado, 4.ª ed. (Servicio Andaluz de Salud, 2019), apartado de tratamiento de la EPOC estable, criterios 3.39 y 3.40",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/07/pa_1_pai_epoc_2019.pdf"
+  },
+  {
+    "id": 15,
+    "area": "Neumología",
+    "tema": "Agudización grave de EPOC: oxigenoterapia y ventilación no invasiva",
+    "enunciado": "Varón de 70 años con EPOC conocida acude por aumento de disnea y del volumen de esputo. TA 125/75 mmHg, FR 28 rpm, SpO2 86%, uso de musculatura accesoria, sin somnolencia. Gasometría con FiO2 0,28: pH 7,33, PaCO2 52 mmHg, PaO2 58 mmHg. ¿Cuál es el manejo inicial más adecuado?",
+    "opciones": [
+      "Oxigenoterapia con objetivo de SpO2 88-92%, broncodilatadores nebulizados, corticoide sistémico y ventilación mecánica no invasiva",
+      "Oxigenoterapia sin control de objetivo, salbutamol nebulizado y alta domiciliaria",
+      "Sedación con benzodiacepinas y morfina intravenosa",
+      "Betabloqueante intravenoso y observación"
+    ],
+    "correcta": 0,
+    "explicacion": "Se trata de una agudización grave de EPOC con acidosis respiratoria hipercápnica (pH 7,33 y PaCO2 52 mmHg) y trabajo respiratorio aumentado. El manejo incluye oxigenoterapia con objetivo de SpO2 entre 88 y 92%, broncodilatadores nebulizados, corticoide sistémico precoz y ventilación mecánica no invasiva, que reduce la intubación y la mortalidad. El oxígeno sin objetivo puede empeorar la hipercapnia, la sedación y la morfina deprimen el centro respiratorio y el alta no procede.",
+    "fuente": "Enfermedad Pulmonar Obstructiva Crónica: Proceso Asistencial Integrado, 4.ª ed. (Servicio Andaluz de Salud, 2019), criterios 7.16-7.20 (oxigenoterapia y corticoide) y 7.29-7.30 (ventilación mecánica no invasiva)",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/07/pa_1_pai_epoc_2019.pdf"
+  },
+  {
+    "id": 16,
+    "area": "Neumología",
+    "tema": "Asma bronquial: diagnóstico con prueba broncodilatadora",
+    "enunciado": "Mujer de 28 años con episodios recurrentes de sibilancias nocturnas y disnea con el ejercicio. Espirometría basal: FEV1/FVC 0,68; tras salbutamol inhalado, el FEV1 aumenta 320 mL y un 18% respecto al basal. ¿Cuál es el diagnóstico más probable?",
+    "opciones": [
+      "EPOC",
+      "Bronquiectasias",
+      "Disfunción de cuerdas vocales",
+      "Asma bronquial"
+    ],
+    "correcta": 3,
+    "explicacion": "Los síntomas episódicos de sibilancias y disnea con el ejercicio, junto con una prueba broncodilatadora positiva (aumento del FEV1 ≥12% y ≥200 mL), confirman una obstrucción bronquial reversible compatible con asma. En la EPOC la obstrucción suele ser poco reversible y el paciente suele ser fumador de mayor edad; las bronquiectasias y la disfunción de cuerdas vocales no se confirman con este patrón de reversibilidad.",
+    "fuente": "Guía de Práctica Clínica sobre Asma (Osakidetza/Servicio Vasco de Salud, 2005), apartado 2.6.1 «Espirometría» y recomendaciones sobre la prueba broncodilatadora",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_384_Asma.pdf"
+  },
+  {
+    "id": 17,
+    "area": "Neumología",
+    "tema": "Crisis de asma: tratamiento inicial",
+    "enunciado": "Mujer de 25 años con asma acude por crisis de 6 horas. Habla con frases cortas, FR 28 rpm, FC 115 lpm, SpO2 91% con aire ambiente, sibilancias difusas y uso de musculatura accesoria. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Adenosina intravenosa en bolo y observación",
+      "Salbutamol nebulizado repetido, ipratropio nebulizado, corticoide sistémico y oxígeno",
+      "Sedación con benzodiacepinas y alta domiciliaria",
+      "Antiinflamatorio no esteroideo oral y seguimiento ambulatorio"
+    ],
+    "correcta": 1,
+    "explicacion": "La crisis es moderada-grave: frases cortas, taquipnea, uso de musculatura accesoria y saturación de oxígeno del 91%. El tratamiento incluye oxígeno para mantener saturación superior al 92%, beta2-agonista inhalado de acción corta a dosis altas y repetidas, bromuro de ipratropio nebulizado en crisis moderadas-graves y corticoide sistémico precoz durante 5-7 días. La sedación está contraindicada y la adenosina o los antiinflamatorios no esteroideos no son tratamiento de la crisis asmática.",
+    "fuente": "Guía de Práctica Clínica sobre Asma (Osakidetza/Servicio Vasco de Salud, 2005), apartado 6 «Crisis de asma», recomendaciones sobre oxígeno, beta2-agonistas, corticoides e ipratropio",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_384_Asma.pdf"
+  },
+  {
+    "id": 18,
+    "area": "Neumología",
+    "tema": "Derrame pleural: criterios de Light",
+    "enunciado": "Varón de 72 años con insuficiencia cardiaca crónica presenta derrame pleural bilateral de predominio derecho. Toracocentesis: proteínas en líquido pleural/proteínas séricas 0,35; LDH en líquido/LDH sérica 0,45; LDH en líquido pleural 140 U/L (límite superior de LDH sérica 250 U/L). ¿Qué tipo de derrame es más probable?",
+    "opciones": [
+      "Trasudado",
+      "Exudado",
+      "Quilotórax",
+      "Hemotórax"
+    ],
+    "correcta": 0,
+    "explicacion": "Según los criterios de Light, un líquido es exudado si cumple al menos uno de estos criterios: proteínas en líquido/proteínas séricas >0,5, LDH en líquido/LDH sérica >0,6 o LDH en líquido superior a dos tercios del límite superior sérico. Aquí los tres parámetros están por debajo de esos umbrales, por lo que se trata de un trasudado, compatible con la insuficiencia cardiaca. El quilotórax se sospecha por triglicéridos elevados y el hemotórax por hematocrito pleural superior al 50% del sérico.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 42 «Derrame pleural», apartado de diferenciación trasudado-exudado y criterios de Light",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 19,
+    "area": "Neumología",
+    "tema": "Neumotórax a tensión",
+    "enunciado": "Varón de 22 años, fumador, acude por dolor torácico derecho súbito y disnea. TA 80/50 mmHg, FC 125 lpm, cianosis, ingurgitación yugular y desviación traqueal a la izquierda. Auscultación: hipoventilación e hiperresonancia en hemitórax derecho. ¿Cuál es la actitud inmediata más adecuada?",
+    "opciones": [
+      "Solicitar TAC torácica urgente antes de tratar",
+      "Observación con oxígeno y radiografía seriada a las 24 horas",
+      "Descompresión inmediata con aguja en el 2.º espacio intercostal, línea medioclavicular, y posterior drenaje torácico",
+      "Toracocentesis evacuadora en el 5.º espacio intercostal, línea axilar media"
+    ],
+    "correcta": 2,
+    "explicacion": "La clínica es típica de neumotórax a tensión: hipotensión, ingurgitación yugular, desviación traqueal contralateral e hiperresonancia con hipoventilación. Es una urgencia vital de diagnóstico clínico, por lo que no debe demorarse el tratamiento esperando pruebas de imagen; se realiza descompresión inmediata con aguja en el segundo espacio intercostal línea medioclavicular y, después, drenaje torácico. La toracocentesis evacua líquido, no aire, y la observación solo se plantea en neumotórax pequeños y estables.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 41 «Neumotórax y neumomediastino», apartado «Neumotórax a tensión»",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 20,
+    "area": "Neumología",
+    "tema": "Tromboembolismo pulmonar de alto riesgo",
+    "enunciado": "Mujer de 68 años inmovilizada tras fractura de cadera presenta disnea súbita, dolor pleurítico y mareo. TA 78/48 mmHg, FC 124 lpm, SpO2 86% con mascarilla, ingurgitación yugular. ECG: taquicardia sinusal y ondas T negativas en V1-V4. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Solo heparina de bajo peso molecular y observación",
+      "Ácido acetilsalicílico y alta con control ambulatorio",
+      "Angio-TC programada para la semana siguiente",
+      "Trombolisis sistémica urgente y anticoagulación"
+    ],
+    "correcta": 3,
+    "explicacion": "La paciente presenta un tromboembolismo pulmonar de alto riesgo por hipotensión persistente e inestabilidad hemodinámica. En este escenario, además de la anticoagulación con heparina no fraccionada, está indicada la trombolisis sistémica urgente (por ejemplo, alteplasa), salvo contraindicación; la embolectomía se reserva para casos con fracaso o contraindicación. La heparina de bajo peso molecular aislada no es suficiente en el TEP de alto riesgo, el ácido acetilsalicílico no es tratamiento y no debe demorarse la reperfusión esperando una prueba programada.",
+    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 39 «Tromboembolismo pulmonar», Tabla 39.4 y apartado de tratamiento trombolítico",
+    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+  },
+  {
+    "id": 21,
+    "area": "Neumología",
+    "tema": "Enfermedad pulmonar intersticial: fibrosis pulmonar idiopática",
+    "enunciado": "Mujer de 67 años presenta disnea progresiva y tos seca de 8 meses. Auscultación: crepitantes tipo velcro bibasales y acropaquias. Espirometría: FVC 68%, FEV1/FVC 0,82, DLCO 45%. TACAR: panal de abejas subpleural y basal, con bronquiectasias por tracción. ¿Cuál es el tratamiento farmacológico más adecuado para enlentecer la progresión?",
+    "opciones": [
+      "Prednisona más azatioprina",
+      "Nintedanib",
+      "Salbutamol inhalado a demanda",
+      "Bosentán"
+    ],
+    "correcta": 1,
+    "explicacion": "El cuadro clínico, la restricción funcional con DLCO reducida y el patrón radiológico usual de fibrosis pulmonar (UIP) en la TACAR son compatibles con fibrosis pulmonar idiopática. Los antifibróticos, como nintedanib o pirfenidona, enlentecen el deterioro de la función pulmonar; nintedanib está autorizado en la fibrosis pulmonar idiopática a dosis de 150 mg cada 12 horas. La combinación de prednisona y azatioprina no se recomienda y puede aumentar la mortalidad; el salbutamol solo alivia síntomas y el bosentán está indicado en la hipertensión arterial pulmonar, no en la fibrosis pulmonar idiopática.",
+    "fuente": "Ficha técnica OFEV 150 mg cápsulas blandas (nintedanib), AEMPS-CIMA, secciones 4.1 «Indicaciones terapéuticas», 4.2 «Posología» y 5.1 «Propiedades farmacodinámicas»",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/114979004/FT_114979004.html"
+  }
+]
