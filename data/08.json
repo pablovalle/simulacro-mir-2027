@@ -1,0 +1,338 @@
+[
+  {
+    "id": 148,
+    "area": "Hematología",
+    "tema": "Anemia ferropénica",
+    "enunciado": "Mujer de 34 años con menorragia de 2 años de evolución. Hb 8,9 g/dL, VCM 74 fL, ferritina 6 µg/L y saturación de transferrina 7%. Recibió hierro oral durante 3 meses, pero lo suspendió por intolerancia gastrointestinal intensa. ¿Cuál es el tratamiento más adecuado?",
+    "opciones": [
+      "Duplicar la dosis de hierro oral y añadir vitamina C",
+      "Ácido fólico oral 5 mg al día",
+      "Carboximaltosa férrica intravenosa",
+      "Eritropoyetina subcutánea"
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro es una anemia ferropénica (Hb baja, VCM microcítico, ferritina y saturación de transferrina muy descendidas). El hierro oral es el tratamiento inicial, pero la intolerancia gastrointestinal documentada constituye una indicación de hierro intravenoso; la carboximaltosa férrica está indicada cuando el hierro oral es ineficaz o no puede utilizarse. Duplicar la dosis oral no resuelve la intolerancia, el ácido fólico no corrige el déficit de hierro y la eritropoyetina no es el tratamiento de primera línea.",
+    "fuente": "Ficha técnica de Ferinject 50 mg/ml dispersión inyectable y para perfusión (carboximaltosa férrica); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/69771/FT_69771.html"
+  },
+  {
+    "id": 149,
+    "area": "Hematología",
+    "tema": "Anemia megaloblástica",
+    "enunciado": "Varón de 68 años con gastrectomía total hace 8 años. Acude por astenia y parestesias en pies. Hb 9,2 g/dL, VCM 112 fL, LDH 620 U/L, bilirrubina indirecta 1,8 mg/dL, vitamina B12 85 pg/mL y folato normal. ¿Qué pauta inicial concuerda con la ficha técnica española de Optovite B12 para este paciente?",
+    "opciones": [
+      "Cianocobalamina intramuscular 1.000 µg/día durante una semana",
+      "Ácido fólico oral 5 mg/día durante 4 semanas y después mantenimiento",
+      "Cianocobalamina oral 1.000 µg/día durante 4 semanas y después mensual",
+      "Hierro oral 200 mg/día durante 3 meses y después control analítico"
+    ],
+    "correcta": 0,
+    "explicacion": "La gastrectomía total y el déficit de vitamina B12 explican la macrocitosis y las parestesias. La pauta de carga habitual de Optovite B12 es de 1.000 µg diarios por vía parenteral durante una semana, seguida de una dosis semanal durante 4–8 semanas y después mensual. La ficha excluye la vía oral en gastrectomizados. Ni el hierro ni el ácido fólico corrigen este déficit.",
+    "fuente": "Ficha técnica de Optovite B12 1.000 microgramos solución inyectable (cianocobalamina); secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/48877/FT_48877.html"
+  },
+  {
+    "id": 150,
+    "area": "Hematología",
+    "tema": "Anemia hemolítica autoinmune",
+    "enunciado": "Mujer de 45 años con astenia, ictericia y orinas oscuras de 3 semanas. Hb 7,6 g/dL, reticulocitos 9%, LDH 850 U/L, haptoglobina indetectable, bilirrubina indirecta 2,5 mg/dL y test de Coombs directo positivo para IgG y C3. ¿Cuál es el tratamiento inicial más indicado?",
+    "opciones": [
+      "Rituximab semanal durante 4 semanas",
+      "Esplenectomía laparoscópica programada",
+      "Ciclofosfamida en pulsos intravenosos",
+      "Prednisona 1 mg/kg/día por vía oral"
+    ],
+    "correcta": 3,
+    "explicacion": "La anemia hemolítica con test de Coombs directo positivo para IgG y C3 en una paciente con ictericia y reticulocitosis es una anemia hemolítica autoinmune de anticuerpos calientes. El tratamiento inicial son los glucocorticoides sistémicos (prednisona 1 mg/kg/día, equivalente a 30-90 mg/día según la ficha técnica). Rituximab, esplenectomía y ciclofosfamida se reservan para casos refractarios o intolerantes.",
+    "fuente": "Ficha técnica de prednisona cinfa 10 mg comprimidos; secciones 4.1 y 4.2",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/75649/FT_75649.html"
+  },
+  {
+    "id": 151,
+    "area": "Hematología",
+    "tema": "Púrpura trombocitopénica trombótica",
+    "enunciado": "Mujer de 35 años con petequias, cefalea y confusión. Hb 7,1 g/dL, plaquetas 12.000/µL, LDH 1.400 U/L, creatinina 1,3 mg/dL; frotis con esquistocitos y ADAMTS13 <5% con inhibidor positivo. ¿Cuál es el tratamiento de elección?",
+    "opciones": [
+      "Transfusión de plaquetas y observación clínica",
+      "Plasmaféresis, inmunosupresión y caplacizumab",
+      "Glucocorticoides a altas dosis en monoterapia",
+      "Caplacizumab subcutáneo diario en monoterapia"
+    ],
+    "correcta": 1,
+    "explicacion": "El cuadro es una púrpura trombocitopénica trombótica adquirida (esquistocitos, trombopenia grave, anemia hemolítica microangiopática y ADAMTS13 muy descendido con inhibidor). El tratamiento debe incluir plasmaféresis e inmunosupresión, y caplacizumab está indicado en el episodio agudo junto con ambas. La transfusión profiláctica de plaquetas puede empeorar la trombosis y ni los glucocorticoides ni caplacizumab en monoterapia son suficientes.",
+    "fuente": "Ficha técnica de Cablivi 10 mg polvo y disolvente para solución inyectable (caplacizumab); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1181305001/FT_1181305001.html"
+  },
+  {
+    "id": 152,
+    "area": "Hematología",
+    "tema": "Leucemia mieloide crónica",
+    "enunciado": "Varón de 52 años con astenia, esplenomegalia de 8 cm y leucocitosis de 85.000/µL con basofilia; el frotis muestra mielocitos y promielocitos. La citogenética demuestra t(9;22) y el transcrito BCR-ABL1 p210. ¿Qué tratamiento dirigido está indicado?",
+    "opciones": [
+      "Rituximab",
+      "Venetoclax",
+      "Imatinib",
+      "Osimertinib"
+    ],
+    "correcta": 2,
+    "explicacion": "La leucocitosis con basofilia, esplenomegalia y t(9;22) con transcrito BCR-ABL1 p210 confirma una leucemia mieloide crónica en fase crónica. Imatinib es un inhibidor de la tirosina quinasa BCR-ABL indicado en la LMC Ph+ de nuevo diagnóstico cuando no se plantea trasplante como primera línea. Rituximab, venetoclax y osimertinib actúan sobre dianas distintas (CD20, BCL-2 y EGFR).",
+    "fuente": "Ficha técnica de Glivec 400 mg comprimidos recubiertos con película (imatinib); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/01198010/FT_01198010.html"
+  },
+  {
+    "id": 153,
+    "area": "Hematología",
+    "tema": "Leucemia linfocítica crónica",
+    "enunciado": "Mujer de 72 años con leucemia linfocítica crónica diagnosticada hace 6 años. Ha recibido FCR y posteriormente ibrutinib; ahora presenta progresión ganglionar. El estudio citogenético muestra deleción 17p y mutación de TP53, y no es candidata a trasplante. ¿Qué fármaco está indicado?",
+    "opciones": [
+      "Imatinib",
+      "Osimertinib",
+      "Trastuzumab",
+      "Venetoclax"
+    ],
+    "correcta": 3,
+    "explicacion": "La paciente tiene una leucemia linfocítica crónica con deleción 17p y mutación de TP53, marcadores de alto riesgo, y ha fracasado a inmunoquimioterapia y a un inhibidor de la vía del receptor de antígenos B. Venetoclax en monoterapia está indicado en la LLC con deleción 17p o mutación de TP53 cuando el paciente no es apto o ha fallado a un inhibidor de la vía BCR. Imatinib, osimertinib y trastuzumab no son tratamientos de la LLC.",
+    "fuente": "Ficha técnica de Venclyxto 100 mg comprimidos recubiertos con película (venetoclax); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html"
+  },
+  {
+    "id": 154,
+    "area": "Hematología",
+    "tema": "Terapia CAR-T y síndrome de liberación de citoquinas",
+    "enunciado": "Varón de 60 años con linfoma B difuso de células grandes recidivado a los 8 meses de completar R-CHOP. Se decide infusión de axicabtagene ciloleucel. Al quinto día presenta fiebre de 39,5 °C, hipotensión que precisa noradrenalina e hipoxia; se descarta infección. ¿Qué tratamiento debe administrarse de forma prioritaria?",
+    "opciones": [
+      "Tocilizumab",
+      "Infliximab",
+      "Rituximab",
+      "Ciclosporina"
+    ],
+    "correcta": 0,
+    "explicacion": "El paciente presenta un síndrome de liberación de citoquinas tras la infusión de células CAR-T, con fiebre, hipotensión e hipoxia. Tocilizumab, antagonista del receptor de IL-6, es el tratamiento dirigido que debe estar disponible antes de la perfusión y se emplea en el síndrome de liberación de citoquinas; no se recomienda infliximab ni otros antagonistas del TNF. Rituximab y ciclosporina no son el tratamiento de elección de esta complicación.",
+    "fuente": "Ficha técnica de Yescarta 0,4-2 x 10^8 células dispersión para perfusión (axicabtagene ciloleucel); sección 4.4 Síndrome de liberación de citoquinas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1181299001/FT_1181299001.html"
+  },
+  {
+    "id": 155,
+    "area": "Hematología",
+    "tema": "Reversión de anticoagulantes orales directos",
+    "enunciado": "Varón de 78 años con fibrilación auricular en tratamiento con dabigatrán. Ingresa por hemorragia digestiva alta masiva e inestabilidad hemodinámica; la última dosis fue hace 6 horas y el aclaramiento de creatinina es 42 mL/min. ¿Qué agente específico está indicado?",
+    "opciones": [
+      "Vitamina K intravenosa a dosis altas",
+      "Idarucizumab intravenoso, 5 g en total",
+      "Concentrado de complejo protrombínico",
+      "Protamina intravenosa en perfusión"
+    ],
+    "correcta": 1,
+    "explicacion": "La hemorragia potencialmente mortal en un paciente anticoagulado con dabigatrán requiere reversión rápida y específica. Idarucizumab es un fragmento de anticuerpo que se une a dabigatrán y está indicado en hemorragias no controladas o potencialmente mortales. La vitamina K no revierte los anticoagulantes orales directos, el complejo protrombínico es una medida hemostática inespecífica y la protamina revierte heparinas.",
+    "fuente": "Ficha técnica de Praxbind 2,5 g/50 ml solución inyectable y para perfusión (idarucizumab); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1151056001/FT_1151056001.html"
+  },
+  {
+    "id": 156,
+    "area": "Oncología",
+    "tema": "Cáncer de pulmón no microcítico con mutación de EGFR",
+    "enunciado": "Mujer de 62 años, no fumadora, con adenocarcinoma pulmonar metastásico. El estudio molecular muestra deleción del exón 19 de EGFR y PD-L1 del 30%. ¿Cuál de las siguientes opciones es una terapia dirigida autorizada en primera línea para esta alteración molecular?",
+    "opciones": [
+      "Pembrolizumab en monoterapia",
+      "Cetuximab asociado a FOLFOX",
+      "Osimertinib en monoterapia",
+      "Trastuzumab más pertuzumab"
+    ],
+    "correcta": 2,
+    "explicacion": "El adenocarcinoma pulmonar con deleción del exón 19 de EGFR es candidato a osimertinib en primera línea. Osimertinib está indicado en el CPNM localmente avanzado o metastásico con mutaciones activadoras de EGFR. Pembrolizumab en monoterapia no está indicado cuando existen mutaciones de EGFR o ALK, y cetuximab y trastuzumab no son tratamientos del CPNM con esta alteración.",
+    "fuente": "Ficha técnica de Tagrisso 40 mg comprimidos recubiertos con película (osimertinib); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1161086001/FT_1161086001.html"
+  },
+  {
+    "id": 157,
+    "area": "Oncología",
+    "tema": "Cáncer colorrectal metastásico RAS nativo",
+    "enunciado": "Varón de 65 años con adenocarcinoma de colon izquierdo metastásico. El tumor expresa EGFR, presenta KRAS y NRAS nativos, es HER2 negativo y tiene microsatélites estables. ¿Qué terapia dirigida de las siguientes puede asociarse a FOLFOX en primera línea?",
+    "opciones": [
+      "Trastuzumab",
+      "Osimertinib",
+      "Trametinib",
+      "Cetuximab"
+    ],
+    "correcta": 3,
+    "explicacion": "El cáncer colorrectal metastásico con KRAS y NRAS nativos y expresión de EGFR es candidato a cetuximab. Cetuximab está indicado en combinación con FOLFOX en primera línea del cáncer colorrectal metastásico con RAS nativo. Trastuzumab se usa en tumores HER2 positivos, osimertinib en CPNM con EGFR mutado y los inhibidores de BRAF/MEK en melanoma BRAF V600.",
+    "fuente": "Ficha técnica de Erbitux 5 mg/ml solución para perfusión (cetuximab); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html"
+  },
+  {
+    "id": 158,
+    "area": "Oncología",
+    "tema": "Melanoma avanzado con mutación BRAF V600",
+    "enunciado": "Mujer de 55 años con melanoma cutáneo metastásico, BRAF V600E positivo, ECOG 1 y sin metástasis cerebrales sintomáticas. ¿Cuál es el tratamiento dirigido de elección?",
+    "opciones": [
+      "Dabrafenib más trametinib",
+      "Osimertinib en monoterapia",
+      "Cetuximab más quimioterapia",
+      "Trastuzumab en monoterapia"
+    ],
+    "correcta": 0,
+    "explicacion": "El melanoma metastásico con mutación BRAF V600 es candidato a terapia dirigida con dabrafenib (inhibidor BRAF) más trametinib (inhibidor MEK). Osimertinib, cetuximab y trastuzumab actúan sobre EGFR en cáncer de pulmón, EGFR en cáncer colorrectal y HER2, respectivamente, y no están indicados en melanoma BRAF V600.",
+    "fuente": "Ficha técnica de Tafinlar 50 mg cápsulas duras (dabrafenib); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/113865001/FT_113865001.html"
+  },
+  {
+    "id": 159,
+    "area": "Oncología",
+    "tema": "Cáncer de mama HER2 positivo con enfermedad residual",
+    "enunciado": "Mujer de 48 años con cáncer de mama HER2 positivo en estadio III. Recibió quimioterapia neoadyuvante con taxano y trastuzumab; la cirugía demuestra enfermedad residual invasiva en mama y ganglios. ¿Qué tratamiento adyuvante está indicado?",
+    "opciones": [
+      "Mantener solo trastuzumab durante 1 año",
+      "Trastuzumab emtansina (T-DM1) adyuvante",
+      "Osimertinib adyuvante durante 1 año",
+      "Tamoxifeno en monoterapia adyuvante"
+    ],
+    "correcta": 1,
+    "explicacion": "Tras quimioterapia neoadyuvante con taxano y anti-HER2, la presencia de enfermedad residual invasiva en mama o ganglios en un cáncer de mama HER2 positivo indica tratamiento adyuvante con trastuzumab emtansina (T-DM1). Mantener solo trastuzumab no es suficiente en este escenario de alto riesgo; osimertinib y tamoxifeno en monoterapia no son tratamientos adyuvantes dirigidos frente a HER2.",
+    "fuente": "Ficha técnica de Kadcyla 160 mg polvo para concentrado para solución para perfusión (trastuzumab emtansina); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/113885002/FT_113885002.html"
+  },
+  {
+    "id": 160,
+    "area": "Oncología",
+    "tema": "Toxicidad inmunorrelacionada por inhibidores de puntos de control",
+    "enunciado": "Varón de 66 años con melanoma avanzado en tratamiento con nivolumab en monoterapia. A las 10 semanas presenta diarrea de 10 deposiciones más al día de lo habitual con dolor abdominal; la TC muestra engrosamiento colónico y se descarta una causa infecciosa. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Continuar nivolumab y añadir loperamida oral",
+      "Añadir infliximab sin suspender nivolumab",
+      "Iniciar antibióticos y mantener nivolumab",
+      "Interrumpir nivolumab e iniciar corticoides sistémicos"
+    ],
+    "correcta": 3,
+    "explicacion": "El paciente presenta una colitis inmunorrelacionada grave por nivolumab. Ante diarrea o colitis de grado 3 en monoterapia debe interrumpirse temporalmente el tratamiento y administrar corticosteroides sistémicos (metilprednisolona 1-2 mg/kg/día o equivalente); si no responde, se considera inmunosupresión no esteroidea. Continuar el tratamiento, añadir loperamida o iniciar infliximab sin suspender no es la actitud inicial adecuada.",
+    "fuente": "Ficha técnica de Opdivo 300 mg solución inyectable (nivolumab); sección 4.4 Colitis inmunorrelacionada",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1151014006/FT_1151014006.html"
+  },
+  {
+    "id": 161,
+    "area": "Oncología",
+    "tema": "Síndrome de lisis tumoral",
+    "enunciado": "Varón de 60 años con linfoma de Burkitt y adenopatías voluminosas inicia quimioterapia. Analítica previa: ácido úrico 11,2 mg/dL, potasio 5,3 mEq/L, fosfato 5,8 mg/dL, creatinina 1,6 mg/dL y G6PD normal. ¿Qué tratamiento está indicado?",
+    "opciones": [
+      "Alopurinol oral en monoterapia",
+      "Hidratación intravenosa exclusivamente",
+      "Rasburicasa intravenosa precoz",
+      "Bicarbonato sódico intravenoso aislado"
+    ],
+    "correcta": 2,
+    "explicacion": "El linfoma de Burkitt con gran carga tumoral y ácido úrico de 11,2 mg/dL al inicio de la quimioterapia presenta alto riesgo de síndrome de lisis tumoral. Rasburicasa está indicado en el tratamiento y profilaxis de la hiperuricemia aguda para prevenir la insuficiencia renal en neoplasias hematológicas con alto riesgo de lisis; reduce rápidamente el ácido úrico. Alopurinol es más lento y no es el fármaco de elección en esta situación; la hidratación o el bicarbonato aislados no controlan la hiperuricemia.",
+    "fuente": "Ficha técnica de Fasturtec 1,5 mg/ml polvo y disolvente para concentrado para solución para perfusión (rasburicasa); secciones 4.1 y 4.3",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/00170001/FT_00170001.html"
+  },
+  {
+    "id": 162,
+    "area": "Oncología",
+    "tema": "Cáncer de pulmón no microcítico ALK positivo",
+    "enunciado": "Mujer de 50 años, no fumadora, con adenocarcinoma pulmonar avanzado y metástasis cerebrales asintomáticas. El tumor muestra reordenamiento ALK (EML4-ALK). ¿Cuál de las siguientes opciones es una terapia dirigida autorizada en primera línea para esta alteración molecular?",
+    "opciones": [
+      "Alectinib por vía oral",
+      "Osimertinib por vía oral",
+      "Pembrolizumab en monoterapia",
+      "Cetuximab intravenoso"
+    ],
+    "correcta": 0,
+    "explicacion": "El adenocarcinoma pulmonar avanzado con reordenamiento ALK es candidato a alectinib en primera línea. Alectinib está indicado en el CPNM avanzado ALK positivo, incluyendo pacientes con metástasis cerebrales. Osimertinib se dirige a EGFR, pembrolizumab no es el tratamiento dirigido inicial en ALK positivo y cetuximab no está indicado en este tumor.",
+    "fuente": "Ficha técnica de Alecensa 150 mg cápsulas duras (alectinib); sección 4.1 Indicaciones terapéuticas",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1161169001/FT_1161169001.html"
+  },
+  {
+    "id": 163,
+    "area": "Genética y anatomía patológica",
+    "tema": "Determinación de HER2 en cáncer gástrico",
+    "enunciado": "Varón de 60 años con adenocarcinoma gástrico metastásico. La inmunohistoquímica para HER2 es 2+ y la hibridación in situ muestra amplificación (ratio HER2/CEP17 de 3,2). ¿Qué interpretación y tratamiento son correctos?",
+    "opciones": [
+      "HER2 negativo; quimioterapia sin anti-HER2",
+      "HER2 positivo; trastuzumab con 5-FU y cisplatino",
+      "HER2 positivo; trastuzumab deruxtecán",
+      "HER2 positivo; pembrolizumab en monoterapia"
+    ],
+    "correcta": 1,
+    "explicacion": "En el cáncer gástrico, HER2 positivo se define por inmunohistoquímica 3+ o por inmunohistoquímica 2+ confirmada por hibridación in situ positiva. Este tumor es HER2 positivo y trastuzumab está indicado en primera línea junto con capecitabina o 5-fluorouracilo y cisplatino. Trastuzumab deruxtecán está indicado tras una pauta previa con trastuzumab, no en primera línea, y pembrolizumab en monoterapia no es el tratamiento anti-HER2.",
+    "fuente": "Ficha técnica de Herceptin 150 mg polvo para concentrado para solución para perfusión (trastuzumab); sección 4.1 (cáncer gástrico metastásico)",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html"
+  },
+  {
+    "id": 164,
+    "area": "Genética y anatomía patológica",
+    "tema": "Cáncer de ovario hereditario por BRCA1",
+    "enunciado": "Mujer de 58 años con carcinoma seroso de alto grado de ovario FIGO III. Tras cirugía y primera línea de quimioterapia con platino presenta respuesta completa. Se detecta una mutación germinal deletérea en BRCA1. ¿Cuál es el tratamiento de mantenimiento indicado?",
+    "opciones": [
+      "Pembrolizumab de mantenimiento",
+      "Trastuzumab de mantenimiento",
+      "Imatinib de mantenimiento",
+      "Olaparib de mantenimiento"
+    ],
+    "correcta": 3,
+    "explicacion": "El carcinoma de ovario seroso de alto grado FIGO III con mutación germinal de BRCA1 en respuesta completa tras una primera línea con platino es candidato a mantenimiento con olaparib. Olaparib está indicado como monoterapia de mantenimiento en pacientes con cáncer de ovario epitelial de alto grado avanzado con mutación BRCA1/2 germinal y/o somática en respuesta a platino. Pembrolizumab, trastuzumab e imatinib no están indicados en este contexto.",
+    "fuente": "Ficha técnica de Lynparza 150 mg comprimidos recubiertos con película (olaparib); sección 4.1 Cáncer de ovario",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/114959004/FT_114959004.html"
+  },
+  {
+    "id": 165,
+    "area": "Genética y anatomía patológica",
+    "tema": "Cáncer colorrectal con deficiencia de MMR/MSI-H",
+    "enunciado": "Mujer de 68 años con adenocarcinoma de colon derecho metastásico. La inmunohistoquímica muestra pérdida de MLH1 y PMS2 y el tumor es MSI-H. No ha recibido tratamiento sistémico previo. ¿Cuál es el tratamiento de primera línea más adecuado?",
+    "opciones": [
+      "Pembrolizumab en monoterapia",
+      "Cetuximab más FOLFOX",
+      "Trastuzumab más pertuzumab",
+      "Dabrafenib y trametinib"
+    ],
+    "correcta": 0,
+    "explicacion": "El adenocarcinoma de colon derecho con pérdida de MLH1/PMS2 y MSI-H es un tumor con deficiencia de la reparación de apareamientos erróneos, propio del síndrome de Lynch o de formas esporádicas. En cáncer colorrectal metastásico MSI-H/dMMR no tratado previamente, pembrolizumab en monoterapia está indicado en primera línea. Cetuximab precisa RAS nativo, trastuzumab más pertuzumab se usa en HER2 positivo y dabrafenib más trametinib en BRAF V600.",
+    "fuente": "Ficha técnica de Keytruda 25 mg/ml concentrado para solución para perfusión (pembrolizumab); sección 4.1 (cáncer colorrectal con MSI-H o dMMR)",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/1151024002/FT_1151024002.html"
+  },
+  {
+    "id": 166,
+    "area": "Cuidados paliativos",
+    "tema": "Dolor irruptivo y dosis de rescate de morfina",
+    "enunciado": "Paciente de 62 años en situación de últimos días por cáncer de próstata metastásico, con dolor óseo controlado con morfina oral 60 mg al día en pauta fija. Presenta cada día 3 episodios de dolor intenso que ceden en unos 30 minutos. Si se elige como rescate la sexta parte de la dosis diaria, ¿cuántos miligramos de morfina oral de liberación inmediata corresponden a cada rescate?",
+    "opciones": [
+      "5 mg",
+      "10 mg",
+      "30 mg",
+      "60 mg"
+    ],
+    "correcta": 1,
+    "explicacion": "Para calcular un rescate de una sexta parte, se divide la dosis oral diaria entre seis. En este paciente, 60 mg ÷ 6 = 10 mg por rescate. Se emplea morfina de liberación inmediata y se reevalúan el alivio, la tolerancia y la necesidad de ajustar la pauta basal.",
+    "fuente": "Guía de Práctica Clínica sobre atención paliativa al adulto en situación de últimos días (Guías de Práctica Clínica en el SNS; Ministerio de Sanidad-Avalia-t, 2021); sección 7.2 Dolor y anexo 4",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/01/gpc_612_atencion_paliativa_avaliat_compl_.pdf"
+  },
+  {
+    "id": 167,
+    "area": "Cuidados paliativos",
+    "tema": "Disnea en la situación de últimos días",
+    "enunciado": "Mujer de 70 años en situación de últimos días por cáncer de pulmón avanzado que presenta disnea persistente. Se han aplicado medidas no farmacológicas y tratamiento de causas reversibles sin alivio suficiente; la SatO2 es 95% con aire ambiente. Según la guía del SNS para la situación de últimos días, ¿qué medida procede probar a continuación?",
+    "opciones": [
+      "Benzodiazepina en monoterapia",
+      "Oxígeno solo si la saturación es inferior al 90%",
+      "Probar oxígeno independientemente de la hipoxemia",
+      "Diurético intravenoso de forma rutinaria"
+    ],
+    "correcta": 2,
+    "explicacion": "La guía del SNS recomienda ofrecer una prueba de oxigenoterapia si las medidas no farmacológicas no han aliviado la disnea, aunque no haya hipoxemia. Se mantiene solo si se percibe beneficio. Si persiste el malestar, se valora tratamiento sintomático adicional. Un diurético requiere una causa que lo justifique, como congestión pulmonar.",
+    "fuente": "Guía de Práctica Clínica sobre atención paliativa al adulto en situación de últimos días (Guías de Práctica Clínica en el SNS; Ministerio de Sanidad-Avalia-t, 2021); sección 7.3 Disnea",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/01/gpc_612_atencion_paliativa_avaliat_compl_.pdf"
+  },
+  {
+    "id": 168,
+    "area": "Cuidados paliativos",
+    "tema": "Delirium en la situación de últimos días",
+    "enunciado": "Varón de 74 años con cáncer avanzado en situación de últimos días. Presenta delirium con alucinaciones y agitación que le ocasionan gran sufrimiento. Pese a corregir la retención urinaria y aplicar medidas ambientales, persiste la agitación. No tiene parkinsonismo ni prolongación del QT. Antes de plantear sedación paliativa, ¿qué fármaco de los siguientes corresponde al grupo que recomienda considerar inicialmente la guía del SNS para controlar el delirium?",
+    "opciones": [
+      "Haloperidol",
+      "Midazolam",
+      "Morfina",
+      "Dexametasona"
+    ],
+    "correcta": 0,
+    "explicacion": "Tras valorar y tratar las causas reversibles y aplicar medidas de apoyo, la guía propone considerar un antipsicótico clásico, como haloperidol. Si no hay respuesta, se puede valorar asociar una benzodiacepina. Morfina y dexametasona no son antipsicóticos. El objetivo en este caso es aliviar los síntomas del delirium.",
+    "fuente": "Guía de Práctica Clínica sobre atención paliativa al adulto en situación de últimos días (Guías de Práctica Clínica en el SNS; Ministerio de Sanidad-Avalia-t, 2021); sección 7.5 Ansiedad y delirium",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/01/gpc_612_atencion_paliativa_avaliat_compl_.pdf"
+  }
+]

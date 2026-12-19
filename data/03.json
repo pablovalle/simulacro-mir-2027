@@ -1,0 +1,338 @@
+[
+  {
+    "id": 43,
+    "area": "Neurología",
+    "tema": "Ictus isquémico agudo: manejo de la presión arterial",
+    "enunciado": "Varón de 70 años, hipertenso, acude a urgencias 6 horas después del inicio de una hemiparesia izquierda estable y desviación de la comisura bucal. El NIHSS es 6 y la tomografía computarizada craneal no muestra hemorragia. Su presión arterial es 172/96 mmHg y no es candidato a terapia de reperfusión. ¿Cuál es la actitud más adecuada respecto a la presión arterial?",
+    "opciones": [
+      "Iniciar labetalol intravenoso para descenderla por debajo de 140/90 mmHg",
+      "Suspender definitivamente su tratamiento antihipertensivo domiciliario",
+      "Administrar un bolo de nitroprusiato para alcanzar cifras inferiores a 180/105 mmHg",
+      "Mantenerla sin descenso farmacológico rutinario, salvo que supere 220/120 mmHg o vaya a recibir tratamiento de reperfusión"
+    ],
+    "correcta": 3,
+    "explicacion": "En el ictus isquémico agudo no se recomienda descender de forma rutinaria la presión arterial, ya que la hipertensión puede mantener la perfusión de la penumbra. Solo se actúa si supera 220/120 mmHg o si el paciente va a recibir tratamiento de reperfusión, en cuyo caso suele exigirse una cifra inferior a 180/105 mmHg antes de la fibrinólisis. Este paciente no es candidato a reperfusión y su presión no alcanza el umbral de 220/120 mmHg, por lo que debe mantenerse la actitud expectante y evitarse descensos innecesarios o la suspensión arbitraria de su tratamiento domiciliario.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Enfermedad cerebrovascular: AIT, ictus (medidas terapéuticas durante las primeras 24 horas)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/enfermedad-cerebrovascular-ait-ictus/"
+  },
+  {
+    "id": 44,
+    "area": "Neurología",
+    "tema": "Prevención secundaria del ictus cardioembólico",
+    "enunciado": "Una mujer de 74 años sufre un ictus isquémico en territorio de la arteria cerebral media izquierda. El estudio etiológico documenta fibrilación auricular no valvular y no tiene contraindicación para anticoagulación oral. ¿Cuál es el tratamiento antitrombótico de elección para la prevención secundaria?",
+    "opciones": [
+      "Apixabán",
+      "Ácido acetilsalicílico a dosis altas de forma indefinida",
+      "Warfarina con control estricto de INR",
+      "Doble antiagregación con aspirina y clopidogrel durante 12 meses"
+    ],
+    "correcta": 0,
+    "explicacion": "La fibrilación auricular no valvular es una causa cardioembólica de ictus y la anticoagulación oral está indicada para la prevención secundaria; los antiagregantes plaquetarios no sustituyen a la anticoagulación en esta situación. La guía española recomienda utilizar un anticoagulante oral directo, como apixabán, frente a warfarina por su mejor perfil de eficacia y seguridad, con menor riesgo de hemorragia grave y sin necesidad de monitorización del INR. La doble antiagregación no está indicada en el ictus cardioembólico por fibrilación auricular.",
+    "fuente": "Guía de Práctica Clínica sobre prevención secundaria de ictus. Actualización (Ministerio de Sanidad, 2023), recomendaciones sobre fibrilación auricular no valvular",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2023/10/gpc_625_prevencion_secundaria_ictus_aetsa_compl.pdf"
+  },
+  {
+    "id": 45,
+    "area": "Neurología",
+    "tema": "Localización neurológica: herniación uncal",
+    "enunciado": "Un varón de 62 años con hemorragia intracerebral derecha en expansión presenta deterioro progresivo del nivel de conciencia. En la exploración destaca midriasis derecha arreactiva a la luz y hemiparesia izquierda. ¿Qué localización fisiopatológica explica mejor estos hallazgos?",
+    "opciones": [
+      "Herniación uncal izquierda con compresión del nervio oculomotor izquierdo",
+      "Herniación uncal derecha con compresión del nervio oculomotor derecho",
+      "Lesión protuberancial con afectación bilateral de las vías pupilares",
+      "Encefalopatía metabólica con disfunción simétrica del tronco"
+    ],
+    "correcta": 1,
+    "explicacion": "La midriasis unilateral arreactiva a la luz indica compresión del nervio oculomotor del mismo lado, típica de la herniación uncal o de un aneurisma de la arteria comunicante posterior. En una hemorragia intracerebral derecha en expansión, la herniación uncal derecha comprime el III par derecho y el pedúnculo cerebral, causando la hemiparesia contralateral izquierda. Una lesión protuberancial produce miosis bilateral reactiva y una encefalopatía metabólica suele cursar con pupilas simétricas.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Alteraciones del nivel de conciencia. Coma (examen de pupilas)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/alteraciones-del-nivel-de-conciencia-coma/"
+  },
+  {
+    "id": 46,
+    "area": "Neurología",
+    "tema": "Cefalea y neuralgia del trigémino",
+    "enunciado": "Un varón de 55 años presenta desde hace dos meses episodios paroxísticos de dolor facial derecho en mandíbula, como una descarga eléctrica de segundos de duración, desencadenados al afeitarse o cepillarse los dientes. La exploración neurológica es normal. ¿Cuál es el tratamiento inicial más adecuado?",
+    "opciones": [
+      "Ibuprofeno oral",
+      "Sumatriptán oral",
+      "Carbamazepina oral",
+      "Pregabalina oral"
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro es típico de neuralgia esencial del trigémino: dolor paroxístico, breve, lancinante, en el territorio de una rama del trigémino y desencadenado por estímulos inocuos, con exploración neurológica normal. El fármaco de elección es la carbamazepina, autorizada para la neuralgia esencial del trigémino; se inicia a dosis baja y se aumenta progresivamente según la respuesta. Los AINE no son eficaces para esta neuralgia, los triptanes están indicados en la migraña y la pregabalina no es el tratamiento de primera elección de la neuralgia del trigémino.",
+    "fuente": "Ficha técnica de Carbamazepina Normon 200 mg comprimidos EFG (CIMA AEMPS), secciones 4.1 Indicaciones terapéuticas y 4.2 Posología",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/62620/FT_62620.html"
+  },
+  {
+    "id": 47,
+    "area": "Neurología",
+    "tema": "Epilepsia: clasificación de crisis",
+    "enunciado": "Un varón de 28 años presenta episodios de 1-2 minutos en los que se queda con la mirada fija, deja de responder, realiza movimientos automáticos con las manos y después queda confuso unos minutos; no recuerda el episodio. ¿Qué tipo de crisis epiléptica describe mejor el cuadro?",
+    "opciones": [
+      "Crisis de ausencia típica",
+      "Crisis mioclónica",
+      "Crisis tónico-clónica generalizada",
+      "Crisis focal con deterioro de la consciencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Se trata de una crisis focal con deterioro de la consciencia: comienza de forma focal, el paciente queda desconectado del entorno, aparecen automatismos y hay confusión postictal. Las crisis de ausencia típicas duran segundos, no suelen asociar automatismos ni confusión postictal y son excepcionales en el adulto. Las crisis mioclónicas son sacudidas breves y las tónico-clónicas generalizadas presentan fase tónica y clónica con pérdida de consciencia desde el inicio.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Crisis comicial (clasificación de la crisis según su tipo)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/crisis-comicial/"
+  },
+  {
+    "id": 48,
+    "area": "Neurología",
+    "tema": "Epilepsia: teratogenicidad del ácido valproico",
+    "enunciado": "Una mujer de 20 años con epilepsia generalizada idiopática está libre de crisis con ácido valproico y desea quedarse embarazada en el próximo año. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Derivarla a Neurología para planificar el cambio a otro antiepiléptico eficaz antes de la concepción",
+      "Mantener el valproico a la menor dosis eficaz y añadir ácido fólico preconcepcional",
+      "Mantener el valproico hasta el embarazo y reducir la dosis a la mitad cuando se confirme",
+      "Asociar un anticonceptivo oral eficaz y mantener el valproico hasta que desee concebir"
+    ],
+    "correcta": 0,
+    "explicacion": "El ácido valproico tiene un alto riesgo teratogénico y está contraindicado en el embarazo salvo que no exista alternativa adecuada; en mujeres en edad fértil solo puede utilizarse si se cumplen las condiciones del Plan de Prevención de Embarazos y si otros tratamientos no son eficaces o tolerados. Ante un deseo de embarazo, la ficha técnica indica reevaluar el tratamiento por un especialista y, para la indicación de epilepsia, hacer todos los esfuerzos posibles por cambiar a una alternativa eficaz antes de la concepción. Añadir ácido fólico o reducir la dosis no elimina el riesgo teratogénico.",
+    "fuente": "Ficha técnica de Ácido Valproico Aurovitas 300 mg comprimidos de liberación prolongada EFG (CIMA AEMPS), secciones 4.3, 4.4 y 4.6",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/84517/FT_84517.html"
+  },
+  {
+    "id": 49,
+    "area": "Neurología",
+    "tema": "Trastornos del movimiento: distonía aguda farmacológica",
+    "enunciado": "Una mujer de 24 años acude 12 horas después de iniciar metoclopramida por náuseas con tortícolis dolorosa, protrusión de la lengua y crisis oculógiras. Está consciente, sin fiebre y con fuerza conservada. ¿Cuál es la actitud inicial más adecuada?",
+    "opciones": [
+      "Observación sin tratamiento y retirada de la metoclopramida",
+      "Iniciar haloperidol intramuscular",
+      "Iniciar levodopa/carbidopa oral",
+      "Retirar la metoclopramida y administrar biperideno intramuscular"
+    ],
+    "correcta": 3,
+    "explicacion": "La relación temporal con la metoclopramida, la tortícolis y las crisis oculógiras sugieren una distonía aguda por bloqueo dopaminérgico. Debe retirarse el fármaco causal. Como la distonía es dolorosa, el manual del Hospital Virgen del Rocío recomienda tratarla con biperideno intramuscular. El haloperidol podría agravarla por su efecto antidopaminérgico.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Trastorno del movimiento (distonía aguda farmacológica)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/trastorno-del-movimiento/"
+  },
+  {
+    "id": 50,
+    "area": "Neurología",
+    "tema": "Trastornos del movimiento: parkinsonismos",
+    "enunciado": "Un varón de 72 años presenta desde hace 18 meses un parkinsonismo rígido-acinético de predominio axial, con caídas recurrentes precoces y limitación de la mirada vertical en la que los movimientos oculares en la maniobra de ojos de muñeca están conservados. ¿Cuál es el diagnóstico más probable?",
+    "opciones": [
+      "Parálisis supranuclear progresiva",
+      "Enfermedad de Parkinson idiopática",
+      "Atrofia multisistémica",
+      "Temblor esencial"
+    ],
+    "correcta": 0,
+    "explicacion": "La parálisis supranuclear progresiva se caracteriza por un parkinsonismo rígido-acinético de predominio axial con alteraciones posturales y caídas precoces, parálisis de la mirada vertical de tipo supranuclear (los movimientos oculares en la maniobra de ojos de muñeca están conservados), disartria seudobulbar y alteraciones cognitivas frontosubcorticales. La enfermedad de Parkinson idiopática suele comenzar de forma asimétrica con temblor de reposo y bradicinesia y no presenta caídas ni parálisis vertical precoz; la atrofia multisistémica asocia disautonomía o signos cerebelosos y las caídas no son precoces; el temblor esencial no produce parkinsonismo.",
+    "fuente": "Abordaje del Parkinson y parkinsonismos. Estrategia en Enfermedades Neurodegenerativas del SNS (Ministerio de Sanidad, 2022), apartado 4.5 Parálisis supranuclear progresiva",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/enfermedadesNeurodegenerativas/docs/ABORDAJE_PARKINSON_Accesible.pdf"
+  },
+  {
+    "id": 51,
+    "area": "Neurología",
+    "tema": "Enfermedades neuromusculares: miastenia gravis",
+    "enunciado": "Una mujer de 34 años consulta por ptosis palpebral derecha y diplopía de seis semanas de evolución, que empeoran al final del día y con la lectura y mejoran con el reposo y el frío. Las pupilas son normales y no tiene déficit sensitivo ni arreflexia. ¿Cuál es el diagnóstico más probable?",
+    "opciones": [
+      "Botulismo",
+      "Esclerosis múltiple",
+      "Parálisis del III par craneal",
+      "Miastenia gravis"
+    ],
+    "correcta": 3,
+    "explicacion": "La clínica es característica de miastenia gravis: fatigabilidad muscular que empeora con el uso y al final del día, mejora con el reposo y el frío, con afectación ocular (ptosis y diplopía) y sin déficit sensitivo ni arreflexia, con pupilas respetadas. El botulismo se instaura de forma aguda y descendente con disfunción pupilar precoz; la parálisis del III par craneal suele acompañarse de midriasis y dolor y no muestra fatigabilidad; la esclerosis múltiple presenta disociación clínica y signos centrales.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Miastenia Gravis",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/miastenia-gravis/"
+  },
+  {
+    "id": 52,
+    "area": "Neurología",
+    "tema": "Enfermedades neuromusculares: síndrome de Guillain-Barré",
+    "enunciado": "Un varón de 45 años lleva cinco días con debilidad ascendente simétrica de miembros inferiores y luego superiores, hiporreflexia y parestesias distales tras una gastroenteritis. Se realiza punción lumbar al décimo día de evolución. ¿Qué hallazgo del líquido cefalorraquídeo apoya el diagnóstico?",
+    "opciones": [
+      "Ausencia de proteínas y 200 leucocitos polimorfonucleares",
+      "Aumento de proteínas con recuento celular de 5 monocleares/mm³",
+      "Hipoglucorraquia con leucocitos de predominio neutrófilo",
+      "Presión de apertura superior a 30 cmH2O con líquido normal"
+    ],
+    "correcta": 1,
+    "explicacion": "El síndrome de Guillain-Barré es una polirradiculopatía aguda inflamatoria que puede aparecer tras una infección gastrointestinal. En el líquido cefalorraquídeo lo característico es la disociación albuminocitológica: aumento de proteínas con menos de 50 leucocitos mononucleares (frecuentemente menos de 10) y glucosa normal; este hallazgo puede faltar en los primeros 5-10 días, por lo que una punción realizada hacia el décimo día es adecuada. La pleocitosis neutrofílica con hipoglucorraquia orienta a infección bacteriana y una presión de apertura muy elevada a hipertensión intracraneal.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Síndrome Guillain-Barré (criterios diagnósticos)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/sindrome-guillain-barre/"
+  },
+  {
+    "id": 53,
+    "area": "Psiquiatría",
+    "tema": "Depresión mayor: mantenimiento del tratamiento",
+    "enunciado": "Una mujer de 42 años con un episodio depresivo mayor moderado alcanzó la remisión con sertralina a las 8 semanas. Lleva 3 meses en remisión, sin antecedentes de otros episodios ni riesgo suicida, y pregunta cuándo puede abandonar el tratamiento. ¿Qué pauta es más adecuada?",
+    "opciones": [
+      "Suspender la sertralina de forma gradual de inmediato, porque la remisión ya está consolidada",
+      "Cambiar a benzodiacepina durante 6 meses y después suspenderla",
+      "Mantener la misma dosis de sertralina al menos 6 meses tras la remisión y reevaluar después",
+      "Reducir la dosis a la mitad y mantenerla indefinidamente"
+    ],
+    "correcta": 2,
+    "explicacion": "La guía española recomienda mantener el tratamiento antidepresivo al menos 6 meses tras la remisión del episodio, utilizando la misma dosis con la que se alcanzó la respuesta, y valorar antes de retirarlo la existencia de episodios previos, comorbilidad u otros factores de riesgo. La retirada, si se decide, debe hacerse reduciendo la dosis de forma gradual, habitualmente en unas 4 semanas, para evitar el síndrome de discontinuación, especialmente con fármacos de vida media corta. Las benzodiacepinas no son tratamiento de mantenimiento de la depresión.",
+    "fuente": "Guía de Práctica Clínica sobre el Manejo de la Depresión en el Adulto (revisión mayo 2023, Ministerio de Sanidad), tratamiento farmacológico y mantenimiento",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2023/05/gpc_534_depresion_adulto_avaliat_revision_2023.pdf"
+  },
+  {
+    "id": 54,
+    "area": "Psiquiatría",
+    "tema": "Conducta suicida: prescripción segura",
+    "enunciado": "Un varón de 35 años con depresión moderada e ideación suicida activa sin plan inmediato, con apoyo familiar, continúa seguimiento ambulatorio. ¿Qué medida es más adecuada al prescribirle medicación?",
+    "opciones": [
+      "Prescribir el menor número de comprimidos, preferir fármacos con bajo riesgo en sobredosis y acordar custodia familiar y restricción de métodos letales",
+      "Pautar un antidepresivo tricíclico con envases de 30 días",
+      "Prescribir benzodiacepinas a demanda en un envase único grande",
+      "Evitar cualquier psicofármaco hasta que desaparezca la ideación"
+    ],
+    "correcta": 0,
+    "explicacion": "En pacientes con ideación suicida y riesgo suicida, la guía recomienda prescribir fármacos potencialmente seguros en caso de sobredosis, dispensar el menor número de comprimidos posible, explicar a los familiares la necesidad de control y custodia de la medicación, asegurar acompañamiento y restringir el acceso a métodos letales. Los antidepresivos tricíclicos son precisamente más tóxicos en sobredosis y los envases grandes o las benzodiacepinas a demanda aumentan el riesgo; tampoco debe abandonarse todo tratamiento psicofarmacológico de forma indiscriminada.",
+    "fuente": "Guía de Práctica Clínica de Prevención y Tratamiento de la Conducta Suicida (revisión 2020, Ministerio de Sanidad), abordaje de la ideación suicida en atención primaria",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2022/02/gpc_481_conducta_suicida_avaliat_revision.pdf"
+  },
+  {
+    "id": 55,
+    "area": "Psiquiatría",
+    "tema": "Trastorno de ansiedad generalizada",
+    "enunciado": "Una mujer de 72 años con trastorno de ansiedad generalizada moderado, hipertensión arterial y osteoporosis no mejora tras intervención educativa y medidas de automanejo. ¿Cuál es la actitud farmacológica inicial más adecuada?",
+    "opciones": [
+      "Iniciar diazepam y mantenérselo hasta la remisión completa",
+      "Iniciar un ISRS a dosis completa y aumentarlo a la semana si persiste la ansiedad",
+      "Iniciar pregabalina como primera línea por ser anciana",
+      "Iniciar un ISRS a dosis inicial baja y reevaluar la respuesta a las 4-6 semanas"
+    ],
+    "correcta": 3,
+    "explicacion": "En el trastorno de ansiedad generalizada moderado de una persona mayor, la guía recomienda iniciar un ISRS como primera línea farmacológica, comenzando con una dosis baja (aproximadamente la mitad de la dosis inicial usada en depresión) y revisar la respuesta a las 4-6 semanas, sin aumentar antes de ese plazo. En ancianos se recomienda no utilizar benzodiacepinas por el riesgo de deterioro cognitivo, caídas y dependencia; la pregabalina se reserva como segunda línea si no se toleran ISRS o IRSN, y las benzodiacepinas, si fueran imprescindibles, no deberían prolongarse más de cuatro semanas ni usarse en ancianos.",
+    "fuente": "Guía de Práctica Clínica para el Tratamiento del Trastorno de Ansiedad Generalizada en Atención Primaria (Ministerio de Sanidad, 2024), tratamiento farmacológico",
+    "url": "https://portal.guiasalud.es/wp-content/uploads/2026/11/gpc_641_ansiedad_sescs_compl.pdf"
+  },
+  {
+    "id": 56,
+    "area": "Psiquiatría",
+    "tema": "Trastorno bipolar: intoxicación por litio",
+    "enunciado": "Un varón de 48 años con trastorno bipolar en tratamiento estable con carbonato de litio es diagnosticado de hipertensión arterial y comienza tratamiento con hidroclorotiazida. Cinco días después presenta náuseas, vómitos, temblor fino, ataxia, disartria y confusión. ¿Cuál es la medida inicial más adecuada?",
+    "opciones": [
+      "Suspender el litio y la hidroclorotiazida, hidratar y monitorizar la litemia",
+      "Mantener el litio y añadir un antipsicótico atípico por la confusión",
+      "Reducir la dosis de litio a la mitad y repetir el control analítico en una semana",
+      "Sustituir la hidroclorotiazida por ibuprofeno y mantener la misma dosis de litio"
+    ],
+    "correcta": 0,
+    "explicacion": "La hidroclorotiazida reduce el aclaramiento renal del litio y aumenta sus concentraciones plasmáticas; los AINE también aumentan la litemia. El litio tiene un margen terapéutico estrecho y la intoxicación se manifiesta con náuseas, vómitos, temblor, ataxia, disartria y confusión, pudiendo aparecer efectos tóxicos en torno a 1,5 mEq/L. No existe un antídoto específico: la medida inicial es suspender el litio y el fármaco precipitante, hidratar, corregir los trastornos hidroelectrolíticos y monitorizar la litemia, reservando la hemodiálisis para cuadros graves. Mantener o reducir parcialmente la dosis de litio resulta inadecuado.",
+    "fuente": "Ficha técnica de Plenur 400 mg comprimidos de liberación modificada (carbonato de litio) (CIMA AEMPS), secciones 4.4, 4.5 y 4.9",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/48932/FT_48932.html"
+  },
+  {
+    "id": 57,
+    "area": "Psiquiatría",
+    "tema": "Abstinencia alcohólica",
+    "enunciado": "Un varón de 50 años con consumo crónico de alcohol ingresa por una fractura y a las 24 horas presenta temblor, diaforesis, náuseas, ansiedad y taquicardia. El equipo quiere utilizar la escala CIWA-Ar. ¿Cuál es el uso correcto de esta escala en este paciente?",
+    "opciones": [
+      "Confirmar el diagnóstico de síndrome de abstinencia alcohólica",
+      "Valorar la gravedad de la abstinencia y orientar la necesidad de tratamiento",
+      "Realizar el diagnóstico diferencial con encefalopatía hepática",
+      "Seleccionar el antiepiléptico más adecuado para prevenir el delirium tremens"
+    ],
+    "correcta": 1,
+    "explicacion": "El diagnóstico del síndrome de abstinencia alcohólica es clínico y de exclusión. La escala CIWA-Ar no debe utilizarse para diagnosticarlo, porque incluye síntomas poco específicos y no recoge el requisito previo de consumo excesivo; su papel es valorar la gravedad de la abstinencia y ayudar a decidir la necesidad y la intensidad del tratamiento. Las convulsiones por abstinencia aparecen típicamente entre 6 y 48 horas y en general no precisan tratamiento antiepiléptico, mientras que el delirium tremens suele aparecer entre 48 y 96 horas.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Deprivación alcohólica (escala CIWA-Ar)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/psiquiatria/deprivacion-alcoholica/"
+  },
+  {
+    "id": 58,
+    "area": "Psiquiatría",
+    "tema": "Agitación psicomotriz aguda",
+    "enunciado": "Un varón de 28 años con esquizofrenia presenta agitación psicomotriz grave, heteroagresividad y no colabora con la vía oral; se plantea tratamiento intramuscular. Según la ficha técnica española de olanzapina inyectable, ¿qué precaución está indicada?",
+    "opciones": [
+      "Administrar una benzodiacepina parenteral simultáneamente para que la olanzapina actúe más rápido",
+      "Usar la vía subcutánea para reducir la hipotensión si el paciente se resiste a la inyección intramuscular",
+      "Evitar la inyección simultánea de olanzapina intramuscular y benzodiacepinas parenterales por el riesgo cardiorrespiratorio",
+      "Mantener la pauta intramuscular durante al menos cinco días antes de cambiar a la vía oral"
+    ],
+    "correcta": 2,
+    "explicacion": "La administración simultánea puede causar sedación excesiva y depresión cardiorrespiratoria. Si se precisa una benzodiacepina parenteral después de la olanzapina intramuscular, hay que esperar al menos una hora. Esta presentación solo se administra por vía intramuscular y durante un máximo de tres días consecutivos.",
+    "fuente": "Ficha técnica de ZYPREXA 10 mg polvo para solución inyectable (CIMA AEMPS), secciones 4.1, 4.2 y 4.4",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/96022016/FT_96022016.html"
+  },
+  {
+    "id": 59,
+    "area": "Psiquiatría",
+    "tema": "Esquizofrenia resistente: efectos adversos de clozapina",
+    "enunciado": "Un varón de 32 años con esquizofrenia resistente a dos antipsicóticos inició clozapina hace tres semanas. Acude por fiebre, taquicardia persistente en reposo, dolor torácico y disnea. ¿Cuál es la sospecha y la actitud más adecuadas?",
+    "opciones": [
+      "Agranulocitosis; repetir el hemograma y mantener la clozapina hasta el resultado",
+      "Miocarditis por clozapina; interrumpir el fármaco y remitir urgentemente a Cardiología",
+      "Síndrome neuroléptico maligno; añadir bromocriptina y mantener la clozapina",
+      "Síndrome serotoninérgico; administrar ciproeptadina y reducir la clozapina"
+    ],
+    "correcta": 1,
+    "explicacion": "La clozapina está indicada en la esquizofrenia resistente al tratamiento, pero puede producir miocarditis o cardiomiopatía, con mayor riesgo en los dos primeros meses. Ante taquicardia persistente en reposo, palpitaciones, dolor torácico, disnea o signos de insuficiencia cardíaca debe sospecharse miocarditis, interrumpir la clozapina de forma rápida y remitir urgentemente a Cardiología; no debe reexponerse al fármaco. La agranulocitosis cursa con fiebre e infección sin dolor torácico, el síndrome neuroléptico maligno con rigidez e inestabilidad autonómica y el síndrome serotoninérgico por fármacos serotoninérgicos.",
+    "fuente": "Ficha técnica de Clozapina Stada 100 mg comprimidos EFG (CIMA AEMPS), secciones 4.1, 4.4 y 4.8",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/88019/FT_88019.html"
+  },
+  {
+    "id": 60,
+    "area": "Geriatría",
+    "tema": "Delirium",
+    "enunciado": "Un varón de 82 años con demencia leve ingresa por neumonía. A las 24 horas está desorientado, somnoliento por momentos, no mantiene la atención, presenta discurso desorganizado y alucinaciones visuales; el cuadro fluctúa. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Iniciar rivastigmina a dosis altas y mantener al paciente en cama con sujeciones",
+      "Diagnosticar demencia rápidamente progresiva y solicitar estudio neurodegenerativo ambulatorio",
+      "Identificar y tratar la causa desencadenante, aplicar medidas no farmacológicas y reservar antipsicóticos a dosis bajas para agitación grave",
+      "Iniciar benzodiacepinas de forma programada para controlar el delirium"
+    ],
+    "correcta": 2,
+    "explicacion": "El delirium o síndrome confusional agudo se define por inicio agudo y curso fluctuante, inatención cardinal, pensamiento desorganizado y, con frecuencia, alucinaciones visuales, en el contexto de un factor precipitante como una infección. El tratamiento debe centrarse en identificar y corregir la causa, junto con medidas no farmacológicas (hidratación, movilidad, orientación, gafas y audífonos, participación familiar) y evitando sujeciones. Los antipsicóticos solo deben emplearse a dosis bajas y de forma limitada si hay agitación grave o riesgo para el paciente, y las benzodiacepinas únicamente están indicadas en el delirium tremens o la abstinencia alcohólica.",
+    "fuente": "Manual Clínico de Urgencias del Hospital Universitario Virgen del Rocío. Capítulo: Síndrome confusional agudo (diagnóstico y tratamiento)",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias/neurologia/sindrome-confusional-agudo/"
+  },
+  {
+    "id": 61,
+    "area": "Geriatría",
+    "tema": "Fragilidad",
+    "enunciado": "Una mujer de 78 años, autónoma para las actividades básicas (índice de Barthel 95), participa en el programa de detección precoz de fragilidad. ¿Cuál de los siguientes resultados se considera de alta probabilidad de fragilidad según la actualización de 2026 del documento de consenso?",
+    "opciones": [
+      "Short Physical Performance Battery (SPPB) de 11 puntos",
+      "Velocidad de la marcha de 0,9 m/s",
+      "Timed Up and Go (TUG) de 11 segundos",
+      "Escala FRAIL de 1 punto"
+    ],
+    "correcta": 3,
+    "explicacion": "La actualización de 2026 considera alta probabilidad de fragilidad cuando el SPPB es inferior a 10 puntos, la velocidad de marcha es inferior a 0,8 m/s, el TUG es superior a 12 segundos o la escala FRAIL es igual o mayor de 1 punto. Por tanto, un SPPB de 11, una velocidad de marcha de 0,9 m/s, un TUG de 11 segundos o un FRAIL de 0 puntos no cumplen criterio de alta probabilidad de fragilidad. Las personas con Barthel igual o superior a 90 son las incluidas en el programa de detección.",
+    "fuente": "Actualización del documento de consenso sobre prevención de la fragilidad y caídas en la persona mayor (Ministerio de Sanidad, 2026), detección precoz de fragilidad y riesgo de caídas",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/envejecimientoSaludable/fragilidadCaidas/docs/actualizacionDoc_FragilidadyCaidas_personamayor2026.pdf"
+  },
+  {
+    "id": 62,
+    "area": "Geriatría",
+    "tema": "Caídas",
+    "enunciado": "Una mujer de 79 años, no frágil (SPPB 11, FRAIL 0), acude a consulta porque se cayó una vez en los últimos 12 meses sin lesión grave y refiere sensación de inestabilidad al caminar; no cumple criterios de gravedad. Según el documento de consenso de 2026, ¿cómo se clasifica y qué seguimiento precisa?",
+    "opciones": [
+      "Riesgo bajo; no precisa más intervención y se reevaluará anualmente",
+      "Riesgo medio; intervención sobre factores de riesgo de caídas y reevaluación a los 6 meses",
+      "Riesgo alto; valoración multifactorial de caídas y seguimiento cada 3-6 meses",
+      "Riesgo muy alto; seguimiento cada 1-3 meses y derivación preferente a Geriatría"
+    ],
+    "correcta": 1,
+    "explicacion": "La paciente no es frágil, ha tenido una caída en el último año y refiere inestabilidad, sin criterios de gravedad. Corresponde al grupo de riesgo medio. Dado que ya se ha caído, se interviene sobre los factores de riesgo detectados, además de ofrecer recomendaciones generales. La reevaluación es a los seis meses. Una revisión anual correspondería al riesgo bajo.",
+    "fuente": "Actualización del documento de consenso sobre prevención de la fragilidad y caídas en la persona mayor (Ministerio de Sanidad, 2026), clasificación en grupos de riesgo y seguimiento (Tablas 1, 9 y 10)",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/envejecimientoSaludable/fragilidadCaidas/docs/actualizacionDoc_FragilidadyCaidas_personamayor2026.pdf"
+  },
+  {
+    "id": 63,
+    "area": "Geriatría",
+    "tema": "Polifarmacia y deprescripción",
+    "enunciado": "Una mujer de 84 años, con fragilidad y 9 fármacos en tratamiento, entre ellos una benzodiacepina y un AINE, presenta dos caídas en el último año. ¿Cuál es la estrategia más adecuada para reducir el riesgo de caídas?",
+    "opciones": [
+      "Suspender de golpe todos los psicofármacos y el AINE, sin revisar el resto",
+      "Mantener el tratamiento porque la polifarmacia es inevitable a su edad",
+      "Revisar la medicación con criterios explícitos como STOPP-Falls, deprescribir de forma gradual e integrarlo en una intervención multicomponente",
+      "Reducir el número de fármacos a menos de cinco sin valorar su adecuación ni combinar otras medidas"
+    ],
+    "correcta": 2,
+    "explicacion": "En personas mayores con polifarmacia, especialmente cinco o más fármacos, debe revisarse la medicación con criterios explícitos como STOPP/START y STOPP-Falls, identificando fármacos que aumentan el riesgo de caídas y deprescribiendo de forma gradual cuando proceda. La retirada aislada de fármacos no ha demostrado por sí sola una reducción significativa de las caídas, pero sí puede contribuir cuando se integra en una intervención multicomponente que incluya ejercicio físico, valoración de riesgos en el hogar y recomendaciones nutricionales. Suspender de golpe psicofármacos es peligroso y limitarse a reducir el número de fármacos sin valorar su adecuación es insuficiente.",
+    "fuente": "Actualización del documento de consenso sobre prevención de la fragilidad y caídas en la persona mayor (Ministerio de Sanidad, 2026), apartado 3: revisión y adecuación de la medicación",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/envejecimientoSaludable/fragilidadCaidas/docs/actualizacionDoc_FragilidadyCaidas_personamayor2026.pdf"
+  }
+]
