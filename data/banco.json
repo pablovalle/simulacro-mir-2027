@@ -3,11 +3,11 @@
     "id": 1,
     "area": "Cardiología y vascular",
     "tema": "Arritmias: fibrilación auricular (ECG y manejo inicial)",
-    "enunciado": "Mujer de 76 años con hipertensión arterial consulta por palpitaciones y disnea de varias horas. TA 138/84 mmHg, FC 128 lpm irregular, SatO2 95%. En el ECG se observa ritmo irregular de QRS estrecho, sin ondas P identificables y sin elevación del segmento ST. No se puede precisar el inicio de los síntomas. ¿Cuál es la actitud inicial más adecuada?",
+    "enunciado": "Mujer de 76 años con hipertensión arterial consulta por palpitaciones y disnea que ha notado hoy. Tiene función sistólica ventricular izquierda conservada y no presenta signos de congestión. TA 138/84 mmHg, FC 128 lpm irregular, SatO2 95%. En el ECG se observa ritmo irregular de QRS estrecho, sin ondas P identificables y sin elevación del segmento ST. No se puede precisar el inicio de los síntomas. ¿Cuál es la actitud inicial más adecuada?",
     "opciones": [
       "Cardioversión eléctrica urgente bajo sedación",
       "Administrar adenosina 6 mg por vía intravenosa en bolo rápido",
-      "Control de la frecuencia con betabloqueante o calcioantagonista no dihidropiridínico y valorar anticoagulación",
+      "Control de frecuencia con betabloqueante e inicio de anticoagulación si no hay contraindicación",
       "Iniciar amiodarona oral y remitir a consulta de Cardiología"
     ],
     "correcta": 2,
@@ -19,15 +19,15 @@
     "id": 2,
     "area": "Cardiología y vascular",
     "tema": "Bloqueo auriculoventricular completo (ECG y manejo)",
-    "enunciado": "Varón de 80 años acude por mareo y síncope. TA 78/45 mmHg, FC 36 lpm. El ECG muestra ondas P regulares a 80 lpm que no guardan relación con complejos QRS anchos a 36 lpm, sin captura auriculoventricular. ¿Cuál es el diagnóstico y la actitud inicial más adecuada?",
+    "enunciado": "Varón de 80 años acude por mareo y síncope. TA 78/45 mmHg, FC 36 lpm. El ECG muestra ondas P regulares a 80 lpm que no guardan relación con complejos QRS anchos a 36 lpm, sin captura auriculoventricular. Persiste la inestabilidad tras las primeras medidas de soporte. ¿Qué diagnóstico y actuación son los más adecuados?",
     "opciones": [
-      "Bloqueo auriculoventricular completo; atropina intravenosa y preparar marcapasos transitorio",
+      "Bloqueo auriculoventricular completo e inicio urgente de estimulación cardiaca temporal",
       "Bloqueo auriculoventricular de segundo grado Mobitz I; observación y ECG seriado",
       "Bradicardia sinusal; suspender betabloqueantes y alta domiciliaria",
       "Fibrilación auricular con respuesta ventricular lenta; control de frecuencia con digoxina"
     ],
     "correcta": 0,
-    "explicacion": "La disociación completa entre ondas P y complejos QRS, con frecuencia auricular mayor que la ventricular y ritmo de escape de QRS ancho, define un bloqueo auriculoventricular completo. Al ser sintomático e hipotenso, el tratamiento inicial incluye atropina intravenosa y preparación de marcapasos transitorio, con marcapasos definitivo posterior. El Mobitz I muestra alargamiento progresivo del PR con ondas P conducidas; la bradicardia sinusal conserva relación 1:1 y la fibrilación auricular carece de ondas P regulares.",
+    "explicacion": "La disociación completa entre ondas P y complejos QRS, con frecuencia auricular mayor que la ventricular y ritmo de escape de QRS ancho, define un bloqueo auriculoventricular completo. El síncope y la hipotensión grave exigen iniciar estimulación temporal sin demora, con marcapasos transcutáneo como puente si es preciso. El QRS ancho orienta a un bloqueo infranodal. Hay que buscar causas reversibles y valorar la indicación de un dispositivo definitivo. El Mobitz I muestra alargamiento progresivo del PR antes de una onda P bloqueada. En la bradicardia sinusal se mantiene la conducción 1:1 y en la fibrilación auricular no hay ondas P regulares.",
     "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 24 «Atención de las arritmias en Urgencias» (bradiarritmias y bloqueo auriculoventricular)",
     "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
   },
@@ -71,11 +71,11 @@
     "opciones": [
       "Esperar a ICP primaria aunque el traslado supere las 2 horas",
       "Solo ácido acetilsalicílico y traslado diferido a consulta",
-      "Fibrinolisis inmediata con tenecteplasa y doble antiagregación",
+      "Fibrinólisis inmediata, tratamiento antitrombótico asociado y traslado a un centro con hemodinámica",
       "Angio-TC coronaria urgente antes de cualquier tratamiento"
     ],
     "correcta": 2,
-    "explicacion": "Se trata de un SCACEST de menos de 12 horas de evolución. Si la ICP primaria no puede realizarse en menos de 120 minutos (y en las 2 primeras horas no se estima por debajo de 90 minutos), está indicada la fibrinolisis inmediata con un fibrinolítico fibrinoespecífico como tenecteplasa, asociada a doble antiagregación con ácido acetilsalicílico y clopidogrel y traslado posterior a centro con hemodinámica. Retrasar la reperfusión o administrar solo aspirina empeora el pronóstico.",
+    "explicacion": "El infarto con elevación del ST lleva 90 minutos de evolución. Solo el traslado ya supera los 120 minutos de demora admisible para la intervención coronaria percutánea primaria. Sin contraindicaciones, procede la fibrinólisis inmediata con un agente como la tenecteplasa, asociada a ácido acetilsalicílico, clopidogrel y anticoagulación, seguida del traslado a un centro con hemodinámica. Esperar una angio-TC o limitarse a la antiagregación retrasaría la reperfusión.",
     "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 22 «Síndrome coronario agudo», Figura 22.3 y Tabla 22.8 (manejo del SCACEST y fibrinolisis)",
     "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
   },
@@ -83,7 +83,7 @@
     "id": 6,
     "area": "Cardiología y vascular",
     "tema": "Cardiopatía isquémica: SCASEST de alto riesgo",
-    "enunciado": "Hombre de 72 años, diabético e hipertenso, acude por dolor torácico de 30 minutos. ECG: descenso de ST de 2 mm en V4-V6. Troponina ultrasensible elevada a las 3 horas. GRACE 150. TA 130/75 mmHg, sin insuficiencia cardiaca ni arritmias. ¿Cuál es la actitud más adecuada?",
+    "enunciado": "Hombre de 72 años, diabético e hipertenso, acude por dolor torácico de 30 minutos, ya resuelto y sin recurrencias. ECG: descenso de ST de 2 mm en V4-V6. Troponina ultrasensible elevada a las 3 horas. GRACE 150. TA 130/75 mmHg, sin insuficiencia cardiaca ni arritmias. ¿Cuál es la actitud más adecuada?",
     "opciones": [
       "Alta con ácido acetilsalicílico y control ambulatorio",
       "Coronariografía precoz en las primeras 24 horas",
@@ -291,15 +291,15 @@
     "id": 19,
     "area": "Neumología",
     "tema": "Neumotórax a tensión",
-    "enunciado": "Varón de 22 años, fumador, acude por dolor torácico derecho súbito y disnea. TA 80/50 mmHg, FC 125 lpm, cianosis, ingurgitación yugular y desviación traqueal a la izquierda. Auscultación: hipoventilación e hiperresonancia en hemitórax derecho. ¿Cuál es la actitud inmediata más adecuada?",
+    "enunciado": "Varón de 22 años, fumador, acude por dolor torácico derecho súbito y disnea. TA 80/50 mmHg, FC 125 lpm, cianosis, ingurgitación yugular y desviación traqueal a la izquierda. Presenta hipoventilación a la auscultación e hiperresonancia a la percusión en el hemitórax derecho. ¿Cuál es la actitud inmediata más adecuada?",
     "opciones": [
       "Solicitar TAC torácica urgente antes de tratar",
       "Observación con oxígeno y radiografía seriada a las 24 horas",
-      "Descompresión inmediata con aguja en el 2.º espacio intercostal, línea medioclavicular, y posterior drenaje torácico",
-      "Toracocentesis evacuadora en el 5.º espacio intercostal, línea axilar media"
+      "Descompresión pleural inmediata con aguja seguida de drenaje torácico",
+      "Iniciar ventilación con presión positiva y diferir el drenaje hasta estabilizar la tensión arterial"
     ],
     "correcta": 2,
-    "explicacion": "La clínica es típica de neumotórax a tensión: hipotensión, ingurgitación yugular, desviación traqueal contralateral e hiperresonancia con hipoventilación. Es una urgencia vital de diagnóstico clínico, por lo que no debe demorarse el tratamiento esperando pruebas de imagen; se realiza descompresión inmediata con aguja en el segundo espacio intercostal línea medioclavicular y, después, drenaje torácico. La toracocentesis evacua líquido, no aire, y la observación solo se plantea en neumotórax pequeños y estables.",
+    "explicacion": "La hipotensión con ingurgitación yugular, desviación traqueal contralateral, hipoventilación e hiperresonancia indica un neumotórax a tensión con choque obstructivo. El diagnóstico es clínico y exige liberar de inmediato el aire a presión y establecer un drenaje pleural. Esperar una prueba de imagen retrasa una intervención vital. La ventilación con presión positiva antes de descomprimir puede agravar el choque.",
     "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 41 «Neumotórax y neumomediastino», apartado «Neumotórax a tensión»",
     "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
   },
@@ -307,17 +307,17 @@
     "id": 20,
     "area": "Neumología",
     "tema": "Tromboembolismo pulmonar de alto riesgo",
-    "enunciado": "Mujer de 68 años inmovilizada tras fractura de cadera presenta disnea súbita, dolor pleurítico y mareo. TA 78/48 mmHg, FC 124 lpm, SpO2 86% con mascarilla, ingurgitación yugular. ECG: taquicardia sinusal y ondas T negativas en V1-V4. ¿Cuál es el tratamiento inicial más adecuado?",
+    "enunciado": "Una mujer de 68 años presenta disnea súbita y dolor pleurítico. La angio-TC confirma una embolia pulmonar bilateral con dilatación del ventrículo derecho. Persiste una presión arterial de 78/48 mmHg durante más de 15 minutos pese al soporte inicial. Se han descartado otras causas de choque y no hay contraindicaciones para la fibrinólisis. ¿Qué estrategia de reperfusión está indicada?",
     "opciones": [
-      "Solo heparina de bajo peso molecular y observación",
-      "Ácido acetilsalicílico y alta con control ambulatorio",
-      "Angio-TC programada para la semana siguiente",
-      "Trombolisis sistémica urgente y anticoagulación"
+      "Anticoagulación aislada y reevaluación ecocardiográfica en 24 horas.",
+      "Doble antiagregación y angioplastia coronaria primaria.",
+      "Implantación de un filtro de vena cava como única intervención.",
+      "Trombólisis sistémica urgente con alteplasa."
     ],
     "correcta": 3,
-    "explicacion": "La paciente presenta un tromboembolismo pulmonar de alto riesgo por hipotensión persistente e inestabilidad hemodinámica. En este escenario, además de la anticoagulación con heparina no fraccionada, está indicada la trombolisis sistémica urgente (por ejemplo, alteplasa), salvo contraindicación; la embolectomía se reserva para casos con fracaso o contraindicación. La heparina de bajo peso molecular aislada no es suficiente en el TEP de alto riesgo, el ácido acetilsalicílico no es tratamiento y no debe demorarse la reperfusión esperando una prueba programada.",
-    "fuente": "Manual de Protocolos y Actuación en Urgencias, 4.ª ed. (reimpresión 2016), Complejo Hospitalario de Toledo/SESCAM, capítulo 39 «Tromboembolismo pulmonar», Tabla 39.4 y apartado de tratamiento trombolítico",
-    "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/manual_urgencias_re2016.pdf"
+    "explicacion": "La embolia pulmonar confirmada con hipotensión persistente y choque requiere reperfusión urgente. La alteplasa está indicada en la embolia pulmonar aguda masiva con inestabilidad hemodinámica. La ficha técnica indica iniciar o reanudar la heparina tras la trombólisis cuando el tiempo de tromboplastina parcial activada sea inferior al doble del límite superior de la normalidad. La anticoagulación aislada y el filtro de cava no proporcionan reperfusión inmediata. La angioplastia coronaria trata otra entidad.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Actilyse, apartados 4.1, 4.2 y 4.3. Embolia pulmonar aguda masiva.",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/59494/FT_59494.html"
   },
   {
     "id": 21,
@@ -2211,7 +2211,7 @@
     "id": 139,
     "area": "Nefrología",
     "tema": "Hiponatremia: síndrome de secreción inadecuada de ADH",
-    "enunciado": "Mujer de 68 años con neumonía en resolución presenta hiponatremia de 122 mEq/L, euvolemia, osmolaridad plasmática 252 mOsm/kg, osmolaridad urinaria 590 mOsm/kg, sodio urinario 70 mEq/L y función tiroidea y suprarrenal normales. No mejora con restricción hídrica. ¿Cuál de las siguientes opciones está autorizada en España para esta indicación?",
+    "enunciado": "Mujer de 68 años con neumonía en resolución presenta hiponatremia de 122 mEq/L, euvolemia, osmolaridad plasmática 252 mOsm/kg, osmolaridad urinaria 590 mOsm/kg, sodio urinario 70 mEq/L y función tiroidea y suprarrenal normales. Está neurológicamente asintomática, con cifras estables desde hace cinco días, y no mejora con restricción hídrica. ¿Cuál de las siguientes opciones está autorizada en España para esta indicación?",
     "opciones": [
       "Suero salino hipertónico de forma ambulatoria",
       "Fludrocortisona oral 0,1 mg al día",
@@ -2323,7 +2323,7 @@
     "id": 146,
     "area": "Urología",
     "tema": "Infección urinaria en el embarazo",
-    "enunciado": "Mujer gestante de 18 semanas con disuria, polaquiuria y urgencia miccional sin fiebre. El urocultivo confirma Escherichia coli sensible. ¿Cuál es el tratamiento empírico de elección según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
+    "enunciado": "Mujer gestante de 18 semanas con disuria, polaquiuria y urgencia miccional sin fiebre. El urocultivo confirma Escherichia coli sensible a los antibióticos propuestos. ¿Cuál es el tratamiento de elección según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
     "opciones": [
       "Fosfomicina trometamol 3 g por vía oral en dosis única",
       "Ciprofloxacino 500 mg cada 12 horas durante 7 días",
@@ -2331,25 +2331,25 @@
       "Cefuroxima 500 mg cada 12 horas durante 7 días"
     ],
     "correcta": 0,
-    "explicacion": "En la gestante, la bacteriuria asintomática y la cistitis se tratan según el urocultivo, con fosfomicina trometamol 3 g en dosis única como primera elección. La cefuroxima es una alternativa en ámbito hospitalario y la ceftriaxona intravenosa se emplea en la pielonefritis; la ciprofloxacino se reserva. Debe realizarse un urocultivo de control a los 7-14 días de finalizar el tratamiento y mensualmente hasta el parto.",
+    "explicacion": "En la gestante, la bacteriuria asintomática y la cistitis se tratan según el urocultivo, con fosfomicina trometamol 3 g en dosis única como primera elección. La cefuroxima es una alternativa en ámbito hospitalario y la ceftriaxona intravenosa se emplea en la pielonefritis. La guía no propone ciprofloxacino como tratamiento de elección de la cistitis gestacional. Debe realizarse un urocultivo de control a los 7-14 días de finalizar el tratamiento y mensualmente hasta el parto.",
     "fuente": "Guia d'infeccions del tracte urinari en adults. Programa d'optimització de l'ús dels antibiòtics (PROA-ITU-A), Institut Català de la Salut. Apartado 'Infeccions en l'embaràs'",
     "url": "https://ics.gencat.cat/web/.content/Assistencia/guies-de-practica-clinica/32AD-20Programa-20antibiotics-20adults.pdf"
   },
   {
     "id": 147,
     "area": "Urología",
-    "tema": "Prostatitis aguda",
-    "enunciado": "Varón de 55 años con fiebre de 38,8 ºC, disuria, dolor perineal y lumbar, sin afectación del estado general ni retención urinaria. ¿Qué conducta inicial es correcta según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
+    "tema": "Disfunción eréctil y seguridad farmacológica",
+    "enunciado": "Un varón de 64 años con hiperplasia benigna de próstata sintomática y disfunción eréctil solicita tratamiento con tadalafilo diario. Tiene función renal y hepática normales. ¿Cuál de los siguientes medicamentos de su pauta habitual contraindica la asociación por riesgo de hipotensión grave?",
     "opciones": [
-      "Realizar tacto rectal para valorar la próstata e iniciar quinolona empírica",
-      "Pautar fosfomicina trometamol 3 g en dosis única y alta",
-      "Cursar urocultivo e iniciar cefuroxima oral o cefotaxima intravenosa, ajustando según antibiograma, con 2 semanas de tratamiento",
-      "Ingresar a todos los pacientes para meropenem intravenoso desde el inicio"
+      "Atorvastatina para la dislipidemia.",
+      "Metformina para la diabetes tipo 2.",
+      "Mononitrato de isosorbida para la angina estable.",
+      "Pantoprazol para el reflujo gastroesofágico."
     ],
     "correcta": 2,
-    "explicacion": "En la prostatitis aguda no debe realizarse tacto rectal por riesgo de bacteriemia. Se recomienda urocultivo previo e inicio de cefuroxima 500 mg/12 horas oral o cefotaxima 1 g/8 horas intravenosa; según el antibiograma se cambia a cotrimoxazol o ciprofloxacino si es sensible, con una duración de 2 semanas. La fosfomicina en dosis única no es el esquema indicado y el ingreso se reserva para la afectación del estado general o la sepsis.",
-    "fuente": "Guia d'infeccions del tracte urinari en adults. Programa d'optimització de l'ús dels antibiòtics (PROA-ITU-A), Institut Català de la Salut. Apartado 'Prostatitis aguda'",
-    "url": "https://ics.gencat.cat/web/.content/Assistencia/guies-de-practica-clinica/32AD-20Programa-20antibiotics-20adults.pdf"
+    "explicacion": "El tadalafilo inhibe la fosfodiesterasa de tipo 5 y potencia el efecto hipotensor de los nitratos orgánicos por su acción conjunta sobre la vía del óxido nítrico y el GMP cíclico. El mononitrato de isosorbida pertenece a este grupo y su asociación está contraindicada. Los otros tres fármacos no comparten esa interacción. Aunque el tadalafilo a dosis de 5 mg diarios está indicado para ambos problemas urológicos, esa dosis tampoco permite combinarlo con nitratos.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Tadalafilo cinfa 5 mg, apartados 4.1, 4.2, 4.3 y 4.5.",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/82010/FT_82010.html"
   },
   {
     "id": 148,

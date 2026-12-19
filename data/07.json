@@ -195,7 +195,7 @@
     "id": 139,
     "area": "Nefrología",
     "tema": "Hiponatremia: síndrome de secreción inadecuada de ADH",
-    "enunciado": "Mujer de 68 años con neumonía en resolución presenta hiponatremia de 122 mEq/L, euvolemia, osmolaridad plasmática 252 mOsm/kg, osmolaridad urinaria 590 mOsm/kg, sodio urinario 70 mEq/L y función tiroidea y suprarrenal normales. No mejora con restricción hídrica. ¿Cuál de las siguientes opciones está autorizada en España para esta indicación?",
+    "enunciado": "Mujer de 68 años con neumonía en resolución presenta hiponatremia de 122 mEq/L, euvolemia, osmolaridad plasmática 252 mOsm/kg, osmolaridad urinaria 590 mOsm/kg, sodio urinario 70 mEq/L y función tiroidea y suprarrenal normales. Está neurológicamente asintomática, con cifras estables desde hace cinco días, y no mejora con restricción hídrica. ¿Cuál de las siguientes opciones está autorizada en España para esta indicación?",
     "opciones": [
       "Suero salino hipertónico de forma ambulatoria",
       "Fludrocortisona oral 0,1 mg al día",
@@ -307,7 +307,7 @@
     "id": 146,
     "area": "Urología",
     "tema": "Infección urinaria en el embarazo",
-    "enunciado": "Mujer gestante de 18 semanas con disuria, polaquiuria y urgencia miccional sin fiebre. El urocultivo confirma Escherichia coli sensible. ¿Cuál es el tratamiento empírico de elección según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
+    "enunciado": "Mujer gestante de 18 semanas con disuria, polaquiuria y urgencia miccional sin fiebre. El urocultivo confirma Escherichia coli sensible a los antibióticos propuestos. ¿Cuál es el tratamiento de elección según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
     "opciones": [
       "Fosfomicina trometamol 3 g por vía oral en dosis única",
       "Ciprofloxacino 500 mg cada 12 horas durante 7 días",
@@ -315,24 +315,24 @@
       "Cefuroxima 500 mg cada 12 horas durante 7 días"
     ],
     "correcta": 0,
-    "explicacion": "En la gestante, la bacteriuria asintomática y la cistitis se tratan según el urocultivo, con fosfomicina trometamol 3 g en dosis única como primera elección. La cefuroxima es una alternativa en ámbito hospitalario y la ceftriaxona intravenosa se emplea en la pielonefritis; la ciprofloxacino se reserva. Debe realizarse un urocultivo de control a los 7-14 días de finalizar el tratamiento y mensualmente hasta el parto.",
+    "explicacion": "En la gestante, la bacteriuria asintomática y la cistitis se tratan según el urocultivo, con fosfomicina trometamol 3 g en dosis única como primera elección. La cefuroxima es una alternativa en ámbito hospitalario y la ceftriaxona intravenosa se emplea en la pielonefritis. La guía no propone ciprofloxacino como tratamiento de elección de la cistitis gestacional. Debe realizarse un urocultivo de control a los 7-14 días de finalizar el tratamiento y mensualmente hasta el parto.",
     "fuente": "Guia d'infeccions del tracte urinari en adults. Programa d'optimització de l'ús dels antibiòtics (PROA-ITU-A), Institut Català de la Salut. Apartado 'Infeccions en l'embaràs'",
     "url": "https://ics.gencat.cat/web/.content/Assistencia/guies-de-practica-clinica/32AD-20Programa-20antibiotics-20adults.pdf"
   },
   {
     "id": 147,
     "area": "Urología",
-    "tema": "Prostatitis aguda",
-    "enunciado": "Varón de 55 años con fiebre de 38,8 ºC, disuria, dolor perineal y lumbar, sin afectación del estado general ni retención urinaria. ¿Qué conducta inicial es correcta según la guía de infecciones urinarias del adulto del Institut Català de la Salut?",
+    "tema": "Disfunción eréctil y seguridad farmacológica",
+    "enunciado": "Un varón de 64 años con hiperplasia benigna de próstata sintomática y disfunción eréctil solicita tratamiento con tadalafilo diario. Tiene función renal y hepática normales. ¿Cuál de los siguientes medicamentos de su pauta habitual contraindica la asociación por riesgo de hipotensión grave?",
     "opciones": [
-      "Realizar tacto rectal para valorar la próstata e iniciar quinolona empírica",
-      "Pautar fosfomicina trometamol 3 g en dosis única y alta",
-      "Cursar urocultivo e iniciar cefuroxima oral o cefotaxima intravenosa, ajustando según antibiograma, con 2 semanas de tratamiento",
-      "Ingresar a todos los pacientes para meropenem intravenoso desde el inicio"
+      "Atorvastatina para la dislipidemia.",
+      "Metformina para la diabetes tipo 2.",
+      "Mononitrato de isosorbida para la angina estable.",
+      "Pantoprazol para el reflujo gastroesofágico."
     ],
     "correcta": 2,
-    "explicacion": "En la prostatitis aguda no debe realizarse tacto rectal por riesgo de bacteriemia. Se recomienda urocultivo previo e inicio de cefuroxima 500 mg/12 horas oral o cefotaxima 1 g/8 horas intravenosa; según el antibiograma se cambia a cotrimoxazol o ciprofloxacino si es sensible, con una duración de 2 semanas. La fosfomicina en dosis única no es el esquema indicado y el ingreso se reserva para la afectación del estado general o la sepsis.",
-    "fuente": "Guia d'infeccions del tracte urinari en adults. Programa d'optimització de l'ús dels antibiòtics (PROA-ITU-A), Institut Català de la Salut. Apartado 'Prostatitis aguda'",
-    "url": "https://ics.gencat.cat/web/.content/Assistencia/guies-de-practica-clinica/32AD-20Programa-20antibiotics-20adults.pdf"
+    "explicacion": "El tadalafilo inhibe la fosfodiesterasa de tipo 5 y potencia el efecto hipotensor de los nitratos orgánicos por su acción conjunta sobre la vía del óxido nítrico y el GMP cíclico. El mononitrato de isosorbida pertenece a este grupo y su asociación está contraindicada. Los otros tres fármacos no comparten esa interacción. Aunque el tadalafilo a dosis de 5 mg diarios está indicado para ambos problemas urológicos, esa dosis tampoco permite combinarlo con nitratos.",
+    "fuente": "AEMPS, CIMA. Ficha técnica de Tadalafilo cinfa 5 mg, apartados 4.1, 4.2, 4.3 y 4.5.",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/82010/FT_82010.html"
   }
 ]
