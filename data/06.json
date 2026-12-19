@@ -1,0 +1,338 @@
+[
+  {
+    "id": 106,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Validez de pruebas diagnósticas",
+    "enunciado": "En un programa de cribado se aplica una prueba con sensibilidad del 90 % y especificidad del 95 % a una población con prevalencia de la enfermedad del 2 %. ¿Cuál es el valor predictivo positivo de la prueba, redondeado al porcentaje entero más cercano?",
+    "opciones": [
+      "73 %",
+      "90 %",
+      "27 %",
+      "95 %"
+    ],
+    "correcta": 2,
+    "explicacion": "En 10 000 personas, 200 tienen la enfermedad (prevalencia del 2 %): 180 son verdaderos positivos (90 % de 200) y 20 falsos negativos. Entre las 9800 personas sanas, el 5 % da un resultado positivo: 490 falsos positivos. El valor predictivo positivo es VP/(VP + FP) = 180/(180 + 490) = 26,9 %, aproximadamente 27 %. La sensibilidad y la especificidad no cambian con la prevalencia, pero sí el valor predictivo positivo: con una prevalencia baja, la mayoría de los resultados positivos son falsos positivos (73 %).",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 13, apartado 2.1: influencia de la prevalencia en los valores predictivos",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 107,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Razón de verosimilitud y probabilidad postest",
+    "enunciado": "Un paciente tiene una probabilidad pretest de enfermedad del 10 %. Se le realiza una prueba con sensibilidad del 80 % y especificidad del 90 %, que resulta positiva. ¿Cuál es la probabilidad postest aproximada de enfermedad?",
+    "opciones": [
+      "47 %",
+      "53 %",
+      "80 %",
+      "89 %"
+    ],
+    "correcta": 0,
+    "explicacion": "La razón de verosimilitud positiva es RV+ = sensibilidad/(1 − especificidad) = 0,80/0,10 = 8. Las odds pretest son 0,10/0,90 = 0,11; las odds postest son 0,11 × 8 = 0,89; la probabilidad postest es 0,89/(1 + 0,89) = 0,47, es decir, 47 %. El 53 % es la probabilidad complementaria, el 80 % corresponde a la sensibilidad y el 89 % a las odds postest, no a una probabilidad.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 13, apartado 2.2: razones de máxima verosimilitud",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 108,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Medidas de frecuencia: tasa de incidencia",
+    "enunciado": "En una cohorte de 6 personas libres de enfermedad se sigue a cada una hasta que enferma o hasta completar 5 años. Dos personas desarrollan la enfermedad a los 2 y 4 años, respectivamente, y las otras cuatro permanecen sanas al finalizar los 5 años. ¿Cuál es la tasa de incidencia de la enfermedad?",
+    "opciones": [
+      "33,3 por 100 personas-año",
+      "16,7 por 100 personas-año",
+      "8,0 por 100 personas-año",
+      "7,7 por 100 personas-año"
+    ],
+    "correcta": 3,
+    "explicacion": "El denominador es el tiempo en riesgo: 2 + 4 + 5 × 4 = 26 personas-año. La tasa de incidencia es 2/26 = 0,0769 por año, es decir, 7,7 casos por 100 personas-año. La incidencia acumulada a 5 años sería 2/6 = 33 %, pero es una proporción y no una tasa por personas-año. Un valor de 8,0 por 100 personas-año aparecería si se contabilizaran solo 25 personas-año; 16,7 no se obtiene con los datos del enunciado.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 2, apartado 1.2: tasa de incidencia",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 109,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Relación entre prevalencia e incidencia",
+    "enunciado": "En una población en equilibrio estacionario y sin migraciones, la tasa de incidencia de una enfermedad crónica es de 4 casos por 1.000 personas-año en riesgo. La duración media de la enfermedad es de 10 años. Sin usar la aproximación para enfermedades poco frecuentes, ¿qué prevalencia se obtiene, redondeada a una cifra decimal en porcentaje?",
+    "opciones": [
+      "4,0 %",
+      "3,8 %",
+      "0,4 %",
+      "40 %"
+    ],
+    "correcta": 1,
+    "explicacion": "En equilibrio, las entradas y salidas de casos se igualan. La relación exacta es P/(1 − P) = I × D, de modo que P = 0,04/1,04 = 0,03846… El resultado es 3,8 % al redondear a una cifra decimal en porcentaje. El 4,0 % procede de la aproximación P ≈ I × D, que aquí se pide evitar.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 2, apartado 1.5: relación entre prevalencia e incidencia",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 110,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Estandarización de tasas",
+    "enunciado": "Dos provincias tienen las siguientes tasas de mortalidad por 100 000 habitantes: A, 10 en menores de 65 años (900 000 habitantes) y 200 en mayores o iguales de 65 años (100 000 habitantes); B, 4 en menores de 65 años (500 000 habitantes) y 80 en mayores o iguales de 65 años (500 000 habitantes). Al estandarizar por edad con una población estándar con 50 % de menores de 65 años y 50 % de mayores o iguales de 65 años, ¿cuáles son las tasas estandarizadas de A y B, respectivamente?",
+    "opciones": [
+      "29 y 42 por 100 000",
+      "52,5 y 21 por 100 000",
+      "105 y 42 por 100 000",
+      "210 y 84 por 100 000"
+    ],
+    "correcta": 2,
+    "explicacion": "La estandarización directa aplica las tasas específicas de cada provincia a los pesos de la población estándar. Para A: 10 × 0,5 + 200 × 0,5 = 105 por 100 000. Para B: 4 × 0,5 + 80 × 0,5 = 42 por 100 000. Las tasas brutas eran 29/100 000 en A y 42/100 000 en B, pero la población de B es más envejecida; tras ajustar por edad, la mortalidad es mayor en A. Los valores 52,5 y 21 resultan de un cálculo erróneo, y 210 y 84 de sumar las tasas específicas sin ponderarlas.",
+    "fuente": "Estadística de Defunciones según la Causa de Muerte. Metodología (INE, diciembre 2025), apartado 7: Tasas estandarizadas",
+    "url": "https://www.ine.es/daco/daco42/sanitarias/metodologia_00.pdf"
+  },
+  {
+    "id": 111,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Sesgos del cribado",
+    "enunciado": "Un programa de cribado detecta una enfermedad tumoral una media de 2 años antes que el diagnóstico por síntomas, sin modificar la fecha de muerte de los pacientes ni la agresividad de los tumores detectados. La supervivencia a 5 años desde el diagnóstico aumenta, pero la mortalidad por la enfermedad no cambia. ¿Qué sesgo explica este hallazgo?",
+    "opciones": [
+      "Sesgo de duración (length-time bias)",
+      "Sesgo de adelanto diagnóstico (lead-time bias)",
+      "Sesgo de sobrediagnóstico",
+      "Sesgo de voluntariedad"
+    ],
+    "correcta": 1,
+    "explicacion": "El adelanto diagnóstico desplaza el momento cero del cálculo de la supervivencia: el paciente vive el mismo tiempo desde el nacimiento hasta la muerte, pero se contabiliza como supervivencia un periodo adicional de 2 años. El sesgo de duración seleccionaría tumores de crecimiento lento; el sobrediagnóstico detectaría lesiones que nunca habrían causado síntomas; el sesgo de voluntariedad se debe a la autoselección de los participantes.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 14, apartado 4.3.2: sesgo de adelanto diagnóstico",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 112,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Medidas de efecto en ensayos clínicos",
+    "enunciado": "En un ensayo clínico aleatorizado, la mortalidad a 5 años fue del 12 % con el tratamiento habitual y del 8 % con el nuevo tratamiento. ¿Cuál es el número necesario a tratar para evitar una muerte a 5 años?",
+    "opciones": [
+      "25",
+      "12",
+      "33",
+      "4"
+    ],
+    "correcta": 0,
+    "explicacion": "La reducción absoluta del riesgo es 0,12 − 0,08 = 0,04 (4 %). El número necesario a tratar es el inverso de la reducción absoluta: 1/0,04 = 25 pacientes. La reducción relativa del riesgo es (0,12 − 0,08)/0,12 = 33 %, que no es el número necesario a tratar. El valor 12 corresponde a la mortalidad del grupo control y 4 a la reducción absoluta expresada en porcentaje.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 9, apartado 10.2: medición del efecto",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 113,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Estudios de casos y controles",
+    "enunciado": "Un estudio de casos y controles incluye 100 casos de trombosis venosa profunda y 100 controles. Entre los casos, 40 habían usado anticonceptivos orales y, entre los controles, 20. ¿Cuál es la odds ratio de exposición?",
+    "opciones": [
+      "2,0",
+      "0,5",
+      "3,5",
+      "2,7"
+    ],
+    "correcta": 3,
+    "explicacion": "La odds de exposición en los casos es 40/60 = 0,67 y en los controles 20/80 = 0,25; la odds ratio es 0,67/0,25 = 2,67, aproximadamente 2,7. El valor 2,0 corresponde al cociente de proporciones de exposición (40 %/20 % = 2,0), que no es el estimador propio del diseño de casos y controles; 0,5 es la odds ratio invertida y 3,5 no se obtiene con estos datos.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 2, apartado 2.3: medida del efecto en estudios de casos y controles",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 114,
+    "area": "Epidemiología y bioestadística",
+    "tema": "Fiabilidad y concordancia",
+    "enunciado": "Dos radiólogos valoran de forma independiente 100 radiografías de tórax como compatibles o no con neumonía. Coinciden en 35 casos positivos y en 45 casos negativos; el primer radiólogo informa 45 positivos y el segundo 45 positivos. ¿Cuál es el coeficiente kappa?",
+    "opciones": [
+      "0,80",
+      "0,60",
+      "0,51",
+      "0,30"
+    ],
+    "correcta": 1,
+    "explicacion": "El acuerdo observado es (35 + 45)/100 = 0,80. El acuerdo esperado por azar es (0,45 × 0,45) + (0,55 × 0,55) = 0,505. Kappa = (0,80 − 0,505)/(1 − 0,505) = 0,295/0,495 ≈ 0,60. Un kappa de 0,60 indica acuerdo moderado; 0,80 es el acuerdo observado sin corregir por azar, 0,51 es el acuerdo esperado por azar y 0,30 es la diferencia entre ambos.",
+    "fuente": "Epidemiología básica (Instituto de Salud Carlos III, 2024), cap. 13, apartado 3.1: coeficiente de concordancia kappa",
+    "url": "https://cpage.mpr.gob.es/VisorPublicaciones/visordocumentosicopo.aspx?NIPO=156240125&SUBNIPO=&IDPUBLICACION=006315624"
+  },
+  {
+    "id": 115,
+    "area": "Medicina preventiva y salud pública",
+    "tema": "Vacunación frente al VPH",
+    "enunciado": "Un varón inmunocompetente de 14 años sin condiciones de riesgo acude a revisión y no consta ninguna dosis de vacuna frente al virus del papiloma humano (VPH). Según el calendario común de vacunación e inmunización de la Comisión de Salud Pública para 2027, ¿qué pauta corresponde?",
+    "opciones": [
+      "Dos dosis separadas por 6 meses",
+      "Tres dosis con pauta 0, 1 y 6 meses",
+      "No está indicada en varones no vacunados a esta edad",
+      "Una dosis, dentro de la captación de no vacunados hasta los 18 años"
+    ],
+    "correcta": 3,
+    "explicacion": "El calendario de 2027 recomienda una dosis de VPH a los 12 años en niños y niñas, y una dosis en la captación de mujeres y hombres no vacunados hasta los 18 años incluidos; la captación en varones puede implantarse progresivamente. No se recomiendan dos o tres dosis para la inmunización sistemática a estas edades. La vacunación frente al VPH no es exclusiva de mujeres.",
+    "fuente": "Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2027 (Comisión de Salud Pública, 19/11/2026), apartado 10: virus del papiloma humano",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_Todalavida.pdf"
+  },
+  {
+    "id": 116,
+    "area": "Medicina preventiva y salud pública",
+    "tema": "Vacunación frente a herpes zóster",
+    "enunciado": "Una mujer de 65 años, sin inmunosupresión y sin vacunación previa frente a herpes zóster, solicita asesoramiento. ¿Qué pauta establece el calendario común de vacunación para 2027?",
+    "opciones": [
+      "Una dosis única",
+      "Dos dosis separadas por un intervalo mínimo de 8 semanas",
+      "Dos dosis separadas por 4 semanas",
+      "Solo está indicada si tiene antecedente de varicela"
+    ],
+    "correcta": 1,
+    "explicacion": "El calendario de 2027 recomienda la vacunación frente a herpes zóster a los 65 años con dos dosis separadas un mínimo de 8 semanas; además, se pueden captar progresivamente cohortes de 66 a 80 años, empezando por los que cumplen 80. No se recomienda una dosis única ni es requisito tener antecedente de varicela; un intervalo de 4 semanas es inferior al mínimo establecido.",
+    "fuente": "Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2027 (Comisión de Salud Pública, 19/11/2026), apartado 11: herpes zóster",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_Todalavida.pdf"
+  },
+  {
+    "id": 117,
+    "area": "Medicina preventiva y salud pública",
+    "tema": "Vacunación frente a meningococo ACWY",
+    "enunciado": "Un adolescente de 14 años recibió las dosis de MenC correspondientes en la infancia, pero no consta que haya recibido MenACWY. ¿Qué recomienda el calendario común de vacunación para 2027?",
+    "opciones": [
+      "No precisa ninguna dosis más hasta la edad adulta",
+      "Dos dosis de MenACWY separadas por 6 meses",
+      "Una dosis de MenACWY por captación de no vacunados hasta los 18 años",
+      "Solo debe vacunarse si viaja a una zona endémica"
+    ],
+    "correcta": 2,
+    "explicacion": "El calendario de 2027 indica una dosis de MenACWY a los 12 años si no se recibió una dosis a partir de los 10 años, y captación y vacunación de adolescentes no vacunados después de los 12 y hasta los 18 años. Haber recibido MenC en la infancia no sustituye la vacunación frente a MenACWY. No se recomienda una pauta de dos dosis en esta situación ni se limita a viajeros.",
+    "fuente": "Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2027 (Comisión de Salud Pública, 19/11/2026), apartado 7: enfermedad meningocócica",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_Todalavida.pdf"
+  },
+  {
+    "id": 118,
+    "area": "Medicina preventiva y salud pública",
+    "tema": "Cribado de cáncer colorrectal",
+    "enunciado": "Un hombre de 72 años, asintomático y sin antecedentes personales ni familiares de neoplasia colorrectal, pregunta por el cribado poblacional. Según los criterios de aplicación del programa del Sistema Nacional de Salud establecidos en 2026, ¿qué recomendación es correcta?",
+    "opciones": [
+      "Cribado con sangre oculta en heces cada 2 años, dentro de la población diana de 50 a 74 años",
+      "No está indicado porque el programa solo incluye hasta los 69 años",
+      "Colonoscopia cada 10 años como prueba de cribado poblacional",
+      "Sangre oculta en heces anual hasta los 80 años"
+    ],
+    "correcta": 0,
+    "explicacion": "La Orden SND/356/2026 modificó el programa y amplió la población diana a hombres y mujeres de 50 a 74 años; la prueba de cribado es la determinación de sangre oculta en heces con intervalo de 2 años. La colonoscopia no es la prueba primaria de cribado poblacional y el programa no se extiende de forma sistemática hasta los 80 años. La ampliación hasta los 74 años se implanta progresivamente. El caso pregunta por la población diana nacional, no por el calendario de invitaciones de una comunidad concreta.",
+    "fuente": "Programa de cribado de cáncer colorrectal. Información general (Ministerio de Sanidad, actualizada 26/06/2026), criterios de aplicación tras la Orden SND/356/2026",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/cancerColon/infoGeneral.htm"
+  },
+  {
+    "id": 119,
+    "area": "Medicina preventiva y salud pública",
+    "tema": "Cribado de cáncer de cérvix",
+    "enunciado": "Una mujer de 38 años, inmunocompetente, vacunada frente al VPH y sin antecedentes de lesiones cervicales participa en el cribado poblacional. La prueba detecta por primera vez VPH de alto riesgo distinto de los tipos 16 y 18. La citología de triaje es negativa y se descarta un riesgo elevado de lesión. Según los criterios del programa del SNS, ¿qué seguimiento corresponde?",
+    "opciones": [
+      "Repetir la prueba de VPH de alto riesgo a los 5 años",
+      "Realizar colposcopia inmediata en todos los casos",
+      "Suspender el cribado hasta los 65 años",
+      "Repetir la prueba de VPH de alto riesgo al año"
+    ],
+    "correcta": 3,
+    "explicacion": "Entre los 30 y 65 años, la prueba primaria es la determinación de VPH de alto riesgo, independientemente del estado vacunal. Si es positiva, se realiza triaje con citología; cuando se descarta alto riesgo, se repite la prueba de VPH de alto riesgo al año. No corresponde repetirla a los 5 años, hacer colposcopia de entrada en todos los casos ni finalizar el cribado.",
+    "fuente": "Programa de cribado de cáncer de cérvix. Información general (Ministerio de Sanidad, actualizada 30/05/2025), criterios de aplicación tras la Orden SND/454/2025",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/cancerCervix/infoGeneral.htm"
+  },
+  {
+    "id": 120,
+    "area": "Medicina preventiva y salud pública",
+    "tema": "Cribado neonatal",
+    "enunciado": "En 2026 se amplió el programa común de cribado neonatal de enfermedades congénitas en prueba de talón. ¿Cuál de las siguientes enfermedades se incorporó a la cartera común en esa ampliación?",
+    "opciones": [
+      "Fibrosis quística",
+      "Fenilcetonuria",
+      "Atrofia muscular espinal",
+      "Hipotiroidismo congénito"
+    ],
+    "correcta": 2,
+    "explicacion": "La Orden SND/356/2026 incorporó al programa común, entre otras, la atrofia muscular espinal, la inmunodeficiencia combinada grave, la adrenoleucodistrofia ligada al cromosoma X y varias acidemias y defectos de la beta-oxidación. La fibrosis quística, la fenilcetonuria y el hipotiroidismo congénito ya formaban parte del programa con anterioridad. El programa se realiza en todos los recién nacidos, con información y consentimiento de los representantes legales.",
+    "fuente": "Programa de cribado neonatal de enfermedades congénitas en prueba de talón. Enfermedades incluidas en la cartera común (Ministerio de Sanidad, actualización 2026)",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/enfermedadesEndocrinoMetabolicas/home.htm"
+  },
+  {
+    "id": 121,
+    "area": "Bioética y legislación española",
+    "tema": "Autonomía del paciente y documentación clínica",
+    "enunciado": "Un paciente de 72 años fallece en un hospital. Su hija solicita una copia de la historia clínica y no consta que el fallecido hubiera prohibido expresamente el acceso. ¿Qué establece la Ley 41/2002?",
+    "opciones": [
+      "El acceso requiere autorización judicial en todos los casos y no puede facilitarse a familiares",
+      "La historia clínica es confidencial tras el fallecimiento y no puede facilitarse a ningún familiar",
+      "Puede facilitarse a la hija, salvo prohibición expresa acreditada, con los límites legales de intimidad, anotaciones subjetivas y terceros",
+      "Debe facilitarse a cualquier solicitante, incluidos terceros, sin restricciones"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 18.4 permite a los centros y facultativos facilitar el acceso a la historia clínica de pacientes fallecidos a las personas vinculadas por razones familiares o de hecho, salvo que el fallecido lo hubiera prohibido expresamente y así se acredite. No se facilitará información que afecte a la intimidad del fallecido, a las anotaciones subjetivas de los profesionales ni que perjudique a terceros; si un tercero solicita acceso por riesgo para su salud, se limita a los datos pertinentes. No se exige autorización judicial general ni el acceso es ilimitado.",
+    "fuente": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado), art. 18.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+  },
+  {
+    "id": 122,
+    "area": "Bioética y legislación española",
+    "tema": "Eutanasia y prestación de ayuda para morir",
+    "enunciado": "Una mujer de 62 años con esclerosis lateral amiotrófica avanzada ha perdido la capacidad para decidir. En su documento de instrucciones previas, suscrito cuando era capaz, dejó constancia expresa de su voluntad de recibir la prestación de ayuda para morir y designó a su cónyuge como representante. El cónyuge solicita la prestación. ¿Qué establece la Ley Orgánica 3/2021?",
+    "opciones": [
+      "Puede facilitarse la prestación conforme a las instrucciones previas, con verificación previa de la Comisión de Garantía y Evaluación",
+      "Es indispensable que la paciente recupere la capacidad y formule dos solicitudes separadas al menos 15 días",
+      "Precisa autorización judicial previa porque la paciente no puede prestar consentimiento actual",
+      "Solo procede la sedación paliativa, ya que la ayuda para morir no puede aplicarse mediante instrucciones previas"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 5.2 de la Ley Orgánica 3/2021 permite facilitar la prestación cuando el médico responsable certifica que el paciente no está en pleno uso de facultades, cumple el requisito de enfermedad grave e incurable o padecimiento grave, crónico e imposibilitante y había suscrito instrucciones previas con constancia expresa de esa voluntad. En tal caso no se exigen la información por escrito, las dos solicitudes ni el consentimiento actual previstos en el artículo 5.1, pero se mantiene la verificación previa de la Comisión de Garantía y Evaluación; el representante designado es el interlocutor válido. No se requiere autorización judicial.",
+    "fuente": "Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia (texto consolidado), arts. 5.2, 8, 9 y 10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-4628"
+  },
+  {
+    "id": 123,
+    "area": "Bioética y legislación española",
+    "tema": "Interrupción voluntaria del embarazo",
+    "enunciado": "Una mujer de 17 años, no emancipada, acude a las 9 semanas de gestación y solicita una interrupción voluntaria del embarazo. ¿Qué establece la legislación vigente?",
+    "opciones": [
+      "Precisa el consentimiento de sus representantes legales por ser menor de edad",
+      "Puede interrumpir el embarazo a su petición, con consentimiento informado por escrito, sin consentimiento de sus representantes legales",
+      "Solo puede realizarse en un centro público y requiere autorización judicial",
+      "Precisa dictamen de dos médicos especialistas y autorización del Comité clínico"
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley Orgánica 2/2010, modificada por la Ley Orgánica 1/2023, permite la interrupción voluntaria del embarazo a partir de los 16 años sin consentimiento de los representantes legales; en menores de 16 años se aplica el régimen de consentimiento por representación de la Ley 41/2002. Dentro de las primeras 14 semanas basta la petición de la mujer, con consentimiento informado por escrito, en un centro público o privado acreditado. Los dictámenes de especialistas y el comité clínico se reservan para supuestos de causas médicas, no para la interrupción dentro de las 14 semanas.",
+    "fuente": "Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo (texto consolidado), arts. 13, 13 bis y 14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-3514"
+  },
+  {
+    "id": 124,
+    "area": "Bioética y legislación española",
+    "tema": "Investigación biomédica en menores",
+    "enunciado": "Un equipo propone una investigación que requiere extraer una muestra adicional de sangre a menores con una enfermedad infrecuente para validar un biomarcador de esa enfermedad. No se espera beneficio directo para los participantes, el riesgo y la carga son mínimos, no es posible realizar un estudio de eficacia comparable en personas capaces y los representantes legales han otorgado su consentimiento por escrito. ¿Qué requisito adicional exige la Ley 14/2007?",
+    "opciones": [
+      "Que el niño tenga al menos 12 años y otorgue su asentimiento por escrito ante el comité",
+      "Que el estudio sea autorizado por el juez de instrucción y por el Ministerio Fiscal",
+      "Que las muestras se anonimicen y no sea preciso informe previo del comité de ética",
+      "Que la investigación pueda beneficiar a otros niños de la misma edad o condición en un plazo razonable y que la autorización se comunique al Ministerio Fiscal"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 20.2 de la Ley 14/2007 admite excepcionalmente la investigación sin beneficio directo en menores o incapaces si, además de los requisitos generales, tiene por objeto contribuir a un resultado beneficioso para otras personas de la misma edad o condición en un plazo razonable, entraña riesgo y carga mínimos y la autorización se pone en conocimiento del Ministerio Fiscal. No se exige una edad mínima de 12 años ni autorización judicial; el protocolo requiere la evaluación del comité de ética y la anonimización no sustituye esos requisitos.",
+    "fuente": "Ley 14/2007, de 3 de julio, de Investigación biomédica (texto consolidado), art. 20.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-12945"
+  },
+  {
+    "id": 125,
+    "area": "Bioética y legislación española",
+    "tema": "Donación y trasplante de órganos",
+    "enunciado": "Un hombre de 50 años ingresa por una hemorragia intracerebral y evoluciona a muerte encefálica. Se cumplen los criterios clínicos y las pruebas confirmatorias del anexo I. ¿Qué requisito exige el Real Decreto 1723/2012 para certificar la muerte y poder obtener órganos?",
+    "opciones": [
+      "Certificado firmado por tres médicos, entre ellos un neurólogo o neurocirujano y el jefe del servicio o su sustituto, ajenos al equipo extractor",
+      "Certificado firmado por dos médicos, uno de ellos intensivista, y consentimiento expreso de los familiares",
+      "Autorización judicial previa en todos los casos y certificado firmado por un médico forense",
+      "Diagnóstico clínico de coma arreactivo, sin necesidad de pruebas complementarias ni de certificado adicional"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 9.4 del Real Decreto 1723/2012 exige, para el cese irreversible de las funciones encefálicas, un certificado de muerte firmado por tres médicos, entre los que debe figurar un neurólogo o neurocirujano y el jefe de servicio de la unidad médica o su sustituto; ninguno puede formar parte del equipo extractor o trasplantador. La muerte encefálica requiere coma arreactivo de etiología estructural conocida e irreversible, con examen clínico y pruebas según el anexo I. La autorización judicial solo se precisa en muerte accidental o con investigación judicial, y el consentimiento familiar no sustituye la certificación.",
+    "fuente": "Real Decreto 1723/2012, de 28 de diciembre, por el que se regulan las actividades de obtención, utilización clínica y coordinación territorial de los órganos humanos destinados al trasplante y se establecen requisitos de calidad y seguridad (texto consolidado), art. 9.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-15715"
+  },
+  {
+    "id": 126,
+    "area": "Bioética y legislación española",
+    "tema": "Protección de datos de salud",
+    "enunciado": "Un hospital obtuvo el consentimiento de los participantes para tratar sus datos de salud con una finalidad concreta de investigación. Ahora quiere reutilizar esos datos personales en un estudio de la misma área científica sin solicitar un nuevo consentimiento. ¿Qué condiciones establece a estos efectos la disposición adicional 17.ª, apartado 2.c, de la Ley Orgánica 3/2018?",
+    "opciones": [
+      "Nuevo consentimiento expreso de cada participante en todos los casos",
+      "La reutilización debe limitarse a áreas relacionadas con el estudio inicial, con informe favorable del comité de ética y publicación y notificación de la información del artículo 13 del RGPD",
+      "Basta con seudonimizar los datos; no se requiere comité de ética ni información a los afectados",
+      "Solo es posible si lo autoriza la Agencia Española de Protección de Datos"
+    ],
+    "correcta": 1,
+    "explicacion": "La disposición adicional decimoséptima de la Ley Orgánica 3/2018 considera lícita y compatible la reutilización de datos con fines de investigación en salud cuando, habiéndose obtenido el consentimiento para una finalidad concreta, se utilicen para finalidades o áreas de investigación relacionadas con el área en la que se integró científicamente el estudio inicial. Exige informe previo favorable del comité de ética de la investigación, publicar la información del artículo 13 del RGPD en la web corporativa del centro y, en su caso, del promotor y notificar su existencia por medios electrónicos a los afectados. La ley contempla por separado el uso de datos seudonimizados, con requisitos específicos.",
+    "fuente": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (texto consolidado), disposición adicional decimoséptima, apartado 2.c",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+  }
+]

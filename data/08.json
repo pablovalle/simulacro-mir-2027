@@ -35,7 +35,7 @@
     "id": 150,
     "area": "Hematología",
     "tema": "Anemia hemolítica autoinmune",
-    "enunciado": "Mujer de 45 años con astenia, ictericia y orinas oscuras de 3 semanas. Hb 7,6 g/dL, reticulocitos 9%, LDH 850 U/L, haptoglobina indetectable, bilirrubina indirecta 2,5 mg/dL y test de Coombs directo positivo para IgG y C3. ¿Cuál es el tratamiento inicial más indicado?",
+    "enunciado": "Mujer de 45 años y 60 kg de peso con astenia, ictericia y orinas oscuras de 3 semanas. Hb 7,6 g/dL, reticulocitos 9%, LDH 850 U/L, haptoglobina indetectable, bilirrubina indirecta 2,5 mg/dL y test de Coombs directo positivo para IgG y C3. ¿Cuál es el tratamiento inicial más indicado?",
     "opciones": [
       "Rituximab semanal durante 4 semanas",
       "Esplenectomía laparoscópica programada",
@@ -43,7 +43,7 @@
       "Prednisona 1 mg/kg/día por vía oral"
     ],
     "correcta": 3,
-    "explicacion": "La anemia hemolítica con test de Coombs directo positivo para IgG y C3 en una paciente con ictericia y reticulocitosis es una anemia hemolítica autoinmune de anticuerpos calientes. El tratamiento inicial son los glucocorticoides sistémicos (prednisona 1 mg/kg/día, equivalente a 30-90 mg/día según la ficha técnica). Rituximab, esplenectomía y ciclofosfamida se reservan para casos refractarios o intolerantes.",
+    "explicacion": "La anemia, la reticulocitosis, la haptoglobina indetectable y el Coombs directo positivo para IgG y C3 orientan a hemólisis autoinmune por anticuerpos calientes. De las opciones, el tratamiento inicial indicado es la prednisona. En esta paciente, 1 mg/kg al día corresponde a 60 mg diarios, dentro del intervalo de 30–90 mg/día de la ficha técnica. La esplenectomía y la ciclofosfamida no serían medidas iniciales habituales.",
     "fuente": "Ficha técnica de prednisona cinfa 10 mg comprimidos; secciones 4.1 y 4.2",
     "url": "https://cima.aemps.es/cima/dochtml/ft/75649/FT_75649.html"
   },
